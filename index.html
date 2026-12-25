@@ -237,13 +237,17 @@
 #dnc-editions .e3-head .aside{max-width:430px;justify-self:end;font-size:14px;line-height:1.8;color:var(--ink-2)}
 
 /* ---------- Manifesto ---------- */
-#dnc-editions .e3-manifesto{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
-#dnc-editions .e3-manifesto .e3-para{font-family:var(--font-d);font-size:clamp(22px,2.4vw,34px);line-height:1.45;color:var(--ink)}
-#dnc-editions .e3-manifesto .e3-para::first-letter{float:left;font-size:4.2em;line-height:.82;padding:8px 12px 0 0;color:var(--clay)}
-#dnc-editions .e3-chain{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-#dnc-editions .e3-chain div{background:var(--card);padding:24px}
-#dnc-editions .e3-chain strong{font-family:var(--font-d);font-size:44px;font-weight:400;line-height:1;display:block;color:var(--clay)}
-#dnc-editions .e3-chain small{display:block;margin-top:8px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+#dnc-editions .e3-manifesto{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,4vw,56px) clamp(30px,6vw,96px);align-items:start}
+#dnc-editions .e3-man-head .eyebrow{margin-bottom:clamp(18px,2.4vw,30px)}
+#dnc-editions .e3-man-title{margin:0;font-family:var(--font-d);font-weight:400;font-size:clamp(34px,4.3vw,62px);line-height:1.04;letter-spacing:-.015em;color:var(--ink);max-width:10em}
+#dnc-editions .e3-man-title em{font-style:italic;color:var(--clay)}
+#dnc-editions .e3-man-body{padding-top:clamp(2px,2.2vw,30px)}
+#dnc-editions .e3-manifesto .e3-para{font-family:var(--font-d);font-size:clamp(19px,1.75vw,25px);line-height:1.55;color:var(--ink-2);max-width:34em;margin:0}
+#dnc-editions .e3-manifesto .e3-para::first-letter{float:left;font-size:3.3em;line-height:.84;padding:7px 10px 0 0;color:var(--clay)}
+#dnc-editions .e3-chain{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(6px,1.4vw,18px)}
+#dnc-editions .e3-chain div{background:var(--card);padding:clamp(20px,2.6vw,32px)}
+#dnc-editions .e3-chain strong{font-family:var(--font-d);font-size:clamp(34px,3.6vw,52px);font-weight:400;line-height:1;display:block;color:var(--clay)}
+#dnc-editions .e3-chain small{display:block;margin-top:10px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
 
 /* ---------- Drawing room (AI Pattern) ---------- */
 #dnc-editions .e3-drawing{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -380,6 +384,7 @@
 #dnc-editions .e3-roles{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:24px}
 #dnc-editions .e3-role{border:1px solid var(--line);background:transparent;padding:9px 14px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
 #dnc-editions .e3-role.active{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+#dnc-editions .e3-formhint{margin:-8px 0 22px;font-size:10px;line-height:1.6;letter-spacing:.04em;color:var(--ink-3)}
 #dnc-editions .e3-fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #dnc-editions .e3-fld{display:flex;flex-direction:column;gap:7px}
 #dnc-editions .e3-fld.full{grid-column:1/-1}
@@ -589,8 +594,13 @@
   <section class="e3-sec" id="manifesto">
     <div class="wrap">
       <div class="e3-manifesto rv">
-        <div class="eyebrow" style="margin-bottom:24px">01 / The D&amp;c philosophy</div>
-        <p class="e3-para">A great garment is not an accident of inspiration. It is the sum of a verified block, the right fabric, a measured seam, and a production partner who tells you the truth about timelines. We bring all four together — so what you approve is what arrives.</p>
+        <div class="e3-man-head">
+          <div class="eyebrow">01 / The D&amp;c philosophy</div>
+          <h2 class="e3-man-title">A great garment<br>is <em>never</em> an accident.</h2>
+        </div>
+        <div class="e3-man-body">
+          <p class="e3-para">It is the sum of a verified block, the right fabric, a measured seam, and a production partner who tells you the truth about timelines. We bring all four together — so what you approve is what arrives.</p>
+        </div>
         <div class="e3-chain">
           <div><strong>12+</strong><small>Years in fashion production</small></div>
           <div><strong>20,000</strong><small>Pieces per day capacity</small></div>
@@ -783,10 +793,11 @@
         </div>
         <form class="e3-form rv" id="e3-form" novalidate>
           <div class="e3-roles" id="e3-roles"><button type="button" class="e3-role active" data-role="Brand / Retailer">Brand / Retailer</button><button type="button" class="e3-role" data-role="Designer / Studio">Designer / Studio</button><button type="button" class="e3-role" data-role="Sourcing / Agent">Sourcing / Agent</button></div>
+          <p class="e3-formhint">Only your name and email are required — everything else is optional and simply helps us reply faster.</p>
           <div class="e3-fgrid">
             <div class="e3-fld"><label for="e3-name">FULL NAME *</label><input id="e3-name" name="name" required placeholder="Your name"></div>
             <div class="e3-fld"><label for="e3-email">BUSINESS EMAIL *</label><input id="e3-email" name="email" type="email" required placeholder="name@company.com"></div>
-            <div class="e3-fld"><label for="e3-company">COMPANY / BRAND *</label><input id="e3-company" name="company" required placeholder="Brand or company"></div>
+            <div class="e3-fld"><label for="e3-company">COMPANY / BRAND</label><input id="e3-company" name="company" placeholder="Optional — brand or company"></div>
             <div class="e3-fld"><label for="e3-roleinput">I AM A</label><input id="e3-roleinput" name="role" value="Brand / Retailer" readonly></div>
             <div class="e3-fld"><label for="e3-catinput">CATEGORY</label><select id="e3-catinput" name="category"><option>Dress</option><option>Hoodie</option><option>Denim</option><option>Swimwear</option><option>T-Shirt</option><option>Activewear</option><option>Suit</option><option>Blouse</option><option>Knitwear</option><option>Skirt</option><option>Jewelry</option><option>Multi-category</option></select></div>
             <div class="e3-fld"><label for="e3-qty">EST. QUANTITY (PCS/STYLE)</label><input id="e3-qty" name="quantity" type="number" min="200" placeholder="e.g. 500"></div>
@@ -816,7 +827,7 @@
      accepts the JSON payload and forwards to INQUIRY_TO + INQUIRY_CC. */
   var INQUIRY_TO="service@dnc-fashion.com";
   var INQUIRY_CC=["dane@dnc-fashion.com","cindy@dnc-fashion.com","sally.y@dnc-fashion.com","kelly.li@dnc-fashion.com"];
-  var FORM_ENDPOINT="https://formsubmit.co/ajax/service@dnc-fashion.com";
+  var FORM_ENDPOINT="https://formsubmit.co/ajax/dane@dnc-fashion.com";
   var S=document.getElementById("dnc-editions");
   var $=function(id){return S.querySelector("#"+id);};
   var $$=function(sel){return Array.prototype.slice.call(S.querySelectorAll(sel));};
@@ -1199,20 +1210,22 @@
   form.addEventListener("submit",function(e){
     e.preventDefault();
     var name=$("e3-name").value.trim(),email=$("e3-email").value.trim(),company=$("e3-company").value.trim();
-    if(!name||!email||!company||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
-      status.textContent="Please complete your name, business email and company before sending.";status.classList.add("show");return;
+    if(!name||!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      status.textContent="Please add your name and business email so we can reply.";status.classList.add("show");return;
     }
     var data={};Array.prototype.slice.call(form.elements).forEach(function(el){if(el.name&&el.type!=="button")data[el.name]=el.type==="checkbox"?el.checked:el.value;});
     data.ai_pattern_draft=blocks[st.cat].name+" / SIZE "+sizes[st.size][0]+" / +"+st.ease+"cm ease / SA "+st.sa+"cm";
     data.source_page="dnc-fashion.com · Atelier Gallery";
     data.submitted_at=new Date().toISOString();
-    var subject="D&c FASHION Inquiry — "+company+" ("+data.category+")";
-    var body=Object.keys(data).map(function(k){return k.replace(/_/g," ").toUpperCase()+": "+data[k];}).join("\n");
+    var subject="D&c FASHION Inquiry — "+(company||name)+" ("+(data.category||"General")+")";
+    var body=Object.keys(data).filter(function(k){return data[k]!==""&&data[k]!==false&&data[k]!=null;}).map(function(k){return k.replace(/_/g," ").toUpperCase()+": "+data[k];}).join("\n");
     var mailto="mailto:"+INQUIRY_TO+"?cc="+encodeURIComponent(INQUIRY_CC.join(","))+"&subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
     var fallback=$("e3-mailfallback");fallback.href=mailto;
     if(FORM_ENDPOINT){
       status.textContent="Sending...";status.classList.add("show");fallback.style.display="none";
-      var payload=Object.assign({},data,{_subject:subject,_cc:INQUIRY_CC.join(","),_template:"table",_captcha:"false"});
+      var endpointEmail=FORM_ENDPOINT.split("/").pop();
+      var ccList=[INQUIRY_TO].concat(INQUIRY_CC).filter(function(a,i,arr){return a!==endpointEmail&&arr.indexOf(a)===i;}).join(",");
+      var payload=Object.assign({},data,{_subject:subject,_replyto:email,_cc:ccList,_template:"table",_captcha:"false"});
       fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)})
         .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
         .then(function(res){if(res&&res.success==="false")throw new Error("delivery rejected");status.textContent="Thank you, "+name+". Your inquiry has been sent to our team and we reply within 24 hours.";form.reset();fallback.style.display="none";})
