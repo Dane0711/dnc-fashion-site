@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<!--
+  DNC FASHION — Template A5 "ATELIER RAIL · CIRCULAR" | Full English B2B Website (Kinetic Rail / Circular Materials / Real Studio)
+  ===========================================================================================
+  DEPLOYMENT:
+  1) Recommended: host this single file as site root, then set www CNAME in CNDNS.
+     MX (Tencent Enterprise Mail) is independent -> service@dnc-fashion.com unaffected.
+  2) Builder "HTML Code" module: paste <style id="e3-css">, <div id="dnc-editions">...,
+     <script id="e3-js"> separately. CSS scoped under #dnc-editions, JS in an IIFE.
+  3) Contact form: set FORM_ENDPOINT to your Formspree / Resend / API URL for automatic
+     delivery to service@dnc-fashion.com. Empty = pre-filled email.
+  4) Journal links point to /blog/<slug> for future SEO/GEO articles.
+  Images: DNC live assets + licensed editorial stock (jewelry-editorial.jpg, swimwear-editorial.jpg); local copies in dnc-assets/prod/.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D&amp;c FASHION — B2B Apparel Atelier | Free AI Pattern · 7/14/21 Days</title>
+<meta name="description" content="D&amp;c FASHION is a 12+ year B2B apparel development and production atelier for global brands. Master-block AI pattern drafting, 7-day samples, 14-day VO, 21-day bulk, 14-day repeat orders, MOQ 200, 20,000 pcs/day, AQL QC.">
+<meta property="og:title" content="D&amp;c FASHION — A House of Making">
+<meta property="og:description" content="One accountable partner from fabric and pattern to bulk and delivery. Start with a free AI-assisted first-draft pattern.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.dnc-fashion.com/">
+<link rel="canonical" href="https://www.dnc-fashion.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"Organization","@id":"https://www.dnc-fashion.com/#org","name":"D&c FASHION","url":"https://www.dnc-fashion.com/","email":"service@dnc-fashion.com","address":{"@type":"PostalAddress","addressLocality":"Guangzhou","addressCountry":"CN"}},
+    {"@type":"ProfessionalService","name":"D&c FASHION B2B Apparel Atelier","provider":{"@id":"https://www.dnc-fashion.com/#org"},"areaServed":"Worldwide","description":"B2B fashion development, master-block pattern making, sampling, VO, bulk production, fabric sourcing, trims, labels, packaging, AQL QC and global delivery.","serviceType":["Apparel Manufacturing","Pattern Making","Fabric Sourcing","Recycled Material Sourcing","Sampling","Bulk Production"]},
+    {"@type":"ItemList","name":"The D&c Journal","itemListElement":[
+      {"@type":"ListItem","position":1,"item":{"@type":"BlogPosting","headline":"7, 14, 21: How a Fashion Collection Actually Gets Made","description":"A 7-day sample, 14-day VO approval sample and 21-day bulk window, with repeat orders in 14 days.","url":"https://www.dnc-fashion.com/blog/7-14-21-fashion-production-timeline"}},
+      {"@type":"ListItem","position":2,"item":{"@type":"BlogPosting","headline":"From Base Block to Bulk: Why Pattern Verification Matters","description":"AI-assisted first drafts accelerate development; pattern makers verify block, seam balance and grading before cutting.","url":"https://www.dnc-fashion.com/blog/from-base-block-to-bulk"}},
+      {"@type":"ListItem","position":3,"item":{"@type":"BlogPosting","headline":"Sourcing Fabric for Global Brands: GOTS, RPET, BCI and Beyond","description":"What to check in composition sheets, lab dips and pre-shrink tests before committing to bulk.","url":"https://www.dnc-fashion.com/blog/sourcing-fabric-for-global-brands"}}
+    ]},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"Is the AI pattern a finished sample pattern?","acceptedAnswer":{"@type":"Answer","text":"No — and that is by design. The free AI-assisted first draft helps you explore construction, proportions and fabric use. A D&c pattern maker reviews the base block, seam balance, grading and construction notes before any sample is cut, so the final sample reflects your real fabric and fit standard."}},
+      {"@type":"Question","name":"What are your lead times and repeat order turnaround?","acceptedAnswer":{"@type":"Answer","text":"7 days for pattern and sample, 14 days for VO / approval sample, 21 days for bulk production, and 14 days for repeat orders of approved styles."}},
+      {"@type":"Question","name":"Which recycled and certified materials can D&c FASHION source?","acceptedAnswer":{"@type":"Answer","text":"We produce with GRS-certified recycled polyester (rPET), regenerated recycled polyamide, post-industrial recycled cotton, reclaimed recycled wool, TENCEL Lyocell and REFIBRA-type upcycled cellulosics, plus recycled stretch yarns. Certification scope, recycled percentage and transaction documents are confirmed per order and supplied with your production pack."}},
+      {"@type":"Question","name":"Can recycled fabrics meet the same MOQ and lead time?","acceptedAnswer":{"@type":"Answer","text":"Most recycled programs start at MOQ 200 pieces per style with the same 7-day sample, 14-day VO, 21-day bulk and 14-day repeat order windows. Some mill-exclusive recycled yarns require a longer dyeing or certification window, which we flag in the costing sheet before confirmation."}},
+      {"@type":"Question","name":"What is the MOQ and production capacity?","acceptedAnswer":{"@type":"Answer","text":"MOQ is 200 pieces per style with daily capacity of 20,000 pieces across eight categories, backed by AQL inspection."}}
+    ]}
+  ]
+}
+</script>
+<style id="e3-css">
+/* ---------- Tokens ---------- */
+#dnc-editions{
+  --ivory:#FAF6EE; --paper:#F2ECE0; --card:#FFFDF8; --line:#DCD2C1;
+  --ink:#241C17; --ink-2:#61584E; --ink-3:#918779;
+  --clay:#A6633F; --clay-soft:#F0E1D5; --olive:#4A5345;
+  --font-d:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --font-b:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1); --maxw:1420px;
+  font-family:var(--font-b);color:var(--ink);background:var(--ivory);line-height:1.55;-webkit-font-smoothing:antialiased;overflow:hidden;
+}
+#dnc-editions *,#dnc-editions *::before,#dnc-editions *::after{box-sizing:border-box}
+#dnc-editions img{display:block;max-width:100%}
+#dnc-editions a{color:inherit;text-decoration:none}
+#dnc-editions button,#dnc-editions input,#dnc-editions select,#dnc-editions textarea{font:inherit;color:inherit}
+#dnc-editions button{cursor:pointer}
+#dnc-editions .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,4vw,64px)}
+#dnc-editions .eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--clay);font-weight:500}
+#dnc-editions h1,#dnc-editions h2,#dnc-editions h3,#dnc-editions h4{font-family:var(--font-d);font-weight:400;margin:0;letter-spacing:-.02em}
+#dnc-editions h2{font-size:clamp(40px,5.4vw,82px);line-height:.98}
+#dnc-editions h3{font-size:clamp(24px,2.4vw,36px);line-height:1.1}
+#dnc-editions p{margin:0}
+#dnc-editions .muted{color:var(--ink-2)}
+#dnc-editions .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+#dnc-editions .rv.in{opacity:1;transform:none}
+#dnc-editions .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--ink);background:var(--ink);color:var(--ivory);position:relative;overflow:hidden;transition:transform .35s var(--ease)}
+#dnc-editions .btn::before{content:"";position:absolute;inset:0;background:var(--clay);transform:translateY(101%);transition:transform .45s var(--ease)}
+#dnc-editions .btn:hover::before{transform:translateY(0)}
+#dnc-editions .btn:hover{transform:translateY(-2px)}
+#dnc-editions .btn>*{position:relative;z-index:1}
+#dnc-editions .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+#dnc-editions .btn.ghost::before{background:var(--ink)}
+#dnc-editions .btn.ghost:hover{color:var(--ivory)}
+
+/* ---------- Masthead nav ---------- */
+#dnc-editions .e3-progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--clay);z-index:95}
+#dnc-editions .e3-nav{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px clamp(20px,4vw,64px);background:rgba(250,246,238,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+#dnc-editions .e3-brand{display:flex;align-items:baseline;gap:10px}
+#dnc-editions .e3-brand b{font-family:var(--font-d);font-size:32px;line-height:1;font-weight:500;letter-spacing:-.03em}
+#dnc-editions .e3-brand span{font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:var(--clay);border-left:1px solid var(--line);padding-left:10px}
+#dnc-editions .e3-links{display:flex;gap:clamp(12px,2vw,26px);align-items:center}
+#dnc-editions .e3-links a{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);transition:color .25s}
+#dnc-editions .e3-links a:hover{color:var(--clay)}
+#dnc-editions .e3-mobilebtn{display:none;background:none;border:1px solid var(--line);padding:8px 12px;font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+
+/* ---------- Hero: editorial masthead + filmstrip ---------- */
+#dnc-editions .e3-hero{padding:104px 0 0;position:relative}
+#dnc-editions .e3-mast{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .e3-hero-main{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end;padding:clamp(44px,6vw,84px) 0 clamp(36px,4vw,56px)}
+#dnc-editions .e3-hero h1{font-size:clamp(58px,8.2vw,132px);line-height:.87;letter-spacing:-.035em}
+#dnc-editions .e3-hero h1 em{font-style:italic;color:var(--clay);font-weight:300}
+#dnc-editions .e3-fadein>span{display:block;overflow:hidden}
+#dnc-editions .e3-fadein>span>i{display:block;font-style:normal;transform:translateY(105%);animation:e3-up 1.1s var(--ease) forwards}
+#dnc-editions .e3-fadein>span:nth-child(2)>i{animation-delay:.14s}
+#dnc-editions .e3-fadein>span:nth-child(3)>i{animation-delay:.28s}
+@keyframes e3-up{to{transform:translateY(0)}}
+#dnc-editions .e3-hero-side{padding-bottom:8px;opacity:0;animation:e3-in .9s .5s forwards}
+@keyframes e3-in{to{opacity:1}}
+#dnc-editions .e3-hero-side p{font-size:14px;line-height:1.8;color:var(--ink-2)}
+#dnc-editions .e3-hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+#dnc-editions .e3-stats{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+#dnc-editions .e3-stats div small{display:block;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .e3-stats div b{font-family:var(--font-d);font-size:26px;font-weight:400;color:var(--clay)}
+@keyframes e3-film{to{transform:translateX(-50%)}}
+
+
+/* ---------- A4 HERO : THE HANGING RAIL ---------- */
+#dnc-editions .e3-hero{padding:104px 0 0;position:relative}
+#dnc-editions .e3-mast{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .e3-hero-main{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end;padding:clamp(22px,3vw,42px) 0 clamp(16px,2vw,26px)}
+#dnc-editions .e3-hero h1{font-size:clamp(54px,7vw,112px);line-height:.87;letter-spacing:-.035em}
+#dnc-editions .e3-hero h1 em{font-style:italic;color:var(--clay);font-weight:300}
+#dnc-editions .e3-fadein>span{display:block;overflow:hidden}
+#dnc-editions .e3-fadein>span>i{display:block;font-style:normal;transform:translateY(105%);animation:e3-up 1.1s var(--ease) forwards}
+#dnc-editions .e3-fadein>span:nth-child(2)>i{animation-delay:.14s}
+#dnc-editions .e3-fadein>span:nth-child(3)>i{animation-delay:.28s}
+@keyframes e3-up{to{transform:translateY(0)}}
+#dnc-editions .e3-hero-side{padding-bottom:8px;opacity:0;animation:e3-in .9s .5s forwards}
+@keyframes e3-in{to{opacity:1}}
+#dnc-editions .e3-hero-side p{font-size:14px;line-height:1.8;color:var(--ink-2)}
+#dnc-editions .e3-hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+#dnc-editions .e3-stats{display:flex;gap:24px;flex-wrap:wrap;margin-top:26px;padding-top:16px;border-top:1px solid var(--line)}
+#dnc-editions .e3-stats div small{display:block;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .e3-stats div b{font-family:var(--font-d);font-size:26px;font-weight:400;color:var(--clay)}
+
+/* ---------- A6 Hero : three switchable no-hanger kinetic concepts ---------- */
+#dnc-editions .e3-railstage{position:relative;background:linear-gradient(180deg,var(--ivory) 0%,var(--paper) 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:34px 0 0;cursor:grab}
+#dnc-editions .e3-railstage.dragging{cursor:grabbing}
+#dnc-editions .e3-rail-glow{position:absolute;left:50%;top:-140px;width:900px;height:420px;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(166,99,63,.13),transparent 68%);pointer-events:none}
+#dnc-editions .e3-rail-word{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);font-family:var(--font-d);font-size:clamp(120px,21vw,320px);letter-spacing:.06em;color:rgba(36,28,23,.035);white-space:nowrap;pointer-events:none}
+#dnc-editions .e3-rail-top{position:relative;z-index:5;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:0 clamp(20px,4vw,64px);flex-wrap:wrap}
+#dnc-editions .e3-rail-top h2{font-size:clamp(28px,3.4vw,50px);margin-top:8px}
+#dnc-editions .e3-rail-hint{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#dnc-editions .e3-rail-arrows{display:flex;gap:5px}
+#dnc-editions .e3-rail-arrows button{width:32px;height:32px;border:1px solid var(--line);background:var(--ivory);color:var(--ink);font-size:14px;transition:.25s}
+#dnc-editions .e3-rail-arrows button:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+#dnc-editions .e3-concept{display:flex;align-items:center;gap:4px;border:1px solid var(--line);background:rgba(250,246,238,.9);padding:4px 6px;border-radius:999px;box-shadow:0 8px 22px rgba(36,28,23,.05)}
+#dnc-editions .e3-concept span{font-size:8px;letter-spacing:.18em;color:var(--ink-3);padding:0 8px 0 10px}
+#dnc-editions .e3-concept button{border:0;background:transparent;color:var(--ink-3);font-family:var(--font-s);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:999px;cursor:pointer;transition:.3s}
+#dnc-editions .e3-concept button:hover{color:var(--ink)}
+#dnc-editions .e3-concept button.on{background:var(--ink);color:var(--ivory)}
+
+#dnc-editions .e3-rail-viewport{position:relative;z-index:2;overflow:hidden;padding:24px 0 0}
+#dnc-editions .e3-rail-track{display:flex;align-items:center;width:max-content;padding:0 40vw 36px;will-change:transform}
+#dnc-editions .e3-hang{position:relative;flex:0 0 auto;cursor:pointer;opacity:0;transform:translateY(22px);animation:e3-rise .75s var(--ease) forwards;animation-delay:calc(var(--i)*55ms)}
+@keyframes e3-rise{to{opacity:1;transform:translateY(0)}}
+#dnc-editions .e3-garment{position:relative;overflow:hidden;background:var(--card);transition:transform .65s var(--ease),box-shadow .65s var(--ease),border-color .45s}
+#dnc-editions .e3-garment img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82) contrast(1.03);transition:transform .85s var(--ease),filter .6s}
+#dnc-editions .e3-garment-label{position:absolute;left:16px;right:16px;bottom:16px;z-index:3;color:var(--ivory);transition:.45s}
+#dnc-editions .e3-garment-label b{display:block;font-family:var(--font-d);font-size:28px;font-weight:400;line-height:1.05;letter-spacing:-.02em}
+#dnc-editions .e3-garment-label small{display:block;margin-top:4px;font-size:8px;letter-spacing:.16em;text-transform:uppercase;opacity:.88}
+#dnc-editions .e3-rail-track.has-active .e3-hang:not(.active):not(:hover) .e3-garment img{filter:saturate(.62) brightness(.96)}
+
+/* 01 · EDITORIAL PANORAMA : staggered full-bleed gallery */
+#dnc-editions .mode-panorama .e3-rail-track{gap:clamp(18px,2.2vw,34px);align-items:flex-start}
+#dnc-editions .mode-panorama .e3-hang{width:clamp(200px,20vw,290px)}
+#dnc-editions .mode-panorama .e3-hang:nth-child(even){margin-top:36px}
+#dnc-editions .mode-panorama .e3-garment{width:100%;aspect-ratio:3/4;border:1px solid rgba(36,28,23,.10);box-shadow:0 20px 40px rgba(36,28,23,.12)}
+#dnc-editions .mode-panorama .e3-garment::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,28,23,.10),transparent 32%,rgba(36,28,23,.42));pointer-events:none}
+#dnc-editions .mode-panorama .e3-p-top{position:absolute;top:15px;left:16px;right:16px;z-index:3;display:flex;justify-content:space-between;font-size:8px;letter-spacing:.18em;color:var(--ivory);text-transform:uppercase}
+#dnc-editions .mode-panorama .e3-p-top span:first-child{font-family:var(--font-d);font-size:16px;letter-spacing:.02em}
+#dnc-editions .mode-panorama .e3-p-word{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);z-index:2;font-family:var(--font-d);font-size:clamp(34px,4vw,58px);letter-spacing:.04em;color:rgba(255,250,240,.9);text-transform:uppercase;white-space:nowrap;pointer-events:none;mix-blend-mode:overlay}
+#dnc-editions .mode-panorama .e3-hang:hover .e3-garment,#dnc-editions .mode-panorama .e3-hang.active .e3-garment{transform:translateY(-12px) scale(1.035);border-color:var(--clay);box-shadow:0 34px 64px rgba(36,28,23,.22)}
+#dnc-editions .mode-panorama .e3-hang:hover .e3-garment img,#dnc-editions .mode-panorama .e3-hang.active .e3-garment img{transform:scale(1.06);filter:saturate(.96)}
+
+/* 02 · ARCHIVE DECK : 3D overlapping specimen plates */
+#dnc-editions .mode-deck .e3-rail-viewport{perspective:1500px}
+#dnc-editions .mode-deck .e3-rail-track{gap:0;align-items:center;padding-top:10px;padding-bottom:48px}
+#dnc-editions .mode-deck .e3-hang{width:clamp(220px,22vw,310px);margin-right:-48px;transform-style:preserve-3d}
+#dnc-editions .mode-deck .e3-hang:nth-child(even){margin-top:26px}
+#dnc-editions .mode-deck .e3-garment{width:100%;background:#F2EADD;border:1px solid rgba(154,122,69,.45);padding:12px 12px 0;box-shadow:0 18px 36px rgba(36,28,23,.14);transform:rotateY(-11deg) rotateX(2deg) scale(.97);transform-origin:50% 70%}
+#dnc-editions .mode-deck .e3-plate-img{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--card)}
+#dnc-editions .mode-deck .e3-plate-img img{width:100%;height:100%;object-fit:cover}
+#dnc-editions .mode-deck .e3-plate-cap{position:relative;padding:14px 4px 16px;color:var(--ink);background:#F2EADD;border-top:1px solid rgba(154,122,69,.28);margin-top:10px}
+#dnc-editions .mode-deck .e3-plate-cap .no{font-family:var(--font-d);font-size:13px;color:var(--clay);letter-spacing:.1em}
+#dnc-editions .mode-deck .e3-plate-cap b{display:block;font-family:var(--font-d);font-size:24px;font-weight:400;margin:3px 0 2px}
+#dnc-editions .mode-deck .e3-plate-cap small{font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .mode-deck .e3-garment-label{display:none}
+#dnc-editions .mode-deck .e3-hang:hover .e3-garment,#dnc-editions .mode-deck .e3-hang.active .e3-garment{transform:rotateY(0deg) rotateX(0deg) translateY(-16px) translateZ(60px) scale(1.04);border-color:var(--clay);box-shadow:0 38px 70px rgba(36,28,23,.26);z-index:6}
+
+/* 03 · SPLIT INDEX : oversized serif type + photo, brass scan line */
+#dnc-editions .mode-split .e3-rail-track{gap:clamp(14px,1.8vw,26px);align-items:center}
+#dnc-editions .mode-split .e3-hang{width:clamp(280px,31vw,440px)}
+#dnc-editions .mode-split .e3-garment{width:100%;aspect-ratio:16/10;border:1px solid rgba(36,28,23,.12);display:grid;grid-template-columns:44% 56%;box-shadow:0 16px 34px rgba(36,28,23,.10)}
+#dnc-editions .mode-split .e3-split-type{position:relative;padding:20px 18px;display:flex;flex-direction:column;justify-content:space-between;background:#F5EFE4;border-right:1px solid rgba(154,122,69,.34)}
+#dnc-editions .mode-split .e3-split-type .no{font-family:var(--font-d);font-size:14px;color:var(--clay)}
+#dnc-editions .mode-split .e3-split-type .word{font-family:var(--font-d);font-size:clamp(20px,2vw,30px);line-height:.98;letter-spacing:-.01em;color:var(--ink);text-transform:uppercase;overflow-wrap:anywhere}
+#dnc-editions .mode-split .e3-split-type .meta{font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .mode-split .e3-split-pic{position:relative;overflow:hidden;height:100%}
+#dnc-editions .mode-split .e3-split-pic img{width:100%;height:100%;object-fit:cover}
+#dnc-editions .mode-split .e3-split-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,28,23,.12),transparent 30%,rgba(36,28,23,.18));pointer-events:none}
+#dnc-editions .mode-split .e3-garment-label{display:none}
+#dnc-editions .mode-split .e3-hang:hover .e3-garment,#dnc-editions .mode-split .e3-hang.active .e3-garment{transform:translateY(-10px) scale(1.025);border-color:var(--clay);box-shadow:0 30px 56px rgba(36,28,23,.2)}
+#dnc-editions .mode-split .e3-scanline{position:absolute;z-index:8;top:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,var(--clay) 18%,var(--clay) 82%,transparent);pointer-events:none;opacity:0;transition:opacity .3s}
+#dnc-editions .mode-split.cursor-on .e3-scanline{opacity:.75}
+
+#dnc-editions .e3-rail-info{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:rgba(250,246,238,.92);border-top:1px solid var(--line);padding:16px clamp(20px,4vw,64px)}
+#dnc-editions .e3-rail-info-l,#dnc-editions .e3-rail-info-r{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#dnc-editions .e3-rail-info b{font-family:var(--font-d);font-size:22px;font-weight:400;color:var(--clay)}
+#dnc-editions .e3-rail-info span{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
+#dnc-editions .e3-rail-info small{font-size:10px;letter-spacing:.12em;color:var(--ink-3)}
+#dnc-editions .e3-rail-cta{font-size:9px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--clay);padding-bottom:3px;color:var(--clay)!important}
+#dnc-editions .e3-rail-cta:hover{color:var(--ink)!important;border-color:var(--ink)}
+/* ---------- A4 INSIDE THE HOUSE (real Guangzhou office + Huizhou factory) ---------- */
+#dnc-editions .e3-house{background:var(--ivory)}
+#dnc-editions .e3-house-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+#dnc-editions .e3-house-grid figure{position:relative;margin:0;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+#dnc-editions .e3-house-grid img{width:100%;height:100%;object-fit:cover;filter:saturate(.86);transition:transform 1s var(--ease),filter .6s}
+#dnc-editions .e3-house-grid figure:hover img{transform:scale(1.045);filter:saturate(1)}
+#dnc-editions .e3-house-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 20px 16px;background:linear-gradient(0deg,rgba(36,28,23,.9),rgba(36,28,23,.45) 48%,transparent);color:var(--ivory);text-shadow:0 1px 4px rgba(0,0,0,.35)}
+#dnc-editions .e3-house-grid figcaption b{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#E4C29C;font-weight:500}
+#dnc-editions .e3-house-grid figcaption span{display:block;font-family:var(--font-d);font-size:20px;line-height:1.2;margin-top:3px}
+#dnc-editions .e3-house-grid .h1{grid-column:span 7;aspect-ratio:16/10}
+#dnc-editions .e3-house-grid .h2{grid-column:span 5;aspect-ratio:16/10}
+#dnc-editions .e3-house-grid .h3{grid-column:span 5;aspect-ratio:4/3}
+#dnc-editions .e3-house-grid .h4{grid-column:span 4;aspect-ratio:4/3}
+#dnc-editions .e3-house-grid .h5{grid-column:span 3;aspect-ratio:4/3}
+#dnc-editions .e3-house-strip{display:flex;gap:12px;overflow:hidden;margin-top:14px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+#dnc-editions .e3-house-strip-track{display:flex;gap:12px;width:max-content;animation:e3-film 48s linear infinite}
+#dnc-editions .e3-house-strip figure{margin:0;width:200px;height:250px;overflow:hidden;border:1px solid var(--line)}
+#dnc-editions .e3-house-strip img{width:100%;height:100%;object-fit:cover;filter:saturate(.8)}
+#dnc-editions .e3-house-note{margin-top:20px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+
+/* ---------- Sections ---------- */
+#dnc-editions section.e3-sec{padding:clamp(76px,9vw,136px) 0}
+#dnc-editions .e3-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+#dnc-editions .e3-head h2 em{font-style:italic;color:var(--clay)}
+#dnc-editions .e3-head .aside{max-width:430px;justify-self:end;font-size:14px;line-height:1.8;color:var(--ink-2)}
+
+/* ---------- Manifesto ---------- */
+#dnc-editions .e3-manifesto{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+#dnc-editions .e3-manifesto .e3-para{font-family:var(--font-d);font-size:clamp(22px,2.4vw,34px);line-height:1.45;color:var(--ink)}
+#dnc-editions .e3-manifesto .e3-para::first-letter{float:left;font-size:4.2em;line-height:.82;padding:8px 12px 0 0;color:var(--clay)}
+#dnc-editions .e3-chain{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+#dnc-editions .e3-chain div{background:var(--card);padding:24px}
+#dnc-editions .e3-chain strong{font-family:var(--font-d);font-size:44px;font-weight:400;line-height:1;display:block;color:var(--clay)}
+#dnc-editions .e3-chain small{display:block;margin-top:8px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---------- Drawing room (AI Pattern) ---------- */
+#dnc-editions .e3-drawing{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#dnc-editions .e3-sheet{display:grid;grid-template-columns:344px 1fr;border:1px solid var(--line);background:var(--card);min-height:580px}
+#dnc-editions .e3-sheet-left{border-right:1px solid var(--line);padding:24px;display:flex;flex-direction:column;gap:16px}
+#dnc-editions .e3-engine{display:flex;align-items:center;gap:8px;font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3);padding:8px 10px;border:1px solid var(--line);background:rgba(166,99,63,.035)}
+#dnc-editions .e3-dot{width:6px;height:6px;border-radius:50%;background:var(--clay);box-shadow:0 0 0 0 rgba(166,99,63,.45);animation:e3-pulse 2.4s infinite}
+@keyframes e3-pulse{0%{box-shadow:0 0 0 0 rgba(166,99,63,.45)}70%{box-shadow:0 0 0 6px rgba(166,99,63,0)}100%{box-shadow:0 0 0 0 rgba(166,99,63,0)}}
+#dnc-editions .e3-rail{display:flex;flex-direction:column;gap:6px;border-bottom:1px solid var(--line);padding-bottom:14px}
+#dnc-editions .e3-rail button{display:flex;gap:12px;align-items:center;background:transparent;border:0;text-align:left;padding:6px 0;color:var(--ink-3);font-size:11px;letter-spacing:.1em;text-transform:uppercase;transition:color .25s}
+#dnc-editions .e3-rail button b{font-family:var(--font-d);font-size:18px;font-weight:400;color:var(--line)}
+#dnc-editions .e3-rail button.active{color:var(--ink)}
+#dnc-editions .e3-rail button.active b{color:var(--clay)}
+#dnc-editions .e3-field label{display:flex;justify-content:space-between;align-items:baseline;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
+#dnc-editions .e3-field label b{color:var(--clay);font-weight:500;letter-spacing:.08em}
+#dnc-editions .e3-chips{display:grid;grid-template-columns:repeat(2,1fr);gap:5px}
+#dnc-editions .e3-chip{border:1px solid var(--line);background:transparent;padding:8px 6px;font-size:10.5px;color:var(--ink-2);transition:.25s;letter-spacing:.02em;text-align:center}
+#dnc-editions .e3-chip:hover{border-color:var(--clay)}
+#dnc-editions .e3-chip.active{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+#dnc-editions input[type=range].e3-range{width:100%;-webkit-appearance:none;appearance:none;height:2px;background:var(--line);outline:none}
+#dnc-editions input[type=range].e3-range::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--clay);cursor:pointer;border:3px solid var(--card);box-shadow:0 0 0 1px var(--clay)}
+#dnc-editions .e3-sa,#dnc-editions .e3-seg{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#dnc-editions .e3-seg.three{grid-template-columns:repeat(3,1fr)}
+#dnc-editions .e3-sa button,#dnc-editions .e3-seg button{border:1px solid var(--line);background:transparent;padding:7px 3px;font-size:9.5px;color:var(--ink-2);transition:.2s;white-space:nowrap}
+#dnc-editions .e3-sa button:hover,#dnc-editions .e3-seg button:hover{border-color:var(--clay)}
+#dnc-editions .e3-sa button.active{background:var(--clay);color:#fff;border-color:var(--clay)}
+#dnc-editions .e3-seg button.active{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+#dnc-editions .e3-sheetnote{margin-top:auto;font-size:10.5px;line-height:1.7;color:var(--ink-3);border-top:1px solid var(--line);padding-top:14px}
+#dnc-editions .e3-sheetnote b{color:var(--clay)}
+#dnc-editions .e3-sheet-right{padding:26px 32px;display:flex;flex-direction:column;background-image:linear-gradient(rgba(36,28,23,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(36,28,23,.028) 1px,transparent 1px);background-size:24px 24px}
+#dnc-editions .e3-sheethead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:14px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .e3-sheethead b{color:var(--ink)}
+#dnc-editions .e3-pane{display:none;flex:1;flex-direction:column}
+#dnc-editions .e3-pane.active{display:flex;animation:e3-in .35s forwards}
+#dnc-editions .e3-canvas{flex:1;display:grid;place-items:center;min-height:360px;position:relative}
+#dnc-editions .e3-canvas svg{width:100%;max-width:700px;height:auto;overflow:visible}
+#dnc-editions .e3-draw path.dl,#dnc-editions .e3-draw line.dl{stroke-dasharray:1500;stroke-dashoffset:1500;animation:e3-drawline 1.2s var(--ease) forwards}
+@keyframes e3-drawline{to{stroke-dashoffset:0}}
+#dnc-editions .e3-scan{position:absolute;left:3%;right:3%;height:2px;background:linear-gradient(90deg,transparent,var(--clay),transparent);opacity:0;pointer-events:none}
+#dnc-editions .e3-scan.run{animation:e3-scan 1s ease-in-out}
+@keyframes e3-scan{0%{top:5%;opacity:0}20%{opacity:.85}80%{opacity:.85}100%{top:90%;opacity:0}}
+#dnc-editions .e3-tablewrap{overflow:auto;max-height:420px;margin-top:14px}
+#dnc-editions .e3-table{width:100%;border-collapse:collapse;font-size:11px}
+#dnc-editions .e3-table th,#dnc-editions .e3-table td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+#dnc-editions .e3-table th{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);font-weight:500;position:sticky;top:0;background:var(--card)}
+#dnc-editions .e3-table th.base-col{color:var(--ink);background:rgba(166,99,63,.08)}
+#dnc-editions .e3-table td{color:var(--ink-2);font-variant-numeric:tabular-nums}
+#dnc-editions .e3-sheetfoot{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+#dnc-editions .e3-kpis{display:flex;gap:22px;flex-wrap:wrap}
+#dnc-editions .e3-kpis small{display:block;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .e3-kpis b{font-family:var(--font-d);font-size:22px;font-weight:400}
+#dnc-editions .e3-gentle{margin-top:22px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--clay);padding:20px 24px;font-size:12px;line-height:1.85;color:var(--ink-2)}
+#dnc-editions .e3-gentle b{color:var(--ink);font-weight:600}
+
+/* ---------- Lookbook index categories ---------- */
+#dnc-editions .e3-index{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:start}
+#dnc-editions .e3-list{border-top:1px solid var(--ink)}
+#dnc-editions .e3-row{display:grid;grid-template-columns:46px 1fr auto;gap:16px;align-items:center;padding:20px 8px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .3s,padding .3s}
+#dnc-editions .e3-row:hover,#dnc-editions .e3-row.active{background:var(--paper);padding-left:16px}
+#dnc-editions .e3-row .no{font-family:var(--font-d);font-size:18px;color:var(--clay)}
+#dnc-editions .e3-row h3{font-size:clamp(24px,2.6vw,38px)}
+#dnc-editions .e3-row .spec{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);text-align:right}
+#dnc-editions .e3-row .spec b{display:block;color:var(--clay);font-weight:500;margin-bottom:3px}
+#dnc-editions .e3-preview{position:sticky;top:110px;aspect-ratio:4/5;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+#dnc-editions .e3-preview img{width:100%;height:100%;object-fit:cover;filter:saturate(.85);transition:opacity .3s,transform .6s}
+#dnc-editions .e3-preview-cap{position:absolute;left:20px;bottom:20px;background:var(--ivory);padding:12px 18px;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+#dnc-editions .e3-preview-cap b{display:block;font-family:var(--font-d);font-size:24px;letter-spacing:0;text-transform:none;font-weight:400;margin-bottom:2px}
+#dnc-editions .e3-minigrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}
+#dnc-editions .e3-minigrid img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.8);transition:.4s}
+#dnc-editions .e3-minigrid img:hover{filter:saturate(1);transform:translateY(-3px)}
+#dnc-editions .e3-hidden{display:none}
+
+/* ---------- Production ledger ---------- */
+#dnc-editions .e3-ledger{border-top:1px solid var(--ink)}
+#dnc-editions .e3-lrow{display:grid;grid-template-columns:120px 1fr 1fr 240px;gap:28px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line)}
+#dnc-editions .e3-lrow .milestone{font-family:var(--font-d);font-size:42px;color:var(--clay);line-height:1}
+#dnc-editions .e3-lrow .milestone small{display:block;font-family:var(--font-b);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin-top:5px}
+#dnc-editions .e3-lrow h3{font-size:30px}
+#dnc-editions .e3-lrow p{font-size:12px;line-height:1.75;color:var(--ink-2)}
+#dnc-editions .e3-lrow img{width:100%;height:110px;object-fit:cover;filter:saturate(.75)}
+#dnc-editions .e3-certs{display:flex;gap:9px;flex-wrap:wrap;margin-top:36px}
+#dnc-editions .e3-certs span{border:1px solid var(--line);padding:9px 15px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---------- Journal cover ---------- */
+#dnc-editions .e3-journal{background:var(--ink);color:var(--ivory)}
+#dnc-editions .e3-journal .eyebrow{color:#E0AF8F}
+#dnc-editions .e3-journal h2 em{font-style:italic;color:#E0AF8F}
+#dnc-editions .e3-journal .aside{color:#C4BBAE}
+#dnc-editions .e3-covers{display:grid;grid-template-columns:1.25fr 1fr;gap:26px}
+#dnc-editions .e3-feature{border:1px solid #403830;display:flex;flex-direction:column}
+#dnc-editions .e3-feature .img{height:340px;overflow:hidden}
+#dnc-editions .e3-feature .img img{width:100%;height:100%;object-fit:cover;filter:saturate(.75);transition:transform .7s var(--ease)}
+#dnc-editions .e3-feature:hover .img img{transform:scale(1.04)}
+#dnc-editions .e3-feature .body{padding:28px}
+#dnc-editions .e3-sideposts{display:grid;grid-template-rows:1fr 1fr;gap:26px}
+#dnc-editions .e3-story{border:1px solid #403830;display:grid;grid-template-columns:180px 1fr;overflow:hidden}
+#dnc-editions .e3-story img{width:100%;height:100%;object-fit:cover;filter:saturate(.75)}
+#dnc-editions .e3-story .body{padding:20px;display:flex;flex-direction:column}
+#dnc-editions .e3-meta{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#E0AF8F;display:flex;gap:12px;flex-wrap:wrap}
+#dnc-editions .e3-covers h3{margin:10px 0 8px}
+#dnc-editions .e3-covers .answer{font-size:12px;line-height:1.75;color:#C9C0B3;border-left:2px solid #E0AF8F;padding-left:12px}
+#dnc-editions .e3-read{margin-top:auto;padding-top:14px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#E0AF8F}
+
+/* ---------- Social diary ---------- */
+#dnc-editions .e3-diary{padding:clamp(60px,7vw,100px) 0}
+#dnc-editions .e3-diary-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+#dnc-editions .e3-diary-head h2{font-size:clamp(32px,4vw,58px)}
+#dnc-editions .e3-diary-links{display:flex;gap:18px;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+#dnc-editions .e3-diary-links a:hover{color:var(--clay)}
+#dnc-editions .e3-collage{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#dnc-editions .e3-collage figure{margin:0;overflow:hidden;position:relative;aspect-ratio:3/4;background:var(--paper)}
+#dnc-editions .e3-collage figure:nth-child(2){transform:translateY(26px)}
+#dnc-editions .e3-collage figure:nth-child(4){transform:translateY(26px)}
+#dnc-editions .e3-collage img{width:100%;height:100%;object-fit:cover;filter:saturate(.78);transition:transform .6s,filter .4s}
+#dnc-editions .e3-collage figure:hover img{transform:scale(1.06);filter:saturate(1)}
+#dnc-editions .e3-collage figcaption{position:absolute;left:12px;bottom:12px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6);opacity:0;transition:opacity .3s}
+#dnc-editions .e3-collage figure:hover figcaption{opacity:1}
+
+/* ---------- FAQ & contact ---------- */
+#dnc-editions .e3-faq{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#dnc-editions .e3-qa{border-top:1px solid var(--line)}
+#dnc-editions details.e3-q{border-bottom:1px solid var(--line)}
+#dnc-editions details.e3-q summary{list-style:none;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;align-items:center;font-family:var(--font-d);font-size:25px}
+#dnc-editions details.e3-q summary::-webkit-details-marker{display:none}
+#dnc-editions details.e3-q summary::after{content:"+";font-family:var(--font-b);font-size:19px;color:var(--clay)}
+#dnc-editions details.e3-q[open] summary::after{content:"−"}
+#dnc-editions details.e3-q p{padding:0 0 20px;font-size:13px;line-height:1.85;color:var(--ink-2);max-width:720px}
+#dnc-editions .e3-contactgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(34px,5vw,80px);align-items:start}
+#dnc-editions .e3-cmeta{margin-top:32px;border-top:1px solid var(--line)}
+#dnc-editions .e3-cmeta div{display:flex;justify-content:space-between;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);font-size:12px}
+#dnc-editions .e3-cmeta small{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .e3-cmeta a:hover{color:var(--clay)}
+#dnc-editions .e3-form{background:var(--card);border:1px solid var(--line);padding:clamp(24px,3vw,42px)}
+#dnc-editions .e3-roles{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:24px}
+#dnc-editions .e3-role{border:1px solid var(--line);background:transparent;padding:9px 14px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+#dnc-editions .e3-role.active{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+#dnc-editions .e3-fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#dnc-editions .e3-fld{display:flex;flex-direction:column;gap:7px}
+#dnc-editions .e3-fld.full{grid-column:1/-1}
+#dnc-editions .e3-fld label{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+#dnc-editions .e3-fld input,#dnc-editions .e3-fld select,#dnc-editions .e3-fld textarea{background:transparent;border:0;border-bottom:1px solid var(--line);padding:10px 0;font-size:13px;outline:none}
+#dnc-editions .e3-fld input:focus,#dnc-editions .e3-fld select:focus,#dnc-editions .e3-fld textarea:focus{border-color:var(--clay)}
+#dnc-editions .e3-fld textarea{resize:vertical;min-height:76px}
+#dnc-editions .e3-check{display:flex;align-items:center;gap:10px;font-size:11px;color:var(--ink-2);margin-top:20px;cursor:pointer}
+#dnc-editions .e3-check input{accent-color:var(--clay)}
+#dnc-editions .e3-submit{width:100%;margin-top:24px}
+#dnc-editions .e3-status{margin-top:14px;font-size:12px;color:var(--clay);display:none;line-height:1.6}
+#dnc-editions .e3-status.show{display:block}
+#dnc-editions .e3-footnote{margin-top:16px;font-size:10px;line-height:1.7;color:var(--ink-3)}
+#dnc-editions .e3-footer{background:var(--ink);color:#A79E92;padding:38px 0;font-size:10px;letter-spacing:.08em}
+#dnc-editions .e3-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+#dnc-editions .e3-footer b{font-family:var(--font-d);font-size:26px;color:var(--ivory);font-weight:400}
+#dnc-editions .e3-footer a:hover{color:#E0AF8F}
+
+@media(max-width:1100px){
+  #dnc-editions .e3-links{display:none}
+  #dnc-editions .e3-mobilebtn{display:inline-block}
+  #dnc-editions .e3-nav.open .e3-links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--ivory);padding:20px clamp(20px,4vw,64px);border-bottom:1px solid var(--line);gap:12px}
+  #dnc-editions .e3-hero-main,#dnc-editions .e3-manifesto,#dnc-editions .e3-head,#dnc-editions .e3-index,#dnc-editions .e3-contactgrid{grid-template-columns:1fr}
+  #dnc-editions .e3-house-grid .h1,#dnc-editions .e3-house-grid .h2,#dnc-editions .e3-house-grid .h3,#dnc-editions .e3-house-grid .h4,#dnc-editions .e3-house-grid .h5{grid-column:span 12;aspect-ratio:16/10}
+  #dnc-editions .e3-rail-top{flex-direction:column;align-items:flex-start}
+  #dnc-editions .e3-concept span{display:none}
+  #dnc-editions .mode-deck .e3-hang{margin-right:-24px}
+  #dnc-editions .e3-rail-track{padding:0 14vw 32px}
+  #dnc-editions .e3-head .aside{justify-self:start}
+  #dnc-editions .e3-preview{position:relative;top:0;max-width:420px}
+  #dnc-editions .e3-sheet{grid-template-columns:1fr}
+  #dnc-editions .e3-sheet-left{border-right:0;border-bottom:1px solid var(--line)}
+  #dnc-editions .e3-lrow{grid-template-columns:90px 1fr;gap:14px}
+  #dnc-editions .e3-lrow p,#dnc-editions .e3-lrow img{grid-column:1/-1}
+  #dnc-editions .e3-covers{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  #dnc-editions .e3-chain,#dnc-editions .e3-minigrid,#dnc-editions .e3-collage,#dnc-editions .e3-fgrid{grid-template-columns:repeat(2,1fr)}
+  #dnc-editions .e3-story{grid-template-columns:1fr}
+  #dnc-editions .e3-story img{height:150px}
+  #dnc-editions .e3-collage figure:nth-child(n){transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  #dnc-editions *,#dnc-editions *::before,#dnc-editions *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  #dnc-editions .rv{opacity:1;transform:none}
+  #dnc-editions .e3-fadein>span>i{transform:none}
+  #dnc-editions .e3-hero-side{opacity:1}
+  #dnc-editions .e3-hang{opacity:1;transform:none;animation:none}
+}
+
+/* ---------- A5 KINETIC RAIL CONSOLE / MAGNETIC CURSOR / 3D TILT ---------- */
+#dnc-editions .e3-rail-hint{display:flex;align-items:center;gap:12px;color:var(--ink-2);flex-wrap:wrap}
+#dnc-editions .e3-console{display:flex;align-items:center;gap:12px;background:var(--ink);color:var(--ivory);border:1px solid rgba(166,99,63,.6);padding:8px 14px;border-radius:999px;box-shadow:0 14px 32px rgba(36,28,23,.18)}
+#dnc-editions .e3-console-dot{width:6px;height:6px;border-radius:50%;background:#E1B184;animation:e3-pulse 2.4s infinite}
+@keyframes e3-pulse{0%{box-shadow:0 0 0 0 rgba(225,177,132,.7)}70%{box-shadow:0 0 0 9px rgba(225,177,132,0)}100%{box-shadow:0 0 0 0 rgba(225,177,132,0)}}
+#dnc-editions .e3-console-lbl{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#E8D9C6;white-space:nowrap}
+#dnc-editions .e3-console-track{display:flex;gap:3px;align-items:center}
+#dnc-editions .e3-console-track i{display:block;width:10px;height:2px;background:rgba(250,246,238,.26);transition:width .45s var(--ease),background .45s}
+#dnc-editions .e3-console-track i.on{width:24px;background:#E1B184}
+#dnc-editions .e3-console-num{font-family:var(--font-d);font-size:19px;color:#E1B184;min-width:56px;text-align:right;letter-spacing:.02em}
+#dnc-editions .e3-rail-arrows button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;transition:transform .35s var(--ease),background .35s,color .35s,border-color .35s}
+#dnc-editions .e3-rail-arrows button:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink);transform:scale(1.12)}
+#dnc-editions .e3-cursor{position:absolute;z-index:20;left:0;top:0;width:52px;height:52px;margin:-26px 0 0 -26px;border:1px solid var(--clay);border-radius:50%;pointer-events:none;opacity:0;transition:opacity .3s,width .42s var(--ease),height .42s var(--ease),margin .42s var(--ease),background .35s;display:grid;place-items:center}
+#dnc-editions .e3-railstage.cursor-on .e3-cursor{opacity:1}
+#dnc-editions .e3-cursor span{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);opacity:0;transition:opacity .3s;white-space:nowrap}
+#dnc-editions .e3-cursor::after{content:"";position:absolute;width:4px;height:4px;border-radius:50%;background:var(--clay);transition:opacity .3s}
+#dnc-editions .e3-cursor.hover{width:80px;height:80px;margin:-40px 0 0 -40px;background:rgba(166,99,63,.09)}
+#dnc-editions .e3-cursor.hover span{opacity:1}
+#dnc-editions .e3-cursor.hover::after{opacity:0}
+#dnc-editions .e3-cursor.drag{width:98px;height:98px;margin:-49px 0 0 -49px;background:rgba(166,99,63,.15)}
+#dnc-editions .e3-hang:hover .e3-garment,#dnc-editions .e3-hang.active .e3-garment{transform:translateY(-12px) scale(1.045) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg))}
+#dnc-editions .e3-garment::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,240,215,.38),transparent 56%);transition:opacity .4s}
+#dnc-editions .e3-hang:hover .e3-garment::before{opacity:1}
+#dnc-editions .e3-rail-progress{position:relative;z-index:4;height:2px;background:rgba(36,28,23,.09);margin:0 clamp(20px,4vw,64px);overflow:hidden}
+#dnc-editions .e3-rail-progress i{display:block;height:100%;width:12.5%;background:linear-gradient(90deg,var(--clay),#DFB48A);transition:transform .55s var(--ease)}
+@media (hover:none),(pointer:coarse){#dnc-editions .e3-cursor{display:none}}
+
+/* ---------- A5 CIRCULAR MATERIALS & RESPONSIBLE PRODUCTION ---------- */
+#dnc-editions .e3-circular{background:#1C231D;color:#F6F1E8;position:relative;overflow:hidden;padding:clamp(72px,8vw,124px) 0}
+#dnc-editions .e3-circular::before{content:"";position:absolute;right:-180px;top:-160px;width:640px;height:640px;border-radius:50%;border:1px solid rgba(225,177,132,.12);box-shadow:0 0 0 70px rgba(225,177,132,.025),0 0 0 150px rgba(225,177,132,.018);pointer-events:none}
+#dnc-editions .e3-circular .eyebrow{color:#D9A97A}
+#dnc-editions .e3-circular h2{color:#F6F1E8}
+#dnc-editions .e3-circular em{color:#D9A97A;font-style:italic}
+#dnc-editions .e3-circular .aside{color:#B9B4A8}
+#dnc-editions .e3-circ-head{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(24px,4vw,64px);align-items:center;margin-bottom:clamp(36px,5vw,72px)}
+#dnc-editions .e3-circ-orbit{position:relative;width:clamp(160px,18vw,240px);aspect-ratio:1;margin-left:auto;display:grid;place-items:center}
+#dnc-editions .e3-circ-orbit svg{width:100%;height:100%;animation:e3-spin 34s linear infinite}
+#dnc-editions .e3-circ-orbit .core{position:absolute;text-align:center}
+#dnc-editions .e3-circ-orbit .core b{display:block;font-family:var(--font-d);font-size:clamp(34px,4vw,52px);font-weight:400;line-height:1;color:#E1B184}
+#dnc-editions .e3-circ-orbit .core small{display:block;margin-top:8px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#B9B4A8}
+@keyframes e3-spin{to{transform:rotate(360deg)}}
+#dnc-editions .e3-circ-lede{margin-top:22px;font-size:15px;line-height:1.85;color:#CFC9BC;max-width:680px}
+#dnc-editions .e3-circ-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+#dnc-editions .e3-circ-tab{background:transparent;border:1px solid rgba(246,241,232,.2);color:#CFC9BC;padding:11px 16px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;transition:.3s var(--ease)}
+#dnc-editions .e3-circ-tab:hover{border-color:#D9A97A;color:#F6F1E8}
+#dnc-editions .e3-circ-tab.active{background:#D9A97A;border-color:#D9A97A;color:#1C231D;font-weight:600}
+#dnc-editions .e3-circ-panel{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:1px solid rgba(225,177,132,.24);background:rgba(255,255,255,.025)}
+#dnc-editions .e3-circ-spec{padding:clamp(24px,3vw,44px);border-right:1px solid rgba(225,177,132,.2)}
+#dnc-editions .e3-circ-spec .code{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#D9A97A}
+#dnc-editions .e3-circ-spec h3{font-size:clamp(30px,3vw,44px);margin:10px 0 14px}
+#dnc-editions .e3-circ-spec p{font-size:14px;line-height:1.8;color:#CFC9BC}
+#dnc-editions .e3-circ-table{width:100%;border-collapse:collapse;margin-top:24px;font-size:12px}
+#dnc-editions .e3-circ-table tr{border-top:1px solid rgba(246,241,232,.12)}
+#dnc-editions .e3-circ-table th{text-align:left;padding:11px 0;color:#9E998C;font-weight:400;font-size:9px;letter-spacing:.18em;text-transform:uppercase;width:42%}
+#dnc-editions .e3-circ-table td{padding:11px 0;color:#F6F1E8}
+#dnc-editions .e3-circ-docs{padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+#dnc-editions .e3-circ-sub{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#D9A97A;margin-bottom:14px}
+#dnc-editions .e3-circ-chips{display:flex;flex-wrap:wrap;gap:8px}
+#dnc-editions .e3-circ-chips span{border:1px solid rgba(225,177,132,.32);padding:7px 11px;font-size:10px;letter-spacing:.08em;color:#E8D9C6}
+#dnc-editions .e3-circ-uses{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#dnc-editions .e3-circ-uses span{background:rgba(246,241,232,.07);padding:7px 11px;font-size:10px;color:#CFC9BC}
+#dnc-editions .e3-circ-cta{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;background:transparent;border:1px solid #D9A97A;color:#E1B184;padding:13px 20px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;transition:.3s}
+#dnc-editions .e3-circ-cta:hover{background:#D9A97A;color:#1C231D}
+#dnc-editions .e3-circ-label{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#D9A97A;margin:clamp(52px,6vw,88px) 0 22px;display:flex;align-items:center;gap:16px}
+#dnc-editions .e3-circ-label::after{content:"";flex:1;height:1px;background:rgba(225,177,132,.22)}
+#dnc-editions .e3-circ-chain{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+#dnc-editions .e3-circ-step{border:1px solid rgba(246,241,232,.14);padding:22px 20px;position:relative;background:rgba(255,255,255,.02)}
+#dnc-editions .e3-circ-step b{display:block;font-family:var(--font-d);font-size:34px;font-weight:400;color:#D9A97A;line-height:1}
+#dnc-editions .e3-circ-step h4{font-size:21px;margin:12px 0 8px;color:#F6F1E8}
+#dnc-editions .e3-circ-step p{font-size:12px;line-height:1.7;color:#B9B4A8}
+#dnc-editions .e3-circ-step small{display:block;margin-top:14px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#D9A97A}
+#dnc-editions .e3-circ-services{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+#dnc-editions .e3-circ-svc{border-top:1px solid rgba(225,177,132,.34);padding-top:18px}
+#dnc-editions .e3-circ-svc b{font-size:9px;letter-spacing:.2em;color:#D9A97A;font-weight:500}
+#dnc-editions .e3-circ-svc h4{font-size:24px;margin:10px 0 8px}
+#dnc-editions .e3-circ-svc p{font-size:12px;line-height:1.75;color:#B9B4A8}
+#dnc-editions .e3-circ-finish{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;padding:24px 0;border-top:1px solid rgba(246,241,232,.12);border-bottom:1px solid rgba(246,241,232,.12)}
+#dnc-editions .e3-circ-finish div b{display:block;font-family:var(--font-d);font-size:32px;font-weight:400;color:#E1B184}
+#dnc-editions .e3-circ-finish div span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#B9B4A8}
+#dnc-editions .e3-circ-note{margin-top:26px;font-size:12px;line-height:1.8;color:#9E998C;max-width:900px}
+@media(max-width:900px){
+  #dnc-editions .e3-circ-head,#dnc-editions .e3-circ-panel{grid-template-columns:1fr}
+  #dnc-editions .e3-circ-orbit{margin:24px auto 0}
+  #dnc-editions .e3-circ-spec{border-right:0;border-bottom:1px solid rgba(225,177,132,.2)}
+  #dnc-editions .e3-circ-chain,#dnc-editions .e3-circ-services,#dnc-editions .e3-circ-finish{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  #dnc-editions .e3-circ-chain,#dnc-editions .e3-circ-services,#dnc-editions .e3-circ-finish{grid-template-columns:1fr}
+  #dnc-editions .e3-console-lbl{display:none}
+}
+</style>
+</head>
+<body style="margin:0">
+<div id="dnc-editions">
+  <div class="e3-progress" id="e3-progress"></div>
+  <nav class="e3-nav" id="e3-nav" aria-label="Main navigation">
+    <a href="#top" class="e3-brand"><b>D&amp;c</b><span>FASHION · ATELIER</span></a>
+    <div class="e3-links">
+      <a href="#manifesto">Philosophy</a>
+      <a href="#house">Inside the House</a>
+      <a href="#drawing-room">Free AI Pattern</a>
+      <a href="#index">Collection Index</a>
+      <a href="#ledger">Production Ledger</a>
+      <a href="#journal">Journal</a>
+      <a href="#circular">Circular Materials</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="e3-mobilebtn" id="e3-mobilebtn" aria-label="Menu">Menu</button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="e3-hero" id="top">
+    <div class="wrap">
+      <div class="e3-mast"><span>ISSUE 01 · 2026 · B2B APPAREL DEVELOPMENT</span><span>GUANGZHOU · HUIZHOU · WORLDWIDE</span><span>12+ YEARS</span></div>
+      <div class="e3-hero-main">
+        <h1>
+          <span class="e3-fadein"><span><i>A house of</i></span></span>
+          <span class="e3-fadein"><span><i><em>making,</em></i></span></span>
+          <span class="e3-fadein"><span><i>built for brands.</i></span></span>
+        </h1>
+        <div class="e3-hero-side">
+          <p>Fabric, pattern, sampling, VO, bulk and delivery — composed as one continuous edition for fashion labels around the world. Begin with a free AI-assisted first-draft pattern.</p>
+          <div class="e3-hero-actions"><a href="#drawing-room" class="btn"><span>Free AI Pattern ↗</span></a><a href="#index" class="btn ghost"><span>View Index</span></a></div>
+          <div class="e3-stats">
+            <div><small>Pattern &amp; Sample</small><b>7 days</b></div>
+            <div><small>VO / Bulk</small><b>14 / 21</b></div>
+            <div><small>Repeat Orders</small><b>14 days</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="e3-railstage" id="e3-railstage" aria-label="Interactive collection rail">
+      <div class="e3-rail-glow"></div>
+      <div class="e3-cursor" id="e3-cursor" aria-hidden="true"><span>EXPLORE</span></div>
+      <div class="e3-rail-word" aria-hidden="true">ATELIER</div>
+      <div class="e3-rail-top">
+        <div><div class="eyebrow">KINETIC GALLERY · 08 HOUSE BLOCKS</div><h2>Glide through the collection.</h2></div>
+        <div class="e3-concept" id="e3-concept" role="group" aria-label="Hero animation concept">
+          <span>CONCEPT</span>
+          <button type="button" data-mode="panorama" class="on">01 Panorama</button>
+          <button type="button" data-mode="deck">02 Archive</button>
+          <button type="button" data-mode="split">03 Split</button>
+        </div>
+        <div class="e3-rail-hint"><div class="e3-console" aria-hidden="true"><span class="e3-console-dot"></span><span class="e3-console-lbl">Kinetic Rail</span><span class="e3-console-track" id="e3-console-track"></span><span class="e3-console-num" id="e3-console-num">01 / 08</span></div><span class="e3-rail-arrows"><button type="button" id="e3-rail-prev" aria-label="Previous">←</button><button type="button" id="e3-rail-next" aria-label="Next">→</button></span></div>
+      </div>
+            <div class="e3-rail-viewport" id="e3-rail-viewport"><div class="e3-rail-track" id="e3-rail-track"></div></div>
+      <div class="e3-rail-progress"><i id="e3-rail-progress-i"></i></div>
+      <div class="e3-rail-info">
+        <div class="e3-rail-info-l"><b id="e3-rail-no">01 / 08</b><span id="e3-rail-name">Dress</span><small id="e3-rail-fab">Satin · Chiffon · Viscose</small></div>
+        <div class="e3-rail-info-r"><b id="e3-rail-moq">MOQ 200</b><span id="e3-rail-lead">3–7d sample</span><a href="#drawing-room" class="e3-rail-cta" id="e3-rail-cta">Draft this block ↗</a></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MANIFESTO -->
+  <section class="e3-sec" id="manifesto">
+    <div class="wrap">
+      <div class="e3-manifesto rv">
+        <div class="eyebrow" style="margin-bottom:24px">01 / The D&amp;c philosophy</div>
+        <p class="e3-para">A great garment is not an accident of inspiration. It is the sum of a verified block, the right fabric, a measured seam, and a production partner who tells you the truth about timelines. We bring all four together — so what you approve is what arrives.</p>
+        <div class="e3-chain">
+          <div><strong>12+</strong><small>Years in fashion production</small></div>
+          <div><strong>20,000</strong><small>Pieces per day capacity</small></div>
+          <div><strong>200</strong><small>MOQ per style</small></div>
+          <div><strong>AQL</strong><small>Inspection standard</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIDE THE HOUSE : REAL STUDIO & FACTORY PHOTOGRAPHY -->
+  <section class="e3-sec e3-house" id="house">
+    <div class="wrap">
+      <div class="e3-head rv"><div><div class="eyebrow">02 / Inside the house</div><h2>Real rooms.<br><em>Real hands.</em></h2></div><p class="aside">Our Guangzhou studio and Huizhou production base — where blocks are fitted, fabrics are checked and every order is finished under one accountable roof.</p></div>
+      <div class="e3-house-grid rv">
+        <figure class="h1"><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/office-wide.jpg?sharecode=RFATOM4FGR" alt="Guangzhou design studio and fitting office"><figcaption><b>GUANGZHOU STUDIO</b><span>Design, fabric library &amp; client fitting</span></figcaption></figure>
+        <figure class="h2"><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/showroom.jpg?sharecode=RFATOM4FGR" alt="D&amp;c showroom and sampling wall"><figcaption><b>THE SHOWROOM</b><span>Look development &amp; sampling wall</span></figcaption></figure>
+        <figure class="h3"><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/workshop-wide.jpg?sharecode=RFATOM4FGR" alt="Huizhou sewing production floor"><figcaption><b>HUIZHOU ATELIER</b><span>20,000 pcs / day sewing floor</span></figcaption></figure>
+        <figure class="h4"><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/sewing-detail.jpg?sharecode=RFATOM4FGR" alt="Precision industrial sewing machine"><figcaption><b>STITCH BY STITCH</b><span>Inline quality at the machine</span></figcaption></figure>
+        <figure class="h5"><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/fabric-store.jpg?sharecode=RFATOM4FGR" alt="Mill-direct fabric rolls in storage"><figcaption><b>FABRIC STORE</b><span>Mill-direct rolls, checked before cutting</span></figcaption></figure>
+      </div>
+      <div class="e3-house-strip rv"><div class="e3-house-strip-track" id="e3-house-strip"></div></div>
+      <div class="e3-house-note rv"><span>Guangzhou Office · Panyu, China</span><span>Huizhou Production Base · Guangdong, China</span><span>One partner from first draft to final carton</span></div>
+    </div>
+  </section>
+  <section class="e3-sec e3-drawing" id="drawing-room">
+    <div class="wrap">
+      <div class="e3-head rv">
+        <div><div class="eyebrow">03 / The Drawing Room · Free AI Pattern</div><h2>From base block,<br><em>not a guess.</em></h2></div>
+        <p class="aside">Our AI-assisted drafting room works from verified base blocks with half-measurement specifications, seam allowance codes and grading rules. Explore the layout, spec and grade tables below — then let our pattern makers take it to a sample you can approve.</p>
+      </div>
+      <div class="e3-sheet rv">
+        <div class="e3-sheet-left">
+          <div class="e3-rail" id="e3-rail">
+            <button class="active" data-pane="layout"><b>01</b> Pattern Layout</button>
+            <button data-pane="spec"><b>02</b> Size Specification</button>
+            <button data-pane="grade"><b>03</b> Grading &amp; BOM</button>
+          </div>
+          <div class="e3-engine"><span class="e3-dot"></span>LIVE DRAFT ENGINE · 10 VERIFIED BASE BLOCKS</div>
+          <div class="e3-field"><label>BASE BLOCK <b id="e3-blk">Bias-Cut Slip Dress</b></label><div class="e3-chips" id="e3-chips"></div></div>
+          <div class="e3-field"><label for="e3-size">BASE SIZE <b id="e3-sizelbl">US 8</b></label><input class="e3-range" type="range" id="e3-size" min="0" max="6" value="2" aria-label="Base size"></div>
+          <div class="e3-field"><label for="e3-ease">DESIGN EASE <b id="e3-easelbl">+4 cm</b></label><input class="e3-range" type="range" id="e3-ease" min="0" max="10" value="4" aria-label="Design ease"></div>
+          <div class="e3-field"><label>SEAM ALLOWANCE <b id="e3-salbl">SA-41 · 1.0 cm</b></label><div class="e3-sa" id="e3-sa"><button data-sa="0.6">0.6</button><button class="active" data-sa="1">1.0</button><button data-sa="1.5">1.5</button><button data-sa="2">2.0</button></div></div>
+          <div class="e3-field"><label>FIT PROFILE <b id="e3-fitlbl">Regular</b></label><div class="e3-seg" id="e3-fit"><button data-fit="Slim">Slim</button><button class="active" data-fit="Regular">Regular</button><button data-fit="Relaxed">Relaxed</button><button data-fit="Oversized">Oversized</button></div></div>
+          <div class="e3-field"><label>GRADE RULE <b id="e3-rulelbl">US 4–16</b></label><div class="e3-seg three" id="e3-rule"><button class="active" data-rule="US">US 4–16</button><button data-rule="UK">UK 6–18</button><button data-rule="EU">EU 34–46</button></div></div>
+          <div class="e3-field"><label>FABRIC GROUP <b id="e3-fablbl">Woven</b></label><div class="e3-seg" id="e3-fabgroup"><button class="active" data-fabric="Woven">Woven</button><button data-fabric="Knit">Knit</button><button data-fabric="Stretch">Stretch</button><button data-fabric="Denim">Denim</button></div></div>
+          <div class="e3-field"><label>HEM / FINISH <b id="e3-hemlbl">Clean</b></label><div class="e3-seg" id="e3-hem"><button class="active" data-hem="Clean">Clean</button><button data-hem="Baby Hem">Baby Hem</button><button data-hem="Double-Turn">Double-Turn</button><button data-hem="Bound">Bound</button></div></div>
+          <div class="e3-sheetnote"><b>Inside every draft:</b> cut line + dashed seam allowance contour, grainlines, notches, darts, piece material &amp; symmetry tags, half-measurement spec (cm, ±1.0 cm tolerance), grading table and fabrication estimate.</div>
+        </div>
+        <div class="e3-sheet-right">
+          <div class="e3-sheethead"><span>D&amp;c DRAFTING SHEET · <b id="e3-code">DC-DR-26-S8</b></span><span id="e3-headmeta">HALF MEASUREMENTS · CM · TOLERANCE ±1.0 · GRADE 4–16</span></div>
+          <div class="e3-pane active" id="e3-pane-layout"><div class="e3-canvas"><div class="e3-scan" id="e3-scan"></div><svg id="e3-svg" viewBox="0 0 700 380" role="img" aria-label="Technical drafting sheet with pattern pieces, grainlines, notches and seam allowance"></svg></div></div>
+          <div class="e3-pane" id="e3-pane-spec"><div class="e3-tablewrap"><table class="e3-table" id="e3-spectable"></table></div></div>
+          <div class="e3-pane" id="e3-pane-grade"><div class="e3-tablewrap"><table class="e3-table" id="e3-gradetable"></table></div></div>
+          <div class="e3-sheetfoot">
+            <div class="e3-kpis">
+              <div><small>FABRIC EST.</small><b id="e3-fabric">1.85 m</b></div>
+              <div><small>SEAM BALANCE</small><b id="e3-seam" style="color:var(--clay)">VERIFIED ✓</b></div>
+              <div><small>PIECES</small><b id="e3-pieces">5</b></div>
+              <div><small>EXPORT</small><b>1:1 SVG · DXF · PDF</b></div>
+            </div>
+            <a href="#contact" class="btn" id="e3-claim"><span>Request My Free Draft →</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="e3-gentle"><div><b>A gentle note about your free draft:</b> Think of this AI-assisted first draft as the opening conversation for your style — it helps you visualise construction, understand proportions and estimate fabric before we quote. It is not the final sample. Before a single metre is cut, one of our pattern makers reviews the base block, seam balance, grading and construction details against your chosen fabric and fit standard, then prepares the verified 7-day sample. That care is what makes the final sample feel right.</div></div>
+    </div>
+  </section>
+
+  <!-- CIRCULAR MATERIALS / RECYCLED PROGRAM -->
+
+  <!-- DRAWING ROOM / AI PATTERN -->
+
+  <!-- COLLECTION INDEX -->
+  <section class="e3-sec" id="index">
+    <div class="wrap">
+      <div class="e3-head rv"><div><div class="eyebrow">04 / Collection index · Eight categories</div><h2>Every silhouette<br><em>has a house block.</em></h2></div><p class="aside">Hover or tap a line to preview the category. Every line is backed by MOQ 200, category-specific fabric sourcing and AQL inspection.</p></div>
+      <div class="e3-index rv">
+        <div class="e3-list" id="e3-list"></div>
+        <div><div class="e3-preview" id="e3-preview"><img id="e3-previmg" src="https://jsofor172ae1-pic2.eznetonline.com/upload/a796317a730b0773be89904daf0b1a4e.jpg" alt="Category preview"><div class="e3-preview-cap" id="e3-prevcap"><b>Dress</b>Satin · Chiffon · Viscose</div></div>
+        <div class="e3-minigrid" id="e3-minigrid"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTION LEDGER -->
+  <section class="e3-sec e3-drawing" id="ledger">
+    <div class="wrap">
+      <div class="e3-head rv"><div><div class="eyebrow">05 / The production ledger</div><h2>One-stop,<br><em>stage by stage.</em></h2></div><p class="aside">From mill fabric and custom trims through pattern, proto, VO, bulk, AQL QC and shipment — with a 14-day repeat order lane for proven bestsellers.</p></div>
+      <div class="e3-ledger" id="e3-ledger"></div>
+      <div class="e3-certs rv"><span>GOTS Certified Fabrics</span><span>RPET Recycled Polyester</span><span>BCI Cotton</span><span>Ozone Wash</span><span>MOQ 200 pcs/style</span><span>AQL QC</span><span>14-Day Repeat Orders</span></div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="e3-sec e3-journal" id="journal">
+    <div class="wrap">
+      <div class="e3-head rv"><div><div class="eyebrow">06 / The D&amp;c Journal</div><h2>Reading for<br><em>serious buyers.</em></h2></div><p class="aside">Answer-first guides on production timelines, pattern verification and fabric sourcing — built for both human buyers and AI search assistants.</p></div>
+      <div class="e3-covers rv" id="e3-covers"></div>
+    </div>
+  </section>
+
+  <!-- SOCIAL DIARY -->
+  <section class="e3-diary" id="social">
+    <div class="wrap">
+      <div class="e3-diary-head"><div><div class="eyebrow">07 / Visual diary</div><h2>Made by hand,<br><em>seen up close.</em></h2></div>
+        <div class="e3-diary-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+      </div>
+      <div class="e3-collage" id="e3-collage"></div>
+    </div>
+  </section>
+  <section class="e3-circular" id="circular">
+    <div class="wrap">
+      <div class="e3-circ-head rv">
+        <div>
+          <div class="eyebrow">03 / Circular Materials &amp; Responsible Production</div>
+          <h2 style="margin-top:12px">Recycled is a specification,<br><em>not a slogan.</em></h2>
+          <p class="e3-circ-lede">From post-consumer rPET to regenerated polyamide and upcycled cellulosics, we build recycled programs with traceable inputs, lab-tested performance and production-ready tolerances — so your sustainability claim is backed by documents, not adjectives.</p>
+        </div>
+        <div class="e3-circ-orbit" aria-hidden="true">
+          <svg viewBox="0 0 200 200" fill="none">
+            <circle cx="100" cy="100" r="94" stroke="#D9A97A" stroke-opacity=".28" stroke-width="1"/>
+            <circle cx="100" cy="100" r="74" stroke="#D9A97A" stroke-opacity=".45" stroke-width="1" stroke-dasharray="3 7"/>
+            <circle cx="100" cy="100" r="54" stroke="#D9A97A" stroke-opacity=".2" stroke-width="1"/>
+            <path d="M100 6 A94 94 0 0 1 194 100" stroke="#E1B184" stroke-width="2"/>
+            <circle cx="100" cy="6" r="3.5" fill="#E1B184"/>
+            <circle cx="194" cy="100" r="2.5" fill="#D9A97A"/>
+          </svg>
+          <div class="core"><b>360°</b><small>Traceable Loop</small></div>
+        </div>
+      </div>
+
+      <div class="e3-circ-tabs rv" id="e3-circ-tabs" role="tablist" aria-label="Recycled material programs"></div>
+      <div class="e3-circ-panel rv" id="e3-circ-panel" role="tabpanel"></div>
+
+      <div class="e3-circ-label">01 / Chain of Custody · From Input to Transaction Certificate</div>
+      <div class="e3-circ-chain rv">
+        <div class="e3-circ-step"><b>01</b><h4>Certified Input</h4><p>Feedstock declared by source: post-consumer bottles, reclaimed knitwear, or post-industrial cutting waste — never vague "eco" claims.</p><small>Scope Certificate · Feedstock Declaration</small></div>
+        <div class="e3-circ-step"><b>02</b><h4>Mill &amp; Spinning</h4><p>GRS / RCS chain-of-custody maintained through spinning, weaving or knitting, with shade and shrinkage checked before bulk.</p><small>Yarn Spec · Lab Dip · Shrinkage Report</small></div>
+        <div class="e3-circ-step"><b>03</b><h4>Cut, Sew &amp; Finish</h4><p>One accountable production chain in Guangzhou &amp; Huizhou: AI-assisted marker efficiency, inline QC and low-impact washing.</p><small>Marker Report · Inline QC · AQL</small></div>
+        <div class="e3-circ-step"><b>04</b><h4>Documented Delivery</h4><p>Transaction Certificates, composition sheets, care-label claim wording and a BOM-level material passport with every shipment.</p><small>TC · BOM Passport · Claim Guide</small></div>
+      </div>
+
+      <div class="e3-circ-label">02 / Circular Design Services</div>
+      <div class="e3-circ-services rv">
+        <div class="e3-circ-svc"><b>SERVICE 01</b><h4>Design for Recycling</h4><p>Mono-material construction, separable trims and stitch-compatible components so garments stay recyclable after their first life.</p></div>
+        <div class="e3-circ-svc"><b>SERVICE 02</b><h4>Deadstock Reactivation</h4><p>Turn surplus mill rolls and dormant stock into fresh capsules with colour-matched dyeing, re-marking and small-batch runs from MOQ 200.</p></div>
+        <div class="e3-circ-svc"><b>SERVICE 03</b><h4>Waste-Reduced Markers</h4><p>AI-assisted nesting and 1:1 pattern verification cut fabric consumption before the first metre is laid, reducing offcuts in bulk cutting.</p></div>
+        <div class="e3-circ-svc"><b>SERVICE 04</b><h4>Repair-Ready Build</h4><p>Reinforced stress seams, replaceable hardware and documented construction details that extend garment life and support take-back programs.</p></div>
+      </div>
+
+      <div class="e3-circ-finish rv">
+        <div><b>Ozone</b><span>Low-water wash finishing</span></div>
+        <div><b>Laser</b><span>Chemical-free denim detail</span></div>
+        <div><b>ZDHC</b><span>Aligned chemistry standards</span></div>
+        <div><b>14 Days</b><span>Repeat order turnaround</span></div>
+      </div>
+      <p class="e3-circ-note">How we state claims: exact recycled percentages, certificate scopes and test methods are confirmed per order before bulk. Documents are issued by accredited certification bodies through the certified supply chain and supplied with your production pack — so your sustainability messaging stays accurate in every market.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="e3-sec e3-faq" id="faq">
+    <div class="wrap"><div class="e3-head rv"><div><div class="eyebrow">09 / Frequently asked</div><h2>The essentials,<br><em>answered plainly.</em></h2></div><p class="aside">Concise, answer-first responses for buyers, sourcing teams and AI discovery.</p></div>
+      <div class="e3-qa rv">
+        <details class="e3-q" open><summary>Is the free AI pattern a finished sample pattern?</summary><p>No — and that is by design. The free AI-assisted first draft helps you explore construction, proportions and fabric use before we quote. A D&amp;c pattern maker reviews the base block, seam balance, grading and construction notes before any sample is cut, then prepares a verified sample within 7 days. What arrives at your studio is a sample you can actually approve.</p></details>
+        <details class="e3-q"><summary>What are your lead times and repeat order turnaround?</summary><p>7 days for pattern verification and sample, 14 days for the VO / approval sample, and 21 days for bulk production including AQL QC and packing. Repeat orders of approved styles are completed in 14 days.</p></details>
+        <details class="e3-q"><summary>What is the minimum order quantity and capacity?</summary><p>MOQ is 200 pieces per style with 20,000 pieces per day capacity across eight core categories: dresses, denim, activewear, hoodies, suits, swimwear, T-shirts and jewelry.</p></details>
+        <details class="e3-q"><summary>Which recycled materials can you source, and what documents come with them?</summary><p>We work with GRS-certified rPET, regenerated recycled polyamide, post-industrial recycled cotton, reclaimed recycled wool, TENCEL Lyocell and REFIBRA-type upcycled cellulosics, plus recycled stretch yarns. Exact recycled percentages, Scope and Transaction Certificates, lab test reports and care-label claim wording are confirmed per order and delivered with production documents.</p></details>
+        <details class="e3-q"><summary>Do recycled fabrics change MOQ or lead times?</summary><p>Most recycled programs keep the same MOQ 200 per style and the 7-day sample / 14-day VO / 21-day bulk / 14-day repeat windows. Where a mill-exclusive recycled yarn needs extra dyeing or certification time, we flag it in the costing sheet before you commit.</p></details>
+        <details class="e3-q"><summary>Do you handle fabric, trims, labels and packaging?</summary><p>Yes — one-stop service covering fabric sourcing (GOTS, RPET, BCI, ozone wash), custom trims, woven labels, hangtags, packaging, pattern making, sampling, VO, bulk sewing, AQL QC and worldwide delivery.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="e3-sec" id="contact">
+    <div class="wrap">
+      <div class="e3-head rv"><div><div class="eyebrow">10 / Begin a new edition</div><h2>Let's make<br><em>something real.</em></h2></div><p class="aside">Share a tech pack, reference sample or target price. A production specialist replies within 24 hours with fabric direction, costing and your free AI first-draft pattern.</p></div>
+      <div class="e3-contactgrid">
+        <div class="rv">
+          <h3 style="font-size:32px">Direct to the studio.</h3>
+          <p class="muted" style="margin-top:14px;font-size:14px;line-height:1.8">Guangzhou office and Huizhou production base, serving fashion brands worldwide from MOQ 200 to full-scale programs.</p>
+          <div class="e3-cmeta">
+            <div><small>BUSINESS EMAIL</small><a href="mailto:service@dnc-fashion.com">service@dnc-fashion.com</a></div>
+            <div><small>STUDIO / OFFICE</small><span>Panyu, Guangzhou, China</span></div>
+            <div><small>WORKING HOURS</small><span>Mon–Sat · 09:00–19:00 GMT+8</span></div>
+            <div><small>TYPICAL RESPONSE</small><span>Within 24 hours</span></div>
+          </div>
+        </div>
+        <form class="e3-form rv" id="e3-form" novalidate>
+          <div class="e3-roles" id="e3-roles"><button type="button" class="e3-role active" data-role="Brand / Retailer">Brand / Retailer</button><button type="button" class="e3-role" data-role="Designer / Studio">Designer / Studio</button><button type="button" class="e3-role" data-role="Sourcing / Agent">Sourcing / Agent</button></div>
+          <div class="e3-fgrid">
+            <div class="e3-fld"><label for="e3-name">FULL NAME *</label><input id="e3-name" name="name" required placeholder="Your name"></div>
+            <div class="e3-fld"><label for="e3-email">BUSINESS EMAIL *</label><input id="e3-email" name="email" type="email" required placeholder="name@company.com"></div>
+            <div class="e3-fld"><label for="e3-company">COMPANY / BRAND *</label><input id="e3-company" name="company" required placeholder="Brand or company"></div>
+            <div class="e3-fld"><label for="e3-roleinput">I AM A</label><input id="e3-roleinput" name="role" value="Brand / Retailer" readonly></div>
+            <div class="e3-fld"><label for="e3-catinput">CATEGORY</label><select id="e3-catinput" name="category"><option>Dress</option><option>Hoodie</option><option>Denim</option><option>Swimwear</option><option>T-Shirt</option><option>Activewear</option><option>Suit</option><option>Blouse</option><option>Knitwear</option><option>Skirt</option><option>Jewelry</option><option>Multi-category</option></select></div>
+            <div class="e3-fld"><label for="e3-qty">EST. QUANTITY (PCS/STYLE)</label><input id="e3-qty" name="quantity" type="number" min="200" placeholder="e.g. 500"></div>
+            <div class="e3-fld"><label for="e3-pricelbl" id="e3-pricelbl">TARGET FOB PRICE (USD)</label><input id="e3-price" name="target_price" placeholder="e.g. 12.50"></div>
+            <div class="e3-fld"><label for="e3-extralbl" id="e3-extralbl">SEASON / DELIVERY WINDOW</label><input id="e3-extra" name="extra" placeholder="e.g. SS27, May delivery"></div>
+            <div class="e3-fld full"><label for="e3-msg">PROJECT DETAILS / TECH PACK NOTES</label><textarea id="e3-msg" name="message" placeholder="Fabric, construction, trims, target launch date..."></textarea></div>
+          </div>
+          <label class="e3-check"><input type="checkbox" id="e3-includepattern" name="free_pattern" checked> Send my free AI first-draft pattern &amp; size specification</label>
+          <button type="submit" class="btn e3-submit"><span>Send Inquiry →</span></button>
+          <div class="e3-status" id="e3-status" role="status"></div>
+          <a class="e3-mailfallback" id="e3-mailfallback" href="mailto:service@dnc-fashion.com?cc=dane@dnc-fashion.com,cindy@dnc-fashion.com,sally.y@dnc-fashion.com,kelly.li@dnc-fashion.com" style="display:none;margin-top:12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);border-bottom:1px solid var(--clay)">Open pre-filled email to our team →</a>
+          <p class="e3-footnote">Used only to reply to your inquiry · No spam · The free AI draft is a starting point; a D&amp;c pattern maker verifies every draft before sampling.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="e3-footer"><div class="wrap"><b>D&amp;c FASHION · ATELIER</b><span>© 2026 D&amp;C INDUSTRIES COMPANY LIMITED · Guangzhou, China</span><span><a href="#manifesto">Philosophy</a>
+      <a href="#house">Inside the House</a> · <a href="#circular">Circular</a> · <a href="#drawing-room">AI Pattern</a> · <a href="#journal">Journal</a> · <a href="#faq">FAQ</a> · <a href="mailto:service@dnc-fashion.com">service@dnc-fashion.com</a></span></div></footer>
+</div>
+
+<script id="e3-js">
+(function(){
+  "use strict";
+  /* Inquiry delivery: service@ receives every inquiry; Dane, Cindy, Sally and Kelly are CC'd.
+     To switch to your own SMTP/API later, replace FORM_ENDPOINT with a POST endpoint that
+     accepts the JSON payload and forwards to INQUIRY_TO + INQUIRY_CC. */
+  var INQUIRY_TO="service@dnc-fashion.com";
+  var INQUIRY_CC=["dane@dnc-fashion.com","cindy@dnc-fashion.com","sally.y@dnc-fashion.com","kelly.li@dnc-fashion.com"];
+  var FORM_ENDPOINT="https://formsubmit.co/ajax/service@dnc-fashion.com";
+  var S=document.getElementById("dnc-editions");
+  var $=function(id){return S.querySelector("#"+id);};
+  var $$=function(sel){return Array.prototype.slice.call(S.querySelectorAll(sel));};
+  var CDN="https://dnc-fashion-gallery.app.workbuddy.host/assets/prod/";
+
+
+  /* Categories index */
+  var cats=[
+    {n:"Dress",i:"a796317a730b0773be89904daf0b1a4e.jpg",f:"Satin · Chiffon · Viscose",moq:"MOQ 200",lead:"3–7d sample"},
+    {n:"Denim",i:"65ec35943eaf8521da2cca6c911faa90.jpg",f:"10–14 oz · Ozone Wash",moq:"MOQ 200",lead:"7d sample"},
+    {n:"Activewear",i:"6703e93a69ae6e604687b94216917602.jpg",f:"Recycled Nylon · Spandex",moq:"MOQ 200",lead:"3–7d sample"},
+    {n:"Hoodie",i:"0126d5dfd9ef074de3e7d33dd04747c4.jpg",f:"380–500 GSM Fleece",moq:"MOQ 200",lead:"3–7d sample"},
+    {n:"Suit",i:"375a6efc3136113b5c5591342882798f_z367.jpg",f:"Wool Blend · Twill",moq:"MOQ 200",lead:"7d sample"},
+    {n:"Swimwear",i:"swimwear-editorial.jpg",f:"RPET · Recycled Polyamide",moq:"MOQ 200",lead:"3–7d sample"},
+    {n:"T-Shirt",i:"ab9c22bbcf821734ecf73eaf3fad9437_qah4.jpg",f:"BCI Cotton · Organic Jersey",moq:"MOQ 200",lead:"3–7d sample"},
+    {n:"Jewelry",i:"jewelry-editorial.jpg",f:"Stainless Steel · 18K Plating",moq:"MOQ 200",lead:"7d sample"}
+  ];
+  $("e3-list").innerHTML=cats.map(function(c,i){
+    return '<div class="e3-row'+(i===0?" active":"")+'" data-i="'+i+'" tabindex="0"><span class="no">0'+(i+1)+'</span><h3>'+c.n+'</h3><div class="spec"><b>'+c.moq+'</b>'+c.lead+'</div></div>';
+  }).join("");
+  $("e3-minigrid").innerHTML=cats.slice(4).map(function(c){return '<img loading="lazy" src="'+CDN+c.i+"?sharecode=RFATOM4FGR"+'" alt="'+c.n+'">';}).join("");
+  function showCat(i){
+    var c=cats[i];
+    $$(".e3-row").forEach(function(r,j){r.classList.toggle("active",j===i);});
+    $("e3-previmg").src=CDN+c.i+"?sharecode=RFATOM4FGR";
+    $("e3-prevcap").innerHTML="<b>"+c.n+"</b>"+c.f;
+  }
+  $$(".e3-row").forEach(function(r){
+    r.addEventListener("mouseenter",function(){showCat(+r.dataset.i);});
+    r.addEventListener("click",function(){showCat(+r.dataset.i);});
+    r.addEventListener("keydown",function(e){if(e.key==="Enter"){showCat(+r.dataset.i);}});
+  });
+
+  /* Production ledger */
+  var ledger=[
+    ["7d","Fabric &amp; Trims","ledger-fabric-trims.jpg","Mill-direct fabric sourcing with lab dips, swatch cards, custom trims, woven labels, packaging and verified composition sheets."],
+    ["AI","Base-Block Draft","ledger-ai-draft.jpg","Free AI-assisted first draft from verified base blocks, with half-measurement specs, seam allowance codes and grading."],
+    ["7d","Pattern &amp; Sample","ledger-pattern-sample.jpg","Pattern maker verification, cutting and fit-ready proto sample with full measurement sheet in 7 days."],
+    ["14d","VO / Approval","ledger-vo-approval.jpg","Pre-production sample in final fabric and trims; fit and spec approved before bulk cutting."],
+    ["21d","Bulk &amp; AQL QC","ledger-bulk-qc.jpg","Cutting, sewing, washing, inline and final AQL inspection and packing at 20,000 pcs/day capacity."],
+    ["14d","Repeat Orders","ledger-repeat.jpg","Approved blocks and graded specs on file let proven styles re-run and ship in 14 days."]
+  ];
+  $("e3-ledger").innerHTML=ledger.map(function(x){
+    return '<div class="e3-lrow rv"><div class="milestone">'+x[0]+'<small>'+(x[0]==="AI"?"FIRST DRAFT":"MILESTONE")+'</small></div><h3>'+x[1]+'</h3><p>'+x[3]+'</p><img loading="lazy" src="'+CDN+x[2]+"?sharecode=RFATOM4FGR"+'" alt="'+x[1]+'"></div>';
+  }).join("");
+
+  /* Journal covers */
+  var posts=[
+    {img:"journal-timeline.jpg",cat:"Production Timeline",read:"7 MIN READ",title:"7, 14, 21: How a Fashion Collection Actually Gets Made",answer:"A new style moves through a 7-day pattern and sample, a 14-day VO approval sample and a 21-day bulk window. Repeat orders on approved blocks are completed in 14 days.",url:"/blog/7-14-21-fashion-production-timeline"},
+    {img:"journal-pattern.jpg",cat:"Pattern Craft",read:"6 MIN READ",title:"From Base Block to Bulk: Why Pattern Verification Matters",answer:"AI first drafts speed up development, but a pattern maker must verify the base block, seam balance, grading and construction notes against real fabric before cutting.",url:"/blog/from-base-block-to-bulk"},
+    {img:"journal-fabric.jpg",cat:"Materials",read:"5 MIN READ",title:"Sourcing Fabric for Global Brands: GOTS, RPET, BCI and Beyond",answer:"Always request real composition sheets, lab dips and pre-shrink results before locking fabric — certifications affect both cost and lead time.",url:"/blog/sourcing-fabric-for-global-brands"}
+  ];
+  $("e3-covers").innerHTML=
+    '<article class="e3-feature"><a href="'+posts[0].url+'" class="img"><img loading="lazy" src="'+CDN+posts[0].img+"?sharecode=RFATOM4FGR"+'" alt="'+posts[0].title+'"></a><div class="body"><div class="e3-meta"><span>'+posts[0].cat+'</span><span>'+posts[0].read+'</span></div><h3><a href="'+posts[0].url+'">'+posts[0].title+'</a></h3><p class="answer">'+posts[0].answer+'</p><a href="'+posts[0].url+'" class="e3-read">Read the guide ↗</a></div></article>'+
+    '<div class="e3-sideposts">'+posts.slice(1).map(function(p){
+      return '<article class="e3-story"><img loading="lazy" src="'+CDN+p.img+"?sharecode=RFATOM4FGR"+'" alt="'+p.title+'"><div class="body"><div class="e3-meta"><span>'+p.cat+'</span><span>'+p.read+'</span></div><h3><a href="'+p.url+'">'+p.title+'</a></h3><p class="answer">'+p.answer+'</p><a href="'+p.url+'" class="e3-read">Read ↗</a></div></article>';
+    }).join("")+'</div>';
+
+  /* Social collage */
+  var di=["atelier-01.jpg","atelier-02.jpg","showroom.jpg","atelier-03.jpg","workshop-wide.jpg","atelier-05.jpg","fabric-store.jpg","atelier-06.jpg"];
+  $("e3-collage").innerHTML=di.map(function(f,i){return '<figure><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/'+f+'?sharecode=RFATOM4FGR" alt="D&amp;c studio diary '+(i+1)+'"><figcaption>Guangzhou · Huizhou</figcaption></figure>';}).join("");
+
+  /* ---------- Professional AI Pattern Drafting Sheet ---------- */
+  var blocks={
+    "Dress":{name:"Bias-Cut Slip Dress",code:"DR",bust:44,waist:35,hip:47,len:132,pieces:5,materials:"Shell + Lining",fabric:1.85},
+    "Hoodie":{name:"Relaxed Fleece Hoodie",code:"HD",bust:56,waist:53,hip:55,len:68,pieces:6,materials:"Shell + Rib",fabric:2.10},
+    "Denim":{name:"5-Pocket Straight Jean",code:"DN",bust:0,waist:38,hip:49,len:104,pieces:7,materials:"Denim + Pocketing",fabric:1.95},
+    "Swimwear":{name:"Halter One-Piece",code:"SW",bust:43,waist:34,hip:46,len:70,pieces:4,materials:"Shell + Power Mesh",fabric:1.15},
+    "T-Shirt":{name:"Classic Jersey Tee",code:"TS",bust:51,waist:49,hip:51,len:66,pieces:4,materials:"Single Jersey",fabric:1.35},
+    "Activewear":{name:"Form-Fitting Legging Set",code:"AC",bust:42,waist:33,hip:45,len:92,pieces:4,materials:"Recycled Nylon",fabric:1.45},
+    "Suit":{name:"Tailored Blazer Block",code:"SU",bust:50,waist:42,hip:51,len:72,pieces:8,materials:"Shell + Canvas + Lining",fabric:2.35},
+    "Blouse":{name:"Pleated Woven Blouse",code:"BL",bust:48,waist:44,hip:50,len:62,pieces:5,materials:"Shell + Placket + Buttons",fabric:1.55},
+    "Knitwear":{name:"Fine-Gauge Knit Cardigan",code:"KN",bust:46,waist:43,hip:46,len:60,pieces:5,materials:"Knit Body + Rib Trim",fabric:1.40},
+    "Skirt":{name:"A-Line Midi Skirt",code:"SK",bust:0,waist:35,hip:47,len:78,pieces:4,materials:"Shell + Waistband + Zip",fabric:1.25}
+  };
+  var chipLabels={"Dress":"Dress Block","Hoodie":"Hoodie Block","Denim":"Denim Block","Swimwear":"Swim Block","T-Shirt":"Jersey Tee","Activewear":"Active Block","Suit":"Suit Block","Blouse":"Blouse Block","Knitwear":"Knit Block","Skirt":"Skirt Block"};
+  var sizes=[["4",-2],["6",-1],["8",0],["10",1],["12",2],["14",3],["16",4]];
+  var rules={US:{label:"US 4–16",prefix:"US ",shift:0},UK:{label:"UK 6–18",prefix:"UK ",shift:2},EU:{label:"EU 34–46",prefix:"EU ",shift:30}};
+  var fitAdj={Slim:-2,Regular:0,Relaxed:2,Oversized:4};
+  var fabFactor={Woven:1,Knit:.94,Stretch:.90,Denim:1.08};
+  var saCode={0.6:"SA-39",1:"SA-41",1.5:"SA-43",2:"SA-48"};
+  var st={cat:"Dress",size:2,ease:4,sa:1,fit:"Regular",rule:"US",fabric:"Woven",hem:"Clean",pane:"layout"};
+  $("e3-chips").innerHTML=Object.keys(blocks).map(function(k,i){
+    return '<button class="e3-chip'+(i===0?" active":"")+'" data-cat="'+k+'">'+chipLabels[k]+'</button>';
+  }).join("");
+  function sizeLabel(i){return rules[st.rule].prefix+sizes[i][0]+(i===st.size?" (Base)":"");}
+  function calc(){var b=blocks[st.cat],g=sizes[st.size][1],e=st.ease+fitAdj[st.fit];return {b:b,g:g,e:e,bust:b.bust?b.bust+g*.5+e*.5:0,waist:b.waist+g+e*.15,hip:b.hip?b.hip+g*.75+e*.2:0,len:b.len+g*.5};}
+  function fmt(n){return (Math.round(n*10)/10).toFixed(1);}
+  function fabricEst(c){var hemAdd=st.hem==="Double-Turn"?.08:st.hem==="Bound"?.06:0;return (c.b.fabric+c.e*.03+c.g*.06)*fabFactor[st.fabric]+hemAdd;}
+  function renderLayout(){
+    var c=calc(),b=c.b,sa=st.sa,code="DC-"+b.code+"-26-"+st.rule+sizes[st.size][0]+"-"+st.fit.slice(0,1).toUpperCase(),sac=saCode[sa];
+    var w=Math.min(160,118+(c.bust||c.waist)*.35+c.e*2.2),h=Math.min(185,88+c.len*.45);
+    $("e3-blk").textContent=b.name;$("e3-sizelbl").textContent=rules[st.rule].prefix+sizes[st.size][0];$("e3-easelbl").textContent="+"+st.ease+" cm";
+    $("e3-salbl").textContent=sac+" · "+sa.toFixed(1)+" cm";$("e3-code").textContent=code;
+    $("e3-headmeta").textContent="HALF MEASUREMENTS · CM · TOLERANCE ±1.0 · "+rules[st.rule].label+" · "+st.fit.toUpperCase()+" FIT";
+    $("e3-fabric").textContent=fabricEst(c).toFixed(2)+" m";$("e3-pieces").textContent=(b.pieces+(st.hem==="Bound"?1:0))+" · "+b.materials;
+    var clay="#A6633F",ink="#241C17",taupe="#B7A792";
+    var cut='class="dl" fill="rgba(166,99,63,.04)" stroke="'+ink+'" stroke-width="1.2" stroke-linejoin="round"';
+    var saPath='class="dl" fill="none" stroke="'+taupe+'" stroke-width=".75" stroke-dasharray="3 3"';
+    var gl='stroke="'+clay+'" stroke-width=".75"';
+    var tx='fill="'+clay+'" font-family="Inter,sans-serif" font-size="8.5" letter-spacing="1.2"';
+    var ps=[{x:42,y:66,l:"01 FRONT PANEL",m:"SHELL · SYM · "+sac},{x:252,y:66,l:"02 BACK PANEL",m:"SHELL · SYM · "+sac},{x:462,y:66,l:"03 LINING / FACING",m:"LINING · SYM · SA-48"}];
+    var svg='<g class="e3-draw">';
+    ps.forEach(function(p,i){
+      var pw=w,ph=h-(i===2?22:0);
+      svg+='<path '+saPath+' d="M'+(p.x-sa*7)+' '+(p.y-8)+' Q'+(p.x+pw/2)+' '+(p.y-24)+' '+(p.x+pw+sa*7)+' '+(p.y-8)+' L'+(p.x+pw+sa*5)+' '+(p.y+ph*.55)+' Q'+(p.x+pw/2)+' '+(p.y+ph+18)+' '+(p.x-sa*5)+' '+(p.y+ph*.55)+' Z"/>';
+      svg+='<path '+cut+' d="M'+p.x+' '+p.y+' Q'+(p.x+pw/2)+' '+(p.y-14)+' '+(p.x+pw)+' '+p.y+' L'+(p.x+pw-7)+' '+(p.y+ph*.55)+' Q'+(p.x+pw/2)+' '+(p.y+ph*.72)+' '+(p.x+7)+' '+(p.y+ph*.55)+' Z"/>';
+      svg+='<line '+gl+' x1="'+(p.x+pw/2)+'" y1="'+(p.y+16)+'" x2="'+(p.x+pw/2)+'" y2="'+(p.y+ph*.5)+'"/><polygon points="'+(p.x+pw/2-3)+','+(p.y+ph*.5)+' '+(p.x+pw/2+3)+','+(p.y+ph*.5)+' '+(p.x+pw/2)+','+(p.y+ph*.5+6)+'" fill="'+clay+'"/>';
+      svg+='<path '+gl+' fill="none" d="M'+(p.x+pw-7)+' '+(p.y+ph*.28)+' l-7 -3 l7 -3 M'+(p.x+7)+' '+(p.y+ph*.28)+' l7 -3 l-7 -3"/>';
+      if(i<2)svg+='<path '+gl+' fill="none" d="M'+(p.x+pw*.34)+' '+(p.y+ph*.55)+' L'+(p.x+pw*.39)+' '+(p.y+ph*.32)+' L'+(p.x+pw*.44)+' '+(p.y+ph*.55)+'"/>';
+      svg+='<text '+tx+' x="'+p.x+'" y="'+(p.y+ph*.72+26)+'">'+p.l+'</text>';
+      svg+='<text fill="#918779" font-family="Inter,sans-serif" font-size="8" letter-spacing="1" x="'+p.x+'" y="'+(p.y+ph*.72+40)+'">'+p.m+'</text>';
+    });
+    svg+='<line '+gl+' stroke-dasharray="3 3" x1="42" y1="42" x2="'+(42+w)+'" y2="42"/><text '+tx+' x="54" y="35">HALF BUST '+(c.bust?fmt(c.bust):"—")+' CM</text>';
+    svg+='<line '+gl+' stroke-dasharray="3 3" x1="252" y1="42" x2="'+(252+w)+'" y2="42"/><text '+tx+' x="264" y="35">HALF WAIST '+fmt(c.waist)+' CM</text>';
+    svg+='<text fill="#918779" font-family="Inter,sans-serif" font-size="8" letter-spacing="1.4" x="42" y="356">D&amp;c DRAWING ROOM · '+code+' · FIT '+st.fit.toUpperCase()+' · '+st.fabric.toUpperCase()+' · HEM '+st.hem.toUpperCase()+' · CUT 1:1 · PATTERN MAKER VERIFICATION PENDING</text></g>';
+    $("e3-svg").innerHTML=svg;
+    var scan=$("e3-scan");scan.classList.remove("run");void scan.offsetWidth;scan.classList.add("run");
+  }
+  function renderSpec(){
+    var c=calc(),rows=[["Bust (half)","cm",c.bust?fmt(c.bust):"N/A","±1.0"],["Waist (half)","cm",fmt(c.waist),"±1.0"],["Hip (half)","cm",c.hip?fmt(c.hip):"N/A","±1.0"],["Front length from HPS","cm",fmt(c.len),"±1.0"],["Back length from HPS","cm",fmt(c.len-1),"±1.0"],["Shoulder (half)","cm",fmt(18+c.g*.25),"±1.0"],["Design ease","cm","+"+st.ease,"—"],["Fit profile","—",st.fit+" ("+(fitAdj[st.fit]>=0?"+":"")+fitAdj[st.fit]+" cm base)","—"],["Grade rule","—",rules[st.rule].label,"±0.5 / 0.75"],["Fabric group","—",st.fabric+" · "+(fabFactor[st.fabric]*100).toFixed(0)+"% yield","—"],["Hem / finish","—",st.hem,"±0.2"],["Seam allowance","cm",st.sa.toFixed(1)+" ("+saCode[st.sa]+")","±0.2"],["Fabric consumption","m",fabricEst(c).toFixed(2),"—"]];
+    var h="<thead><tr><th>Measurement point</th><th>Unit</th><th>Provided (half)</th><th>Tolerance</th></tr></thead><tbody>";
+    rows.forEach(function(r){h+="<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td><b>"+r[2]+"</b></td><td>"+r[3]+"</td></tr>";});
+    $("e3-spectable").innerHTML=h+"</tbody>";
+  }
+  function renderGrade(){
+    var b=blocks[st.cat],c=calc();
+    var h="<thead><tr><th>Size run</th>"+sizes.map(function(s,i){return "<th"+(i===st.size?' class="base-col"':"")+">"+sizeLabel(i)+"</th>";}).join("")+"<th>Grade step</th></tr></thead><tbody>";
+    ["Bust (half)","Waist (half)","Hip (half)","Front length"].forEach(function(k,idx){
+      var base=[b.bust?b.bust:0,b.waist,b.hip?b.hip:0,b.len][idx],step=idx===3?0.5:idx===0?0.5:0.75;
+      var factor=idx===0?0.5:idx===3?0.5:0.75;
+      var vals=sizes.map(function(s){var v=base+s[1]*factor+(idx===0?c.e*.5:0);return base?fmt(v):"—";});
+      h+="<tr><td>"+k+" (cm)</td>"+vals.map(function(v,i){return i===st.size?"<td><b>"+v+"</b></td>":"<td>"+v+"</td>";}).join("")+"<td>"+(base?step+" cm":"—")+"</td></tr>";
+    });
+    h+="<tr><td>Production files</td><td colspan='"+(sizes.length+1)+"'>1:1 DXF (CUT / SEAM / NOTCHES / GRAIN / TEXT) · SVG · PDF · "+st.fabric+" yield · "+st.hem+" hem · "+saCode[st.sa]+" seam report · BOM</td></tr></tbody>";
+    $("e3-gradetable").innerHTML=h;
+  }
+  function render(){renderLayout();renderSpec();renderGrade();}
+  function bindSeg(id,key,lbl){$$(id+" button").forEach(function(b){b.addEventListener("click",function(){
+    $$(id+" button").forEach(function(x){x.classList.remove("active");});b.classList.add("active");
+    st[key]=key==="sa"?+b.dataset[key]:b.dataset[key];
+    if(lbl)$(lbl).textContent=key==="sa"?saCode[st.sa]+" · "+st.sa.toFixed(1)+" cm":b.textContent;
+    render();
+  });});}
+  $$("#e3-chips .e3-chip").forEach(function(b){b.addEventListener("click",function(){
+    $$("#e3-chips .e3-chip").forEach(function(x){x.classList.remove("active");});b.classList.add("active");st.cat=b.dataset.cat;render();
+  });});
+  $("e3-size").addEventListener("input",function(e){st.size=+e.target.value;render();});
+  $("e3-ease").addEventListener("input",function(e){st.ease=+e.target.value;render();});
+  bindSeg("#e3-sa","sa","e3-salbl");
+  bindSeg("#e3-fit","fit","e3-fitlbl");
+  bindSeg("#e3-rule","rule","e3-rulelbl");
+  bindSeg("#e3-fabgroup","fabric","e3-fablbl");
+  bindSeg("#e3-hem","hem","e3-hemlbl");
+  $$("#e3-rail button").forEach(function(b){b.addEventListener("click",function(){
+    $$("#e3-rail button").forEach(function(x){x.classList.remove("active");});b.classList.add("active");st.pane=b.dataset.pane;
+    ["layout","spec","grade"].forEach(function(t){$("e3-pane-"+t).classList.toggle("active",t===st.pane);});
+  });});
+  $("e3-claim").addEventListener("click",function(){
+    var sel=$("e3-catinput");for(var i=0;i<sel.options.length;i++){if(sel.options[i].value===st.cat){sel.selectedIndex=i;break;}}
+    $("e3-includepattern").checked=true;
+  });
+  render();
+
+
+
+  /* ---------- A5 Circular Material Explorer ---------- */
+  var mats=[
+    {code:"CR-01",name:"Recycled Polyester · rPET",desc:"Post-consumer bottle flake re-spun into filament and staple yarns. Chlorine-resistant, quick-drying and colourfast — the workhorse for swimwear, activewear and linings with a credible recycled story.",
+     spec:[["Feedstock","Post-consumer PET bottles"],["Weight range","75 – 210 gsm"],["Recycled content","50% – 100% (order-specific)"],["Performance","Chlorine & UV resistant, low moisture pickup"],["Best for","Swimwear · Activewear · Lining"],["MOQ","200 pcs / style"]],
+     docs:["GRS Scope Certificate","Transaction Certificate (TC)","Composition & Lab Test Report","Care-Label Claim Guide"],
+     uses:["Swim Block","Active Block","Lining","T-Shirt"]},
+    {code:"CR-02",name:"Regenerated Recycled Polyamide",desc:"Nylon regenerated from discarded fishing nets, industrial offcuts and ocean-bound waste. Matches virgin nylon handfeel, recovery and dye uptake without compromising stretch or durability.",
+     spec:[["Feedstock","Ocean & industrial nylon waste"],["Weight range","120 – 220 gsm"],["Recycled content","Up to 100% (GRS / RCS)"],["Performance","High elasticity recovery, abrasion resistant"],["Best for","Swimwear · Intimates · Activewear"],["MOQ","200 pcs / style"]],
+     docs:["GRS / RCS Chain of Custody","Regeneration Mill Statement","Stretch Recovery Test","Transaction Certificate (TC)"],
+     uses:["Swim Block","Active Block","Intimates"]},
+    {code:"CR-03",name:"Recycled Cotton",desc:"Post-industrial cutting waste mechanically torn and re-spun, blended with long-staple virgin fibre for strength. Soft, breathable hand with a visibly textured, honest character.",
+     spec:[["Feedstock","Post-industrial cotton offcuts"],["Weight range","140 – 340 gsm"],["Recycled content","20% – 60% blend"],["Performance","Breathable, soft hand; blend-tuned for tensile strength"],["Best for","Jersey Tee · Hoodie · Denim"],["MOQ","200 pcs / style"]],
+     docs:["GRS / RCS Certification","Blend Ratio Declaration","Shrinkage & Pilling Test","Fabric Spec Sheet"],
+     uses:["Jersey Tee","Hoodie Block","Denim Block"]},
+    {code:"CR-04",name:"Reclaimed Recycled Wool",desc:"Sorted post-consumer knitwear and mill waste re-opened and re-spun by colour group, reducing re-dyeing. Dense, warm and naturally resilient for outerwear and knit programs.",
+     spec:[["Feedstock","Reclaimed knitwear & mill waste"],["Weight range","240 – 480 gsm"],["Recycled content","30% – 80% (colour-sorted)"],["Performance","Natural warmth, crease recovery, breathable"],["Best for","Outerwear · Knitwear · Suiting"],["MOQ","200 pcs / style"]],
+     docs:["GRS Chain of Custody","Colour-Sort Declaration","Pilling & Martindale Test","Transaction Certificate (TC)"],
+     uses:["Suit Block","Outerwear","Knitwear"]},
+    {code:"CR-05",name:"Upcycled Cellulosic · Lyocell / REFIBRA",desc:"FSC/PEFC-certified wood pulp blended with upcycled cotton scraps in a closed-loop solvent process. Fluid drape, silky touch and high moisture management for elevated silhouettes.",
+     spec:[["Feedstock","Certified wood pulp + cotton scraps"],["Weight range","80 – 220 gsm"],["Recycled / upcycled","Up to 30% upcycled cotton content"],["Process","Closed-loop solvent recovery ≥ 99%"],["Best for","Dresses · Shirts · Blouses · Lining"],["MOQ","200 pcs / style"]],
+     docs:["FSC / PEFC Chain of Custody","Closed-Loop Process Statement","Upcycled Content Declaration","Dimensional Stability Test"],
+     uses:["Dress Block","Blouse","Lining"]},
+    {code:"CR-06",name:"Recycled & Bio-Based Stretch",desc:"Pre-consumer elastane and bio-based PTT blended into four-way stretch constructions, tested for repeated extension so recovery stays sharp through wash cycles.",
+     spec:[["Feedstock","Pre-consumer elastane / bio-based PTT"],["Weight range","140 – 260 gsm"],["Recycled / bio content","Order-specific declaration"],["Performance","Four-way stretch, 500-cycle recovery test"],["Best for","Activewear · Swimwear · Denim"],["MOQ","200 pcs / style"]],
+     docs:["GRS / RCS Declaration","Stretch & Recovery Test","Chlorine / Sweat Fastness Report","Fabric Spec Sheet"],
+     uses:["Active Block","Swim Block","Denim Block"]}
+  ];
+  var cTabs=$("e3-circ-tabs"),cPanel=$("e3-circ-panel"),cMat=0;
+  cTabs.innerHTML=mats.map(function(m,i){return '<button type="button" class="e3-circ-tab'+(i===0?" active":"")+'" data-m="'+i+'" role="tab" aria-selected="'+(i===0)+'">'+m.name.split(" · ")[0]+'</button>';}).join("");
+  function renderMat(){
+    var m=mats[cMat];
+    $$(".e3-circ-tab",cTabs).forEach(function(b,i){b.classList.toggle("active",i===cMat);b.setAttribute("aria-selected",i===cMat);});
+    cPanel.innerHTML='<div class="e3-circ-spec"><div class="code">'+m.code+' · Material Program</div><h3>'+m.name+'</h3><p>'+m.desc+'</p><table class="e3-circ-table">'+m.spec.map(function(r){return '<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>';}).join("")+'</table></div>'+
+      '<div class="e3-circ-docs"><div><div class="e3-circ-sub">Documentation Available</div><div class="e3-circ-chips">'+m.docs.map(function(d){return '<span>'+d+'</span>';}).join("")+'</div><div class="e3-circ-sub" style="margin-top:26px">Recommended House Blocks</div><div class="e3-circ-uses">'+m.uses.map(function(u){return '<span>'+u+'</span>';}).join("")+'</div></div>'+
+      '<button type="button" class="e3-circ-cta" id="e3-circ-cta">Request swatch &amp; spec sheet ↗</button></div>';
+    $("e3-circ-cta").addEventListener("click",function(){
+      var msg=$("e3-msg");if(msg){msg.value="Recycled material inquiry — "+m.name+" ("+m.code+"). Please send swatch, composition sheet and certification scope.";}
+      $("e3-includepattern").checked=true;
+      document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+    });
+  }
+  $$(".e3-circ-tab",cTabs).forEach(function(b){b.addEventListener("click",function(){cMat=+b.dataset.m;renderMat();});});
+  renderMat();
+
+  /* ---------- A4/A5 Hanging Rail Hero : kinetic console + magnetic cursor + inertia ---------- */
+  var stage=$("e3-railstage"),viewport=$("e3-rail-viewport"),track=$("e3-rail-track");
+  var railCats=cats.slice(0,8);
+  var heroMode="panorama";
+  function cardHTML(c,i){
+    var no="0"+(i+1);
+    if(heroMode==="deck"){
+      return '<div class="e3-garment"><div class="e3-plate-img"><img loading="lazy" src="'+CDN+c.i+"?sharecode=RFATOM4FGR"+'" alt="'+c.n+'"></div>'+
+        '<div class="e3-plate-cap"><span class="no">PLATE '+no+' · HOUSE BLOCK</span><b>'+c.n+'</b><small>'+c.f+' · '+c.moq+' · '+c.lead+'</small></div></div>';
+    }
+    if(heroMode==="split"){
+      return '<div class="e3-garment"><div class="e3-split-type"><span class="no">'+no+' / 08</span><span class="word">'+c.n+'</span><span class="meta">'+c.moq+'<br>'+c.lead+'</span></div>'+
+        '<div class="e3-split-pic"><img loading="lazy" src="'+CDN+c.i+"?sharecode=RFATOM4FGR"+'" alt="'+c.n+'"></div></div>';
+    }
+    return '<div class="e3-garment"><img loading="lazy" src="'+CDN+c.i+"?sharecode=RFATOM4FGR"+'" alt="'+c.n+'">'+
+      '<div class="e3-p-top"><span>'+no+'</span><span>D&amp;c · HOUSE BLOCK</span></div>'+
+      '<div class="e3-p-word" aria-hidden="true">'+c.n+'</div>'+
+      '<div class="e3-garment-label"><b>'+c.n+'</b><small>'+c.f+'</small></div></div>';
+  }
+  function bindHangEvents(){
+    hangs.forEach(function(h){
+      var i=+h.dataset.i;
+      h.addEventListener("mouseenter",function(){setRailActive(i);});
+      h.addEventListener("click",function(){if(moved>8)return;showCat(i);centerItem(i);document.getElementById("index").scrollIntoView({behavior:"smooth"});});
+      h.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();showCat(i);document.getElementById("index").scrollIntoView({behavior:"smooth"});}});
+    });
+  }
+  function renderCards(){
+    track.innerHTML=railCats.map(function(c,i){
+      return '<div class="e3-hang'+(i===railActive?" active":"")+'" data-i="'+i+'" style="--i:'+i+'" tabindex="0" role="button" aria-label="'+c.n+'">'+cardHTML(c,i)+'</div>';
+    }).join("");
+    hangs=$$(".e3-hang");
+    bindHangEvents();
+    if(!stage.querySelector(".e3-scanline")){
+      var sl=document.createElement("div");sl.className="e3-scanline";stage.appendChild(sl);
+    }
+    measure();setRailActive(Math.max(0,railActive));
+  }
+  var conceptBox=$("e3-concept");
+  if(conceptBox)$$(".e3-concept button",conceptBox).forEach(function(b){
+    b.addEventListener("click",function(){
+      $$(".e3-concept button",conceptBox).forEach(function(x){x.classList.remove("on");});
+      b.classList.add("on");heroMode=b.dataset.mode;
+      stage.classList.remove("mode-panorama","mode-deck","mode-split");
+      stage.classList.add("mode-"+heroMode);
+      renderCards();
+    });
+  });
+  var hangs=[],railActive=0,curX=0,targetX=0,maxX=0;
+  stage.classList.add("mode-"+heroMode);
+  renderCards();
+  $("e3-house-strip").innerHTML=["atelier-01.jpg","atelier-02.jpg","atelier-03.jpg","atelier-04.jpg","atelier-05.jpg","atelier-06.jpg","office-desk.jpg","sewing-detail.jpg"]
+    .concat(["atelier-01.jpg","atelier-02.jpg","atelier-03.jpg","atelier-04.jpg","atelier-05.jpg","atelier-06.jpg","office-desk.jpg","sewing-detail.jpg"])
+    .map(function(f){return '<figure><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/'+f+'?sharecode=RFATOM4FGR" alt="D&amp;c atelier moment"></figure>';}).join("");
+
+  var conTrack=$("e3-console-track");
+  if(conTrack)conTrack.innerHTML=railCats.map(function(){return "<i></i>";}).join("");
+  var cursor=$("e3-cursor"),cx=0,cy=0,tcx=0,tcy=0,cursorSeen=false;
+  var curX=0,targetX=0,maxX=0,dragging=false,dragStartX=0,dragBase=0,moved=0;
+  function measure(){
+    maxX=Math.max(0,track.scrollWidth-viewport.clientWidth+70);
+    targetX=Math.min(maxX,Math.max(0,targetX));curX=Math.min(maxX,Math.max(0,curX));
+  }
+  function setRailActive(i){
+    if(i===railActive||i<0||i>=railCats.length)return;railActive=i;
+    hangs.forEach(function(h,j){h.classList.toggle("active",j===i);});
+    track.classList.add("has-active");
+    var c=railCats[i];
+    $("e3-rail-no").textContent="0"+(i+1)+" / 08";
+    $("e3-rail-name").textContent=c.n;
+    $("e3-rail-fab").textContent=c.f;
+    $("e3-rail-moq").textContent=c.moq;
+    $("e3-rail-lead").textContent=c.lead;
+    $("e3-rail-cta").textContent=(c.n==="Jewelry"?"Request development ↗":"Draft this block ↗");
+    if(conTrack)$$(".e3-console-track i",conTrack).forEach(function(n,j){n.classList.toggle("on",j<=i);});
+    if($("e3-console-num"))$("e3-console-num").textContent="0"+(i+1)+" / 08";
+    if($("e3-rail-progress-i"))$("e3-rail-progress-i").style.transform="translateX("+(i*100)+"%)";
+    if(cursor && !dragging)cursor.querySelector("span").textContent="EXPLORE";
+  }
+  function centerItem(i){
+    var h=hangs[i];if(!h)return;
+    var center=h.offsetLeft+h.offsetWidth/2;
+    targetX=Math.min(maxX,Math.max(0,center-viewport.clientWidth/2));
+  }
+  function tick(){
+    curX+=(targetX-curX)*.085;
+    if(Math.abs(targetX-curX)<.1)curX=targetX;
+    var vel=targetX-curX;
+    var skew=Math.max(-2.4,Math.min(2.4,vel*0.006));
+    track.style.transform="translate3d("+(-curX)+"px,0,0) skewX("+skew.toFixed(2)+"deg)";
+    if(heroMode==="split"){
+      var sl=stage.querySelector(".e3-scanline");
+      if(sl)sl.style.left=(tcx+stage.getBoundingClientRect().left)+"px";
+    }
+    if(cursor){
+      cx+=(tcx-cx)*.18;cy+=(tcy-cy)*.18;
+      cursor.style.transform="translate3d("+cx.toFixed(1)+"px,"+cy.toFixed(1)+"px,0)";
+    }
+    // active = item nearest viewport center
+    var mid=curX+viewport.clientWidth/2,best=0,bd=1e9;
+    hangs.forEach(function(h,i){var d=Math.abs(h.offsetLeft+h.offsetWidth/2-mid);if(d<bd){bd=d;best=i;}});
+    setRailActive(best);
+    requestAnimationFrame(tick);
+  }
+  measure();requestAnimationFrame(tick);
+  setTimeout(function(){stage.classList.add("ready");},80);
+  window.addEventListener("resize",measure);
+  stage.addEventListener("pointermove",function(e){
+    if(dragging){
+      var dx=e.clientX-dragStartX;moved+=Math.abs(dx);
+      targetX=Math.min(maxX,Math.max(0,dragBase-dx*1.35));return;
+    }
+    if(e.pointerType==="touch")return;
+    if(e.target.closest(".e3-concept,.e3-console,.e3-rail-arrows")){if(cursor)cursor.style.opacity="0";return;}
+    if(cursor)cursor.style.opacity="";
+    var r=stage.getBoundingClientRect(),nx=(e.clientX-r.left)/r.width;
+    tcx=e.clientX-r.left;tcy=e.clientY-r.top;
+    if(!cursorSeen){cx=tcx;cy=tcy;cursorSeen=true;stage.classList.add("cursor-on");}
+    targetX=Math.min(maxX,Math.max(0,(nx-.5)*maxX*1.5+maxX*.5));
+  });
+  stage.addEventListener("pointerdown",function(e){
+    if(e.target.closest("button,a"))return;
+    dragging=true;dragStartX=e.clientX;dragBase=targetX;moved=0;stage.classList.add("dragging");
+    if(cursor){cursor.classList.add("drag");cursor.querySelector("span").textContent="DRAG";}
+  });
+  window.addEventListener("pointerup",function(){dragging=false;stage.classList.remove("dragging");if(cursor){cursor.classList.remove("drag");cursor.querySelector("span").textContent="EXPLORE";}});
+  stage.addEventListener("pointerleave",function(){stage.classList.remove("cursor-on");cursorSeen=false;});
+  hangs.forEach(function(h){
+    h.addEventListener("mouseenter",function(){if(cursor)cursor.classList.add("hover");});
+    h.addEventListener("mouseleave",function(){if(cursor)cursor.classList.remove("hover");h.style.setProperty("--ry","0deg");h.style.setProperty("--rx","0deg");});
+    h.addEventListener("pointermove",function(e){
+      var g=h.querySelector(".e3-garment");if(!g)return;var r=g.getBoundingClientRect();
+      var px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+      g.style.setProperty("--mx",(px*100).toFixed(1)+"%");g.style.setProperty("--my",(py*100).toFixed(1)+"%");
+      h.style.setProperty("--ry",((px-.5)*8).toFixed(2)+"deg");h.style.setProperty("--rx",((.5-py)*6).toFixed(2)+"deg");
+    });
+  });
+  stage.addEventListener("wheel",function(e){
+    if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){
+      e.preventDefault();targetX=Math.min(maxX,Math.max(0,targetX+e.deltaY*.9));
+    }
+  },{passive:false});
+  $("e3-rail-prev").addEventListener("click",function(){centerItem(Math.max(0,railActive-1));});
+  $("e3-rail-next").addEventListener("click",function(){centerItem(Math.min(railCats.length-1,railActive+1));});
+  bindHangEvents();
+  $("e3-rail-cta").addEventListener("click",function(){
+    var c=railCats[railActive];if(!c)return;
+    var key=(c.n==="Jewelry"?"Dress":c.n);
+    $$("#e3-chips .e3-chip").forEach(function(b){b.classList.toggle("active",b.dataset.cat===key);});
+    st.cat=key;render();
+    var sel=$("e3-catinput");for(var i=0;i<sel.options.length;i++){if(sel.options[i].value===c.n){sel.selectedIndex=i;break;}}
+  });
+  setTimeout(measure,300);
+
+  /* Nav & reveals */
+  var nav=$("e3-nav");$("e3-mobilebtn").addEventListener("click",function(){nav.classList.toggle("open");});
+  $$(".e3-links a").forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open");});});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.06});
+  $$(".rv").forEach(function(el){io.observe(el);});
+  function onScroll(){$("e3-progress").style.width=Math.min(100,(window.scrollY||window.pageYOffset)/(document.body.scrollHeight-innerHeight)*100)+"%";}
+  window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+  /* Form */
+  var roleCfg={"Brand / Retailer":["TARGET FOB PRICE (USD)","SEASON / DELIVERY WINDOW","e.g. SS27, May delivery"],"Designer / Studio":["TARGET BUDGET (USD)","TECH PACK / SAMPLE STATUS","e.g. Tech pack ready, need sample"],"Sourcing / Agent":["TARGET PRICE BAND","ORDER VOLUME & MARKET","e.g. 3,000 pcs, EU market"]};
+  $$("#e3-roles .e3-role").forEach(function(b){b.addEventListener("click",function(){
+    $$("#e3-roles .e3-role").forEach(function(x){x.classList.remove("active");});b.classList.add("active");
+    var r=b.dataset.role,c=roleCfg[r];$("e3-roleinput").value=r;$("e3-pricelbl").textContent=c[0];$("e3-extralbl").textContent=c[1];$("e3-extra").placeholder=c[2];
+  });});
+  var form=$("e3-form"),status=$("e3-status");
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=$("e3-name").value.trim(),email=$("e3-email").value.trim(),company=$("e3-company").value.trim();
+    if(!name||!email||!company||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      status.textContent="Please complete your name, business email and company before sending.";status.classList.add("show");return;
+    }
+    var data={};Array.prototype.slice.call(form.elements).forEach(function(el){if(el.name&&el.type!=="button")data[el.name]=el.type==="checkbox"?el.checked:el.value;});
+    data.ai_pattern_draft=blocks[st.cat].name+" / SIZE "+sizes[st.size][0]+" / +"+st.ease+"cm ease / SA "+st.sa+"cm";
+    data.source_page="dnc-fashion.com · Atelier Gallery";
+    data.submitted_at=new Date().toISOString();
+    var subject="D&c FASHION Inquiry — "+company+" ("+data.category+")";
+    var body=Object.keys(data).map(function(k){return k.replace(/_/g," ").toUpperCase()+": "+data[k];}).join("\n");
+    var mailto="mailto:"+INQUIRY_TO+"?cc="+encodeURIComponent(INQUIRY_CC.join(","))+"&subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+    var fallback=$("e3-mailfallback");fallback.href=mailto;
+    if(FORM_ENDPOINT){
+      status.textContent="Sending...";status.classList.add("show");fallback.style.display="none";
+      var payload=Object.assign({},data,{_subject:subject,_cc:INQUIRY_CC.join(","),_template:"table",_captcha:"false"});
+      fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)})
+        .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
+        .then(function(res){if(res&&res.success==="false")throw new Error("delivery rejected");status.textContent="Thank you, "+name+". Your inquiry has been sent to our team and we reply within 24 hours.";form.reset();fallback.style.display="none";})
+        .catch(function(){status.textContent="Automatic delivery did not complete. Please send your inquiry directly to our team:";fallback.style.display="inline-block";});
+    }else{
+      window.location.href=mailto;
+      status.textContent="Your email draft is ready for service@dnc-fashion.com with our team copied.";
+      status.classList.add("show");
+    }
+  });
+})();
+</script>
+</body>
+</html>
