@@ -1225,7 +1225,8 @@
       status.textContent="Sending...";status.classList.add("show");fallback.style.display="none";
       var endpointEmail=FORM_ENDPOINT.split("/").pop();
       var ccList=[INQUIRY_TO].concat(INQUIRY_CC).filter(function(a,i,arr){return a!==endpointEmail&&arr.indexOf(a)===i;}).join(",");
-      var payload=Object.assign({},data,{_subject:subject,_replyto:email,_cc:ccList,_template:"table",_captcha:"false"});
+      var filled={};Object.keys(data).forEach(function(k){if(data[k]!==""&&data[k]!==false&&data[k]!=null)filled[k]=data[k];});
+      var payload=Object.assign({},filled,{_subject:subject,_replyto:email,_cc:ccList,_template:"table",_captcha:"false"});
       fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)})
         .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
         .then(function(res){if(res&&res.success==="false")throw new Error("delivery rejected");status.textContent="Thank you, "+name+". Your inquiry has been sent to our team and we reply within 24 hours.";form.reset();fallback.style.display="none";})
