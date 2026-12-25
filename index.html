@@ -538,6 +538,7 @@
     <div class="e3-links">
       <a href="#manifesto">Philosophy</a>
       <a href="#house">Inside the House</a>
+      <a href="/services/">Capabilities</a>
       <a href="#drawing-room">Free AI Pattern</a>
       <a href="#index">Collection Index</a>
       <a href="#ledger">Production Ledger</a>
@@ -820,7 +821,7 @@
   </section>
 
   <footer class="e3-footer"><div class="wrap"><b>D&amp;c FASHION · ATELIER</b><span>© 2026 D&amp;C INDUSTRIES COMPANY LIMITED · Guangzhou, China</span><span><a href="#manifesto">Philosophy</a>
-      <a href="/about/">Inside the House</a> · <a href="#circular">Circular</a> · <a href="#drawing-room">AI Pattern</a> · <a href="/blog/">All 50 Guides</a> · <a href="#faq">FAQ</a> · <a href="mailto:service@dnc-fashion.com">service@dnc-fashion.com</a></span></div></footer>
+      <a href="/services/">Capabilities</a> · <a href="/about/">Inside the House</a> · <a href="#circular">Circular</a> · <a href="#drawing-room">AI Pattern</a> · <a href="/blog/">All 50 Guides</a> · <a href="#faq">FAQ</a> · <a href="mailto:service@dnc-fashion.com">service@dnc-fashion.com</a></span></div></footer>
 </div>
 
 <script id="e3-js">
@@ -1232,7 +1233,7 @@
       var endpointEmail=FORM_ENDPOINT.split("/").pop();
       var ccList=[INQUIRY_TO].concat(INQUIRY_CC).filter(function(a,i,arr){return a!==endpointEmail&&arr.indexOf(a)===i;}).join(",");
       var filled={};Object.keys(data).forEach(function(k){if(data[k]!==""&&data[k]!==false&&data[k]!=null)filled[k]=data[k];});
-      var payload=Object.assign({},filled,{_subject:subject,_replyto:email,_cc:ccList,_template:"table",_captcha:"false"});
+      var payload=Object.assign({},filled,{_subject:subject,_replyto:email,_cc:ccList,_template:"table",_captcha:"false",_autoresponse:"Thank you for contacting D&c FASHION. Your inquiry has reached our production team and we will reply within 24 hours (Mon-Sat, 09:00-19:00 GMT+8). If it is urgent, email service@dnc-fashion.com and quote the subject line of this message."});
       fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)})
         .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
         .then(function(res){if(res&&res.success==="false")throw new Error("delivery rejected");if(window.gtag)gtag("event","generate_lead",{method:"inquiry_form"});status.textContent="Thank you, "+name+". Your inquiry has been sent to our team and we reply within 24 hours.";form.reset();fallback.style.display="none";})
