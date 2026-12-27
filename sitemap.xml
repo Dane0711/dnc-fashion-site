@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.dnc-fashion.com/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.dnc-fashion.com/services/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.dnc-fashion.com/blog/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.dnc-fashion.com/about/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.dnc-fashion.com/services/private-label-clothing-manufacturer/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -15,6 +16,14 @@
   <url><loc>https://www.dnc-fashion.com/services/clothing-sample-maker/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.dnc-fashion.com/services/fashion-pattern-making-service/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.dnc-fashion.com/services/clothing-manufacturer-for-startups/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/dress/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/denim/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/activewear/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/hoodie/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/suit/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/swimwear/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/t-shirt/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.dnc-fashion.com/collections/jewelry/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.dnc-fashion.com/blog/7-14-21-fashion-production-timeline/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.dnc-fashion.com/blog/14-day-repeat-orders/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.dnc-fashion.com/blog/sampling-timeline-7-days/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>

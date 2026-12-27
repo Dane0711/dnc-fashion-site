@@ -300,7 +300,8 @@
 /* ---------- Lookbook index categories ---------- */
 #dnc-editions .e3-index{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:start}
 #dnc-editions .e3-list{border-top:1px solid var(--ink)}
-#dnc-editions .e3-row{display:grid;grid-template-columns:46px 1fr auto;gap:16px;align-items:center;padding:20px 8px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .3s,padding .3s}
+#dnc-editions .e3-row{display:grid;grid-template-columns:46px 1fr auto;gap:16px;align-items:center;padding:20px 8px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .3s,padding .3s;text-decoration:none;color:inherit}
+#dnc-editions .e3-row .spec::after{content:" ↗";color:var(--clay);margin-left:4px}
 #dnc-editions .e3-row:hover,#dnc-editions .e3-row.active{background:var(--paper);padding-left:16px}
 #dnc-editions .e3-row .no{font-family:var(--font-d);font-size:18px;color:var(--clay)}
 #dnc-editions .e3-row h3{font-size:clamp(24px,2.6vw,38px)}
@@ -311,8 +312,10 @@
 #dnc-editions .e3-preview-cap{position:absolute;left:20px;bottom:20px;background:var(--ivory);padding:12px 18px;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
 #dnc-editions .e3-preview-cap b{display:block;font-family:var(--font-d);font-size:24px;letter-spacing:0;text-transform:none;font-weight:400;margin-bottom:2px}
 #dnc-editions .e3-minigrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:28px}
+#dnc-editions .e3-minigrid a{display:block;overflow:hidden}
 #dnc-editions .e3-minigrid img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.8);transition:.4s}
 #dnc-editions .e3-minigrid img:hover{filter:saturate(1);transform:translateY(-3px)}
+#dnc-editions .e3-preview-link{display:inline-block;margin-top:12px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--clay);border-bottom:1px solid var(--clay);padding-bottom:3px}
 #dnc-editions .e3-hidden{display:none}
 
 /* ---------- Production ledger ---------- */
@@ -542,6 +545,7 @@
       <a href="#manifesto">Philosophy</a>
       <a href="#house">Inside the House</a>
       <a href="/services/">Capabilities</a>
+      <a href="/collections/">Collections</a>
       <a href="#drawing-room">Free AI Pattern</a>
       <a href="#index">Collection Index</a>
       <a href="#ledger">Production Ledger</a>
@@ -592,7 +596,7 @@
       <div class="e3-rail-progress"><i id="e3-rail-progress-i"></i></div>
       <div class="e3-rail-info">
         <div class="e3-rail-info-l"><b id="e3-rail-no">01 / 08</b><span id="e3-rail-name">Dress</span><small id="e3-rail-fab">Satin · Chiffon · Viscose</small></div>
-        <div class="e3-rail-info-r"><b id="e3-rail-moq">MOQ 200</b><span id="e3-rail-lead">3–7d sample</span><a href="#drawing-room" class="e3-rail-cta" id="e3-rail-cta">Draft this block ↗</a></div>
+        <div class="e3-rail-info-r"><b id="e3-rail-moq">MOQ 200</b><span id="e3-rail-lead">3–7d sample</span><a href="/collections/dress/" class="e3-rail-cta" id="e3-rail-cta">Explore Dress ↗</a></div>
       </div>
     </div>
   </header>
@@ -688,6 +692,7 @@
       <div class="e3-index rv">
         <div class="e3-list" id="e3-list"></div>
         <div><div class="e3-preview" id="e3-preview"><img id="e3-previmg" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/prod/dress-editorial.jpg?sharecode=RFATOM4FGR" alt="Category preview"><div class="e3-preview-cap" id="e3-prevcap"><b>Dress</b>Satin · Chiffon · Viscose</div></div>
+        <a href="/collections/dress/" class="e3-preview-link" id="e3-prevlink">Open the Dress house block ↗</a>
         <div class="e3-minigrid" id="e3-minigrid"></div></div>
       </div>
     </div>
@@ -824,7 +829,7 @@
   </section>
 
   <footer class="e3-footer"><div class="wrap"><b>D&amp;c FASHION · ATELIER</b><span>© 2026 D&amp;C INDUSTRIES COMPANY LIMITED · Guangzhou, China</span><span><a href="#manifesto">Philosophy</a>
-      <a href="/services/">Capabilities</a> · <a href="/about/">Inside the House</a> · <a href="#circular">Circular</a> · <a href="#drawing-room">AI Pattern</a> · <a href="/blog/">All Guides</a> · <a href="#faq">FAQ</a> · <a href="mailto:service@dnc-fashion.com">service@dnc-fashion.com</a></span></div></footer>
+      <a href="/services/">Capabilities</a> · <a href="/collections/">Collections</a> · <a href="/about/">Inside the House</a> · <a href="#circular">Circular</a> · <a href="#drawing-room">AI Pattern</a> · <a href="/blog/">All Guides</a> · <a href="#faq">FAQ</a> · <a href="mailto:service@dnc-fashion.com">service@dnc-fashion.com</a></span></div></footer>
 </div>
 
 <script id="e3-js">
@@ -844,29 +849,31 @@
 
   /* Categories index */
   var cats=[
-    {n:"Dress",i:"dress-editorial.jpg",f:"Satin · Chiffon · Viscose",moq:"MOQ 200",lead:"3–7d sample"},
-    {n:"Denim",i:"denim-editorial.jpg",f:"10–14 oz · Ozone Wash",moq:"MOQ 200",lead:"7d sample"},
-    {n:"Activewear",i:"6703e93a69ae6e604687b94216917602.jpg",f:"Recycled Nylon · Spandex",moq:"MOQ 200",lead:"3–7d sample"},
-    {n:"Hoodie",i:"0126d5dfd9ef074de3e7d33dd04747c4.jpg",f:"380–500 GSM Fleece",moq:"MOQ 200",lead:"3–7d sample"},
-    {n:"Suit",i:"375a6efc3136113b5c5591342882798f_z367.jpg",f:"Wool Blend · Twill",moq:"MOQ 200",lead:"7d sample"},
-    {n:"Swimwear",i:"swimwear-editorial.jpg",f:"RPET · Recycled Polyamide",moq:"MOQ 200",lead:"3–7d sample"},
-    {n:"T-Shirt",i:"ab9c22bbcf821734ecf73eaf3fad9437_qah4.jpg",f:"BCI Cotton · Organic Jersey",moq:"MOQ 200",lead:"3–7d sample"},
-    {n:"Jewelry",i:"jewelry-editorial.jpg",f:"Stainless Steel · 18K Plating",moq:"MOQ 200",lead:"7d sample"}
+    {slug:"dress",n:"Dress",i:"dress-editorial.jpg",f:"Satin · Chiffon · Viscose",moq:"MOQ 200",lead:"3–7d sample"},
+    {slug:"denim",n:"Denim",i:"denim-editorial.jpg",f:"10–14 oz · Ozone Wash",moq:"MOQ 200",lead:"7d sample"},
+    {slug:"activewear",n:"Activewear",i:"6703e93a69ae6e604687b94216917602.jpg",f:"Recycled Nylon · Spandex",moq:"MOQ 200",lead:"3–7d sample"},
+    {slug:"hoodie",n:"Hoodie",i:"0126d5dfd9ef074de3e7d33dd04747c4.jpg",f:"380–500 GSM Fleece",moq:"MOQ 200",lead:"3–7d sample"},
+    {slug:"suit",n:"Suit",i:"375a6efc3136113b5c5591342882798f_z367.jpg",f:"Wool Blend · Twill",moq:"MOQ 200",lead:"7d sample"},
+    {slug:"swimwear",n:"Swimwear",i:"swimwear-editorial.jpg",f:"RPET · Recycled Polyamide",moq:"MOQ 200",lead:"3–7d sample"},
+    {slug:"t-shirt",n:"T-Shirt",i:"ab9c22bbcf821734ecf73eaf3fad9437_qah4.jpg",f:"BCI Cotton · Organic Jersey",moq:"MOQ 200",lead:"3–7d sample"},
+    {slug:"jewelry",n:"Jewelry",i:"jewelry-editorial.jpg",f:"Stainless Steel · 18K Plating",moq:"MOQ 200",lead:"7d sample"}
   ];
   $("e3-list").innerHTML=cats.map(function(c,i){
-    return '<div class="e3-row'+(i===0?" active":"")+'" data-i="'+i+'" tabindex="0"><span class="no">0'+(i+1)+'</span><h3>'+c.n+'</h3><div class="spec"><b>'+c.moq+'</b>'+c.lead+'</div></div>';
+    return '<a class="e3-row'+(i===0?" active":"")+'" href="/collections/'+c.slug+'/" data-i="'+i+'"><span class="no">0'+(i+1)+'</span><h3>'+c.n+'</h3><div class="spec"><b>'+c.moq+'</b>'+c.lead+'</div></a>';
   }).join("");
-  $("e3-minigrid").innerHTML=cats.slice(4).map(function(c){return '<img loading="lazy" src="'+CDN+c.i+"?sharecode=RFATOM4FGR"+'" alt="'+c.n+'">';}).join("");
+  $("e3-minigrid").innerHTML=cats.slice(4).map(function(c){return '<a href="/collections/'+c.slug+'/" aria-label="'+c.n+' house block"><img loading="lazy" src="'+CDN+c.i+"?sharecode=RFATOM4FGR"+'" alt="'+c.n+'"></a>';}).join("");
   function showCat(i){
     var c=cats[i];
     $$(".e3-row").forEach(function(r,j){r.classList.toggle("active",j===i);});
     $("e3-previmg").src=CDN+c.i+"?sharecode=RFATOM4FGR";
     $("e3-prevcap").innerHTML="<b>"+c.n+"</b>"+c.f;
+    if($("e3-prevlink"))$("e3-prevlink").href="/collections/"+c.slug+"/";
+    if($("e3-prevlink"))$("e3-prevlink").textContent="Open the "+c.n+" house block ↗";
   }
   $$(".e3-row").forEach(function(r){
     r.addEventListener("mouseenter",function(){showCat(+r.dataset.i);});
+    r.addEventListener("focus",function(){showCat(+r.dataset.i);});
     r.addEventListener("click",function(){showCat(+r.dataset.i);});
-    r.addEventListener("keydown",function(e){if(e.key==="Enter"){showCat(+r.dataset.i);}});
   });
 
   /* Production ledger */
@@ -1071,13 +1078,13 @@
     hangs.forEach(function(h){
       var i=+h.dataset.i;
       h.addEventListener("mouseenter",function(){setRailActive(i);});
-      h.addEventListener("click",function(){if(moved>8)return;showCat(i);centerItem(i);document.getElementById("index").scrollIntoView({behavior:"smooth"});});
-      h.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();showCat(i);document.getElementById("index").scrollIntoView({behavior:"smooth"});}});
+      h.addEventListener("click",function(){if(moved>8)return;showCat(i);window.location.href="/collections/"+railCats[i].slug+"/";});
+      h.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();showCat(i);window.location.href="/collections/"+railCats[i].slug+"/";}});
     });
   }
   function renderCards(){
     track.innerHTML=railCats.map(function(c,i){
-      return '<div class="e3-hang'+(i===railActive?" active":"")+'" data-i="'+i+'" style="--i:'+i+'" tabindex="0" role="button" aria-label="'+c.n+'">'+cardHTML(c,i)+'</div>';
+      return '<div class="e3-hang'+(i===railActive?" active":"")+'" data-i="'+i+'" style="--i:'+i+'" tabindex="0" role="link" aria-label="'+c.n+' house block">'+cardHTML(c,i)+'</div>';
     }).join("");
     hangs=$$(".e3-hang");
     bindHangEvents();
@@ -1121,7 +1128,8 @@
     $("e3-rail-fab").textContent=c.f;
     $("e3-rail-moq").textContent=c.moq;
     $("e3-rail-lead").textContent=c.lead;
-    $("e3-rail-cta").textContent=(c.n==="Jewelry"?"Request development ↗":"Draft this block ↗");
+    $("e3-rail-cta").href="/collections/"+c.slug+"/";
+    $("e3-rail-cta").textContent="Explore "+c.n+" ↗";
     if(conTrack)$$(".e3-console-track i",conTrack).forEach(function(n,j){n.classList.toggle("on",j<=i);});
     if($("e3-console-num"))$("e3-console-num").textContent="0"+(i+1)+" / 08";
     if($("e3-rail-progress-i"))$("e3-rail-progress-i").style.transform="translateX("+(i*100)+"%)";
@@ -1193,12 +1201,9 @@
   $("e3-rail-prev").addEventListener("click",function(){centerItem(Math.max(0,railActive-1));});
   $("e3-rail-next").addEventListener("click",function(){centerItem(Math.min(railCats.length-1,railActive+1));});
   bindHangEvents();
-  $("e3-rail-cta").addEventListener("click",function(){
+  $("e3-rail-cta").addEventListener("click",function(e){
     var c=railCats[railActive];if(!c)return;
-    var key=(c.n==="Jewelry"?"Dress":c.n);
-    $$("#e3-chips .e3-chip").forEach(function(b){b.classList.toggle("active",b.dataset.cat===key);});
-    st.cat=key;render();
-    var sel=$("e3-catinput");for(var i=0;i<sel.options.length;i++){if(sel.options[i].value===c.n){sel.selectedIndex=i;break;}}
+    e.preventDefault();window.location.href="/collections/"+c.slug+"/";
   });
   setTimeout(measure,300);
 
