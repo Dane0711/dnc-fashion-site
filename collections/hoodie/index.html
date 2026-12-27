@@ -467,7 +467,7 @@ p{margin:0}
   var f=document.getElementById('col-inq-form');if(!f)return;
   var st=document.getElementById('col-status'),fb=document.getElementById('col-fallback');
   var TO='service@dnc-fashion.com';
-  var CC=['dane@dnc-fashion.com','cindy@dnc-fashion.com','sally.y@dnc-fashion.com','kelly.li@dnc-fashion.com'];
+  var CC=['service@dnc-fashion.com','dane@dnc-fashion.com','cindy@dnc-fashion.com','sally.y@dnc-fashion.com','kelly.li@dnc-fashion.com'];
   f.addEventListener('submit',function(e){
     e.preventDefault();st.textContent='Sending your inquiry…';
     var fd=new FormData(f),payload={_subject:fd.get('_subject'),_replyto:fd.get('email'),_cc:CC.join(','),_template:'table',_captcha:'false',
