@@ -692,7 +692,7 @@
           <div class="e3-field"><label>GRADE RULE <b id="e3-rulelbl">US 4–16</b></label><div class="e3-seg three" id="e3-rule"><button class="active" data-rule="US">US 4–16</button><button data-rule="UK">UK 6–18</button><button data-rule="EU">EU 34–46</button></div></div>
           <div class="e3-field"><label>FABRIC GROUP <b id="e3-fablbl">Woven</b></label><div class="e3-seg" id="e3-fabgroup"><button class="active" data-fabric="Woven">Woven</button><button data-fabric="Knit">Knit</button><button data-fabric="Stretch">Stretch</button><button data-fabric="Denim">Denim</button></div></div>
           <div class="e3-field"><label>HEM / FINISH <b id="e3-hemlbl">Clean</b></label><div class="e3-seg" id="e3-hem"><button class="active" data-hem="Clean">Clean</button><button data-hem="Baby Hem">Baby Hem</button><button data-hem="Double-Turn">Double-Turn</button><button data-hem="Bound">Bound</button></div></div>
-          <div class="e3-sheetnote"><b>Inside every draft:</b> category-specific pattern outlines, dashed seam allowance contour, grainlines, notches, darts, piece material &amp; symmetry tags, half-measurement spec (cm, ±1.0 cm tolerance), grading table and fabrication estimate.</div>
+          <div class="e3-sheetnote"><b>Inside every draft:</b> category-specific pattern pieces drawn at true aspect ratio with lengthwise, crosswise or 45° bias grainlines, seam notches, darts, pleats, fly, lapel and gusset construction lines. Size, ease, fit, seam allowance, fabric and hem finish update the sheet live. Verified 1:1 DXF / PDF pack issued after pattern-maker review.</div>
         </div>
         <div class="e3-sheet-right">
           <div class="e3-sheethead"><span>D&amp;c DRAFTING SHEET · <b id="e3-code">DC-DR-26-S8</b></span><span id="e3-headmeta">HALF MEASUREMENTS · CM · TOLERANCE ±1.0 · GRADE 4–16</span></div>
@@ -987,28 +987,223 @@
   var di=["atelier-01.jpg","atelier-02.jpg","showroom.jpg","atelier-03.jpg","workshop-wide.jpg","atelier-05.jpg","fabric-store.jpg","atelier-06.jpg"];
   $("e3-collage").innerHTML=di.map(function(f,i){return '<figure><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/'+f+'?sharecode=RFATOM4FGR" alt="D&amp;c studio diary '+(i+1)+'"><figcaption>Guangzhou · Huizhou</figcaption></figure>';}).join("");
 
-  /* ---------- Category-specific master-block drafting sheet ---------- */
+  /* ---------- Category-specific parametric master-block drafting sheet ---------- */
+  /* Every category uses its own construction pieces, true aspect ratios, grain
+     orientation, seam notches, darts/pleats/fly/lapel/gusset details and
+     category-specific measurement + grading rows. Geometry responds to size,
+     ease, fit, seam allowance, fabric group and hem finish. Preview only —
+     verified 1:1 production pattern issued after pattern-maker review. */
   var blocks={
-    "Dress":{name:"Bias-Cut Slip Dress",code:"DR",bust:44,waist:35,hip:47,len:132,materials:"Shell + Lining",fabric:1.85,
-      parts:[["slipFront","01 FRONT BODICE","SHELL · CUT 1 · BIAS"],["slipBack","02 BACK BODICE","SHELL · CUT 1 · BIAS"],["strap","03 SHOULDER STRAP","SHELL · CUT 4 · TRUE BIAS"],["liningShort","04 BIAS LINING","LINING · CUT 1"],["facing","05 NECK FACING","SHELL · CUT 1"]]},
-    "Hoodie":{name:"Relaxed Fleece Hoodie",code:"HD",bust:56,waist:53,hip:55,len:68,materials:"Shell + Rib + Hood",fabric:2.10,
-      parts:[["bodiceFront","01 FRONT BODY","SHELL · CUT 1 · SYM"],["bodiceBack","02 BACK BODY","SHELL · CUT 1 · SYM"],["hood","03 HOOD SHELL","SHELL · CUT 2"],["sleeve","04 SET-IN SLEEVE","SHELL · CUT 2 · PAIR"],["rib","05 HEM / CUFF RIB","RIB · CUT 3"],["pocket","06 KANGAROO POCKET","SHELL · CUT 1"]]},
-    "Denim":{name:"5-Pocket Straight Jean",code:"DN",bust:0,waist:38,hip:49,len:104,materials:"Denim + Pocketing",fabric:1.95,
-      parts:[["jeanFront","01 FRONT LEG PANEL","DENIM · CUT 2 · PAIR"],["jeanBack","02 BACK LEG PANEL","DENIM · CUT 2 · PAIR"],["waistband","03 CONTOUR WAISTBAND","DENIM · CUT 1"],["pocket","04 BACK PATCH POCKET","DENIM · CUT 2 · PAIR"],["facing","05 FLY / POUCH BAG","POCKETING · CUT 2"],["rib","06 BELT LOOP STRIP","DENIM · CUT 5"]]},
-    "Swimwear":{name:"Halter One-Piece",code:"SW",bust:43,waist:34,hip:46,len:70,materials:"Shell + Power Mesh",fabric:1.15,
-      parts:[["swimFront","01 FRONT BODY","SHELL · CUT 1 · SYM"],["swimBack","02 BACK BODY","SHELL · CUT 1 · SYM"],["liningShort","03 POWER MESH LINING","MESH · CUT 1 · SYM"],["gusset","04 CROTCH GUSSET","LINING · CUT 1"],["strap","05 NECK / BACK TIE","SHELL · CUT 2 · TRUE BIAS"]]},
-    "T-Shirt":{name:"Classic Jersey Tee",code:"TS",bust:51,waist:49,hip:51,len:66,materials:"Single Jersey",fabric:1.35,
-      parts:[["bodiceFront","01 FRONT BODY","JERSEY · CUT 1 · SYM"],["bodiceBack","02 BACK BODY","JERSEY · CUT 1 · SYM"],["sleeve","03 SHORT SLEEVE","JERSEY · CUT 2 · PAIR"],["rib","04 NECK RIBBING","RIB · CUT 1"],["facing","05 SHOULDER TAPE","SELF FABRIC · CUT 2"]]},
-    "Activewear":{name:"Form-Fitting Legging Set",code:"AC",bust:42,waist:33,hip:45,len:92,materials:"Recycled Nylon",fabric:1.45,
-      parts:[["legging","01 FRONT LEG PANEL","STRETCH · CUT 2 · PAIR"],["leggingBack","02 BACK LEG PANEL","STRETCH · CUT 2 · PAIR"],["waistband","03 HIGH WAISTBAND","STRETCH · CUT 1"],["gusset","04 DIAMOND GUSSET","LINING · CUT 1"],["facing","05 FLATLOCK SEAM TAPE","SELF FABRIC · CUT 2"]]},
-    "Suit":{name:"Tailored Blazer Block",code:"SU",bust:50,waist:42,hip:51,len:72,materials:"Shell + Canvas + Lining",fabric:2.35,
-      parts:[["blazerFront","01 FRONT WITH LAPEL","SHELL · CUT 2 · PAIR"],["blazerBack","02 BACK WITH VENT","SHELL · CUT 1 · SYM"],["sleeve","03 TWO-PIECE SLEEVE","SHELL · CUT 2 · PAIR"],["collar","04 UPPER COLLAR","SHELL · CUT 1"],["liningShort","05 BODY LINING","LINING · CUT 3"],["pocket","06 WELT / FLAP","SHELL · CUT 4"]]},
-    "Blouse":{name:"Pleated Woven Blouse",code:"BL",bust:48,waist:44,hip:50,len:62,materials:"Shell + Placket + Buttons",fabric:1.55,
-      parts:[["blouseFront","01 FRONT WITH PLACKET","SHELL · CUT 2 · PAIR"],["blouseBack","02 BACK WITH PLEATS","SHELL · CUT 1 · SYM"],["sleeve","03 LONG SLEEVE","SHELL · CUT 2 · PAIR"],["collar","04 COLLAR STAND / LEAF","SHELL · CUT 4"],["cuff","05 BUTTON CUFF","SHELL · CUT 2 · PAIR"],["placket","06 CENTRE PLACKET","SHELL · CUT 1"]]},
-    "Knitwear":{name:"Fine-Gauge Knit Cardigan",code:"KN",bust:46,waist:43,hip:46,len:60,materials:"Knit Body + Rib Trim",fabric:1.40,
-      parts:[["blouseFront","01 FRONT BODY","KNIT · CUT 2 · PAIR"],["bodiceBack","02 BACK BODY","KNIT · CUT 1 · SYM"],["sleeve","03 FULL SLEEVE","KNIT · CUT 2 · PAIR"],["rib","04 RIB HEM / CUFF","RIB · CUT 3"],["placket","05 BUTTON BAND","RIB · CUT 2"],["pocket","06 PATCH POCKET","KNIT · CUT 2"]]},
-    "Skirt":{name:"A-Line Midi Skirt",code:"SK",bust:0,waist:35,hip:47,len:78,materials:"Shell + Waistband + Zip",fabric:1.25,
-      parts:[["skirtPanel","01 FRONT PANEL","SHELL · CUT 2 · PAIR"],["skirtBack","02 BACK PANEL","SHELL · CUT 2 · PAIR"],["waistband","03 WAISTBAND","SHELL · CUT 1"],["facing","04 ZIP / HEM FACING","SHELL · CUT 2"]]}
+    "Dress":{name:"Bias-Cut Slip Dress",code:"DR",type:"top",bust:44,waist:35,hip:47,len:132,fabric:1.85,materials:"Shell + Bias Lining",
+      note:"45° TRUE BIAS · FRENCH SEAMS · ROLL HEM · NO SIDE DART",
+      spec:[["Bust (half)","cm",function(c){return fmt(c.bust);},"±1.0"],["Waist (half)","cm",function(c){return fmt(c.waist);},"±1.0"],["Hip (half)","cm",function(c){return fmt(c.hip);},"±1.0"],["Centre-front length","cm",function(c){return fmt(c.len);},"±1.0"],["Strap width","cm",function(){return "1.2";},"±0.2"],["Bias grain","deg",function(){return "45°";},"—"]],
+      parts:[
+        {id:"slipFront",label:"01 FRONT BODICE",cut:"SHELL · CUT 1 · TRUE BIAS",w:46,h:118,
+         d:"M11 0 L23 22 L35 0 Q41 8 43 24 Q45 60 45 116 Q23 118 1 116 Q1 60 3 24 Q5 8 11 0 Z",
+         inner:"M23 22 L23 116 M8 34 Q13 40 16 33 M38 34 Q33 40 30 33",grain:[23,52,23,98],grainTag:"45° BIAS",notches:[[3,24,"l"],[45,24,"r"],[23,116,"b"]],hemLine:true,param:"body"},
+        {id:"slipBack",label:"02 BACK BODICE",cut:"SHELL · CUT 1 · TRUE BIAS",w:46,h:118,
+         d:"M11 0 Q23 11 35 0 Q41 8 43 24 Q45 60 45 116 Q23 118 1 116 Q1 60 3 24 Q5 8 11 0 Z",
+         inner:"M23 11 L23 116",grain:[23,52,23,98],grainTag:"45° BIAS",notches:[[3,24,"l"],[45,24,"r"],[23,116,"b"]],hemLine:true,param:"body"},
+        {id:"strap",label:"03 SHOULDER STRAP",cut:"SHELL · CUT 4 · TRUE BIAS",w:6,h:34,
+         d:"M0 0 L6 0 L6 34 L0 34 Z",inner:"M0 4 L6 4 M0 30 L6 30",grain:[3,6,3,28],grainTag:"BIAS",notches:[[0,17,"l"],[6,17,"r"]],param:"trim"},
+        {id:"lining",label:"04 BIAS LINING",cut:"LINING · CUT 1 · 18 CM SHORTER",w:44,h:92,
+         d:"M10 0 Q22 10 34 0 Q40 8 42 22 Q43 56 43 90 Q22 92 1 90 Q1 56 2 22 Q4 8 10 0 Z",
+         inner:"M22 10 L22 90",grain:[22,42,22,80],grainTag:"45° BIAS",notches:[[2,22,"l"],[42,22,"r"]],hemLine:true,param:"body"},
+        {id:"facing",label:"05 NECK FACING",cut:"SHELL · CUT 1 · V-NECK",w:40,h:10,
+         d:"M0 0 Q20 9 40 0 L40 8 Q20 17 0 8 Z",inner:"M0 4 Q20 13 40 4",grain:[6,4,34,4],grainTag:"CROSS",notches:[[20,13,"b"]],param:"trim"}
+      ]},
+
+    "Denim":{name:"5-Pocket Straight Jean",code:"DN",type:"bottom",bust:0,waist:38,hip:49,len:104,fabric:1.95,materials:"12 oz Denim + Pocketing",
+      note:"J-STITCH FLY · BAR TACKS · CONTOUR WAISTBAND · 5 POCKETS",
+      spec:[["Waist (half)","cm",function(c){return fmt(c.waist);},"±1.0"],["Hip (half)","cm",function(c){return fmt(c.hip);},"±1.0"],["Front rise","cm",function(c){return fmt(25+c.g*.3);},"±0.5"],["Inseam","cm",function(c){return fmt(c.len-25-c.g*.2);},"±1.0"],["Outseam","cm",function(c){return fmt(c.len);},"±1.0"],["Leg opening (half)","cm",function(c){return fmt(19+c.g*.3+c.e*.15);},"±0.5"]],
+      parts:[
+        {id:"jeanFront",label:"01 FRONT LEG PANEL",cut:"DENIM · CUT 2 · PAIR",w:40,h:104,
+         d:"M6 0 L34 0 Q38 14 39 30 Q36 37 29 39 Q24 41 20 45 Q16 41 11 39 Q4 37 1 30 Q2 14 6 0 Z",
+         x:"M2 48 L15 104 M38 48 L25 104 M15 104 L25 104 M20 0 L20 39 Q20 43 24 43",
+         inner:"M20 0 L20 39 Q20 43 24 43 M20 43 L17 58 M6 2 Q12 22 17 20 M34 2 Q29 12 26 12 M3 76 L15 76 M25 76 L37 76",
+         grain:[20,52,20,96],grainTag:"LENGTHWISE",notches:[[1,30,"l"],[39,30,"r"],[20,45,"b"]],hemLine:true,param:"body"},
+        {id:"jeanBack",label:"02 BACK LEG PANEL",cut:"DENIM · CUT 2 · PAIR",w:40,h:104,
+         d:"M6 0 L34 0 Q38 14 39 30 Q36 37 29 39 Q24 41 20 45 Q16 41 11 39 Q4 37 1 30 Q2 14 6 0 Z",
+         inner:"M1 16 Q20 20 39 16 M20 0 L20 45 M10 4 L8 16 M30 4 L32 16 M9 24 L18 24 L17 36 L10 36 Z M4 76 L15 76 M25 76 L36 76",
+         grain:[20,52,20,96],grainTag:"LENGTHWISE",notches:[[1,16,"l"],[39,16,"r"],[20,45,"b"]],hemLine:true,param:"body"},
+        {id:"waistband",label:"03 CONTOUR WAISTBAND",cut:"DENIM · CUT 1 · INTERFACED",w:38,h:8,
+         d:"M0 0 Q19 2 38 0 L38 8 Q19 10 0 8 Z",inner:"M0 4 Q19 6 38 4 M19 2 L19 8 M7 1 L7 7 M31 1 L31 7",grain:[4,4,34,4],grainTag:"CROSSWISE",notches:[[0,4,"l"],[38,4,"r"]],param:"trim"},
+        {id:"backPocket",label:"04 BACK PATCH POCKET",cut:"DENIM · CUT 2 · PAIR",w:14,h:16,
+         d:"M0 0 L14 0 L13 13 Q7 16 1 13 Z",inner:"M0 3 L14 3 M7 3 L7 15",grain:[7,4,7,13],grainTag:"LENGTHWISE",notches:[[0,3,"l"],[14,3,"r"]],param:"trim"},
+        {id:"flyFacing",label:"05 FLY / POUCH BAG",cut:"POCKETING · CUT 2",w:9,h:20,
+         d:"M0 0 L9 0 L9 20 L0 20 Z",inner:"M3 0 L3 18 Q3 20 6 20 M7 4 L7 9",grain:[4.5,4,4.5,16],grainTag:"LENGTHWISE",param:"trim"},
+        {id:"beltLoop",label:"06 BELT LOOP STRIP",cut:"DENIM · CUT 5",w:3,h:12,
+         d:"M0 0 L3 0 L3 12 L0 12 Z",inner:"M0 2 L3 2 M0 10 L3 10",grain:[1.5,2,1.5,10],grainTag:"LENGTHWISE",param:"trim"}
+      ]},
+
+    "Hoodie":{name:"Relaxed Fleece Hoodie",code:"HD",type:"top",bust:56,waist:53,hip:55,len:68,fabric:2.10,materials:"380 GSM Fleece + 2×2 Rib",
+      note:"DROP SHOULDER · TWO-PANEL HOOD · KANGAROO POCKET · 2×2 RIB",
+      spec:[["Chest (half)","cm",function(c){return fmt(c.bust);},"±1.0"],["Hem (half)","cm",function(c){return fmt(c.waist);},"±1.0"],["Body length HPS","cm",function(c){return fmt(c.len);},"±1.0"],["Sleeve length","cm",function(c){return fmt(60+c.g*.5);},"±1.0"],["Shoulder (drop)","cm",function(c){return fmt(23+c.g*.25);},"±1.0"],["Hood height","cm",function(){return "36";},"±0.5"]],
+      parts:[
+        {id:"hoodFront",label:"01 FRONT BODY",cut:"FLEECE · CUT 1 · SYM",w:54,h:68,
+         d:"M14 0 Q27 9 40 0 L54 14 L50 66 Q27 68 4 66 L0 14 Z",
+         inner:"M27 9 L27 66 M11 46 L43 46 L39 60 L15 60 Z M15 46 L19 52 M39 46 L35 52 M22 5 L22 9 M32 5 L32 9",
+         grain:[27,22,27,60],grainTag:"LENGTHWISE",notches:[[0,14,"l"],[54,14,"r"],[27,66,"b"]],hemLine:true,param:"body"},
+        {id:"hoodBack",label:"02 BACK BODY",cut:"FLEECE · CUT 1 · SYM",w:54,h:68,
+         d:"M14 0 Q27 5 40 0 L54 14 L50 66 Q27 68 4 66 L0 14 Z",
+         inner:"M27 5 L27 66",grain:[27,22,27,60],grainTag:"LENGTHWISE",notches:[[0,14,"l"],[54,14,"r"],[27,66,"b"]],hemLine:true,param:"body"},
+        {id:"hood",label:"03 TWO-PANEL HOOD",cut:"FLEECE · CUT 2 · PAIR",w:44,h:34,
+         d:"M2 34 Q0 6 22 0 Q44 6 42 34 Q22 31 2 34 Z",
+         inner:"M22 0 L22 32 M4 28 Q22 25 40 28 M22 31 L22 34",grain:[22,8,22,28],grainTag:"LENGTHWISE",notches:[[2,34,"l"],[42,34,"r"]],param:"trim"},
+        {id:"hoodieSleeve",label:"04 DROP SHOULDER SLEEVE",cut:"FLEECE · CUT 2 · PAIR",w:30,h:58,
+         d:"M4 0 Q15 6 26 0 L30 54 Q15 57 0 54 Z",inner:"M4 0 L0 54 M26 0 L30 54 M15 6 L15 54",grain:[15,12,15,50],grainTag:"LENGTHWISE",notches:[[4,0,"t"],[26,0,"t"]],hemLine:true,param:"body"},
+        {id:"kangaroo",label:"05 KANGAROO POCKET",cut:"FLEECE · CUT 1",w:30,h:16,
+         d:"M0 0 L30 0 L28 16 L2 16 Z",inner:"M0 0 L8 8 M30 0 L22 8 M0 3 L30 3",grain:[15,5,15,14],grainTag:"LENGTHWISE",notches:[[0,8,"l"],[30,8,"r"]],param:"trim"},
+        {id:"ribStrip",label:"06 RIB HEM / CUFF / NECK",cut:"2×2 RIB · CUT 3",w:46,h:8,
+         d:"M0 0 L46 0 L46 8 L0 8 Z",inner:"M0 2 L46 2 M0 6 L46 6",grain:[4,4,42,4],grainTag:"CROSSWISE",param:"trim"}
+      ]},
+
+    "Swimwear":{name:"Halter One-Piece",code:"SW",type:"swim",bust:43,waist:34,hip:46,len:70,fabric:1.15,materials:"RPET Lycra + Power Mesh",
+      note:"4-WAY STRETCH · POWER MESH LINING · DOUBLE LAYER · FLATLOCK",
+      spec:[["Bust (half)","cm",function(c){return fmt(c.bust);},"±0.5"],["Waist (half)","cm",function(c){return fmt(c.waist);},"±0.5"],["Hip (half)","cm",function(c){return fmt(c.hip);},"±0.5"],["Torso length","cm",function(c){return fmt(c.len);},"±1.0"],["Leg drop","cm",function(){return "22";},"±0.5"],["Stretch recovery","%",function(){return "≥ 95";},"—"]],
+      parts:[
+        {id:"swimFront",label:"01 FRONT BODY",cut:"SHELL · CUT 1 · SYM",w:42,h:68,
+         d:"M14 0 Q21 14 28 0 L40 18 Q36 30 31 34 L30 42 Q21 48 12 42 L11 34 Q6 30 2 18 Z",
+         inner:"M21 14 L21 48 M7 26 Q14 33 18 27 M35 26 Q28 33 24 27 M21 42 Q21 56 12 68 M21 42 Q21 56 30 68",
+         grain:[21,24,21,40],grainTag:"4-WAY",notches:[[2,18,"l"],[40,18,"r"],[21,48,"b"]],param:"body"},
+        {id:"swimBack",label:"02 BACK BODY",cut:"SHELL · CUT 1 · SYM",w:42,h:68,
+         d:"M14 0 Q21 28 28 0 L40 18 Q36 30 31 34 L30 42 Q21 48 12 42 L11 34 Q6 30 2 18 Z",
+         inner:"M21 28 L21 48 M21 42 Q21 56 12 68 M21 42 Q21 56 30 68 M8 20 Q14 24 18 20 M34 20 Q28 24 24 20",
+         grain:[21,32,21,46],grainTag:"4-WAY",notches:[[2,18,"l"],[40,18,"r"],[21,48,"b"]],param:"body"},
+        {id:"meshLining",label:"03 POWER MESH LINING",cut:"MESH · CUT 1 · FRONT",w:40,h:52,
+         d:"M12 0 Q20 12 28 0 L38 18 Q34 30 28 34 L27 50 Q20 52 13 50 L12 34 Q6 30 2 18 Z",
+         inner:"M20 12 L20 50",grain:[20,24,20,46],grainTag:"4-WAY",param:"body"},
+        {id:"gusset",label:"04 CROTCH GUSSET",cut:"LINING · CUT 1",w:10,h:14,
+         d:"M0 0 Q5 4 10 0 L10 14 Q5 16 0 14 Z",inner:"M5 4 L5 14",grain:[5,4,5,12],grainTag:"LENGTHWISE",param:"trim"},
+        {id:"halterTie",label:"05 HALTER / BACK TIE",cut:"SHELL · CUT 2 · TRUE BIAS",w:4,h:46,
+         d:"M0 0 L4 0 L4 46 L0 46 Z",inner:"M0 4 L4 4 M0 42 L4 42",grain:[2,6,2,40],grainTag:"BIAS",param:"trim"}
+      ]},
+
+    "T-Shirt":{name:"Classic Jersey Tee",code:"TS",type:"top",bust:51,waist:49,hip:51,len:66,fabric:1.35,materials:"180 GSM Single Jersey",
+      note:"SET-IN SLEEVE · SELF-FABRIC NECK RIB · SHOULDER TAPE · TWIN-NEEDLE HEM",
+      spec:[["Chest (half)","cm",function(c){return fmt(c.bust);},"±1.0"],["Hem (half)","cm",function(c){return fmt(c.waist);},"±1.0"],["Body length HPS","cm",function(c){return fmt(c.len);},"±1.0"],["Sleeve length","cm",function(c){return fmt(21+c.g*.5);},"±0.5"],["Shoulder (half)","cm",function(c){return fmt(20+c.g*.25);},"±0.5"],["Neck rib width","cm",function(){return "2.0";},"±0.2"]],
+      parts:[
+        {id:"teeFront",label:"01 FRONT BODY",cut:"JERSEY · CUT 1 · SYM",w:50,h:66,
+         d:"M14 0 Q25 10 36 0 L50 14 Q46 22 43 24 L43 64 Q25 66 7 64 L7 24 Q4 22 0 14 Z",
+         inner:"M25 10 L25 64 M14 0 Q19 16 25 10 Q31 16 36 0 M11 46 L15 34 L19 46 M39 46 L35 34 L31 46",
+         grain:[25,26,25,60],grainTag:"LENGTHWISE",notches:[[0,14,"l"],[50,14,"r"],[7,24,"l"],[43,24,"r"]],hemLine:true,param:"body"},
+        {id:"teeBack",label:"02 BACK BODY",cut:"JERSEY · CUT 1 · SYM",w:50,h:66,
+         d:"M14 0 Q25 5 36 0 L50 14 Q46 22 43 24 L43 64 Q25 66 7 64 L7 24 Q4 22 0 14 Z",
+         inner:"M25 5 L25 64",grain:[25,26,25,60],grainTag:"LENGTHWISE",notches:[[0,14,"l"],[50,14,"r"],[7,24,"l"],[43,24,"r"]],hemLine:true,param:"body"},
+        {id:"teeSleeve",label:"03 SHORT SLEEVE",cut:"JERSEY · CUT 2 · PAIR",w:28,h:24,
+         d:"M14 0 Q27 3 28 12 L28 24 L0 24 L0 12 Q1 3 14 0 Z",
+         inner:"M14 0 L14 24 M2 12 Q14 6 26 12",grain:[14,6,14,22],grainTag:"LENGTHWISE",notches:[[14,0,"t"],[0,24,"b"],[28,24,"b"]],hemLine:true,param:"body"},
+        {id:"neckRib",label:"04 NECK RIBBING",cut:"1×1 RIB · CUT 1",w:34,h:6,
+         d:"M0 0 Q17 8 34 0 L34 6 Q17 14 0 6 Z",inner:"M0 3 Q17 11 34 3",grain:[4,3,30,3],grainTag:"CROSSWISE",notches:[[17,10,"b"]],param:"trim"},
+        {id:"shoulderTape",label:"05 SHOULDER TAPE",cut:"SELF FABRIC · CUT 2",w:16,h:3,
+         d:"M0 0 L16 0 L16 3 L0 3 Z",inner:"M0 1.5 L16 1.5",grain:[2,1.5,14,1.5],grainTag:"LENGTHWISE",param:"trim"}
+      ]},
+
+    "Activewear":{name:"Form-Fitting Legging",code:"AC",type:"bottom",bust:0,waist:33,hip:45,len:92,fabric:1.45,materials:"Recycled Nylon / Spandex",
+      note:"FLATLOCK SEAMS · DIAMOND GUSSET · HIGH WAISTBAND · 4-WAY STRETCH",
+      spec:[["Waist (half)","cm",function(c){return fmt(c.waist);},"±0.5"],["Hip (half)","cm",function(c){return fmt(c.hip);},"±0.5"],["Front rise","cm",function(c){return fmt(24+c.g*.3);},"±0.5"],["Inseam","cm",function(c){return fmt(c.len-24-c.g*.2);},"±1.0"],["Leg opening (half)","cm",function(c){return fmt(13+c.g*.2);},"±0.5"],["Stretch recovery","%",function(){return "≥ 95";},"—"]],
+      parts:[
+        {id:"legFront",label:"01 FRONT LEG PANEL",cut:"STRETCH · CUT 2 · PAIR",w:36,h:96,
+         d:"M4 0 L32 0 Q36 16 35 30 Q32 38 26 40 Q22 42 18 46 Q14 42 10 40 Q4 38 1 30 Q0 16 4 0 Z",
+         inner:"M18 0 L18 46 M2 48 L9 96 M34 48 L27 96 M9 96 L27 96 M18 46 L18 54",
+         grain:[18,52,18,90],grainTag:"4-WAY",notches:[[1,30,"l"],[35,30,"r"],[18,46,"b"]],hemLine:true,param:"body"},
+        {id:"legBack",label:"02 BACK LEG PANEL",cut:"STRETCH · CUT 2 · PAIR",w:36,h:96,
+         d:"M4 0 L32 0 Q36 16 35 30 Q32 38 26 40 Q22 42 18 46 Q14 42 10 40 Q4 38 1 30 Q0 16 4 0 Z",
+         inner:"M18 0 L18 46 M1 18 Q18 22 35 18 M18 46 L18 54 M2 48 L9 96 M34 48 L27 96",
+         grain:[18,52,18,90],grainTag:"4-WAY",notches:[[1,18,"l"],[35,18,"r"],[18,46,"b"]],hemLine:true,param:"body"},
+        {id:"waistband",label:"03 HIGH WAISTBAND",cut:"STRETCH · CUT 1 · FOLDED",w:34,h:12,
+         d:"M0 0 L34 0 L34 12 L0 12 Z",inner:"M0 6 L34 6 M17 0 L17 12",grain:[4,6,30,6],grainTag:"CROSSWISE",param:"trim"},
+        {id:"diamondGusset",label:"04 DIAMOND GUSSET",cut:"LINING · CUT 1",w:12,h:14,
+         d:"M6 0 L12 7 L6 14 L0 7 Z",inner:"M6 0 L6 14",grain:[6,3,6,11],grainTag:"4-WAY",param:"trim"},
+        {id:"flatlockTape",label:"05 FLATLOCK SEAM TAPE",cut:"SELF FABRIC · CUT 2",w:30,h:3,
+         d:"M0 0 L30 0 L30 3 L0 3 Z",inner:"M0 1.5 L30 1.5",grain:[2,1.5,28,1.5],grainTag:"LENGTHWISE",param:"trim"}
+      ]},
+
+    "Suit":{name:"Tailored Blazer Block",code:"SU",type:"top",bust:50,waist:42,hip:51,len:72,fabric:2.35,materials:"Wool Blend + Canvas + Lining",
+      note:"NOTCHED LAPEL · TWO-PIECE SLEEVE · BACK VENT · FLOATING CANVAS",
+      spec:[["Chest (half)","cm",function(c){return fmt(c.bust);},"±1.0"],["Waist (half)","cm",function(c){return fmt(c.waist);},"±1.0"],["Hip (half)","cm",function(c){return fmt(c.hip);},"±1.0"],["Back length HPS","cm",function(c){return fmt(c.len);},"±1.0"],["Sleeve length","cm",function(c){return fmt(61+c.g*.5);},"±0.5"],["Lapel width","cm",function(){return "8.5";},"±0.3"]],
+      parts:[
+        {id:"blazerFront",label:"01 FRONT WITH LAPEL",cut:"SHELL · CUT 2 · PAIR",w:44,h:72,
+         d:"M12 0 L32 0 L44 14 Q40 26 38 32 L40 70 L14 70 L16 44 L6 32 L14 24 L4 18 Z",
+         inner:"M12 0 L16 44 L32 20 L32 0 M16 44 L14 70 M24 48 L35 48 M10 52 L16 42 L20 52 M14 66 L16 44 L40 44",
+         grain:[27,26,27,64],grainTag:"LENGTHWISE",notches:[[44,14,"r"],[6,32,"l"],[38,32,"r"]],hemLine:true,param:"body"},
+        {id:"blazerBack",label:"02 BACK WITH VENT",cut:"SHELL · CUT 1 · SYM",w:46,h:72,
+         d:"M13 0 Q23 6 33 0 L46 14 Q42 26 40 32 L42 70 L23 70 L23 52 L4 70 L6 32 Q4 26 0 14 Z",
+         inner:"M23 6 L23 52 M12 34 L18 24 L21 34 M34 34 L28 24 L25 34 M23 52 L23 70",
+         grain:[23,26,23,64],grainTag:"LENGTHWISE",notches:[[0,14,"l"],[46,14,"r"],[23,52,"b"]],hemLine:true,param:"body"},
+        {id:"sleeveUpper",label:"03 TWO-PIECE SLEEVE · UPPER",cut:"SHELL · CUT 2 · PAIR",w:24,h:54,
+         d:"M2 0 Q13 8 22 0 L24 52 L14 52 L12 28 L2 52 Z",
+         inner:"M12 4 L12 28 M2 52 L14 52 M4 28 Q10 26 12 28",grain:[12,12,12,48],grainTag:"LENGTHWISE",notches:[[2,0,"t"],[22,0,"t"]],hemLine:true,param:"body"},
+        {id:"sleeveUnder",label:"04 TWO-PIECE SLEEVE · UNDER",cut:"SHELL · CUT 2 · PAIR",w:22,h:52,
+         d:"M2 0 Q11 5 20 0 L22 50 L0 50 Z",inner:"M11 4 L11 50 M0 50 L22 50",grain:[11,12,11,46],grainTag:"LENGTHWISE",notches:[[2,0,"t"],[20,0,"t"]],hemLine:true,param:"body"},
+        {id:"collar",label:"05 UPPER COLLAR",cut:"SHELL · CUT 1 · BIAS",w:36,h:14,
+         d:"M0 10 Q18 0 36 10 L32 14 Q18 6 4 14 Z",inner:"M4 12 Q18 4 32 12 M18 2 L18 8",grain:[4,10,32,10],grainTag:"CROSS BIAS",param:"trim"},
+        {id:"weltFlap",label:"06 WELT / POCKET FLAP",cut:"SHELL · CUT 4",w:16,h:6,
+         d:"M0 0 L16 0 L16 5 Q8 6 0 5 Z",inner:"M0 2 L16 2",grain:[2,3,14,3],grainTag:"CROSSWISE",param:"trim"}
+      ]},
+
+    "Blouse":{name:"Pleated Woven Blouse",code:"BL",type:"top",bust:48,waist:44,hip:50,len:62,fabric:1.55,materials:"Viscose Crêpe + Buttons",
+      note:"CENTRE PLACKET · BACK YOKE PLEATS · COLLAR STAND · BUTTON CUFF",
+      spec:[["Bust (half)","cm",function(c){return fmt(c.bust);},"±1.0"],["Waist (half)","cm",function(c){return fmt(c.waist);},"±1.0"],["Body length HPS","cm",function(c){return fmt(c.len);},"±1.0"],["Sleeve length","cm",function(c){return fmt(58+c.g*.5);},"±0.5"],["Shoulder (half)","cm",function(c){return fmt(19+c.g*.25);},"±0.5"],["Pleat depth","cm",function(){return "2.5";},"±0.3"]],
+      parts:[
+        {id:"blouseFront",label:"01 FRONT WITH PLACKET",cut:"SHELL · CUT 2 · PAIR",w:46,h:62,
+         d:"M13 0 Q23 9 33 0 L46 14 Q42 24 40 26 L40 60 Q23 62 6 60 L6 26 Q4 24 0 14 Z",
+         inner:"M23 9 L23 60 M20 9 L20 60 M26 9 L26 60 M10 44 L15 32 L19 44 M36 44 L31 32 L27 44 M23 22 L23 55",
+         grain:[10,28,10,56],grainTag:"LENGTHWISE",notches:[[0,14,"l"],[46,14,"r"],[6,26,"l"],[40,26,"r"]],hemLine:true,param:"body"},
+        {id:"blouseBack",label:"02 BACK WITH YOKE PLEATS",cut:"SHELL · CUT 1 · SYM",w:46,h:62,
+         d:"M13 0 Q23 5 33 0 L46 14 Q42 24 40 26 L40 60 Q23 62 6 60 L6 26 Q4 24 0 14 Z",
+         inner:"M2 20 L44 20 M14 20 L14 56 M18 20 L18 56 M28 20 L28 56 M32 20 L32 56 M23 5 L23 60",
+         grain:[23,28,23,56],grainTag:"LENGTHWISE",notches:[[0,20,"l"],[46,20,"r"]],hemLine:true,param:"body"},
+        {id:"blouseSleeve",label:"03 LONG SLEEVE",cut:"SHELL · CUT 2 · PAIR",w:28,h:56,
+         d:"M14 0 Q27 4 28 14 L23 54 Q14 56 5 54 L0 14 Q1 4 14 0 Z",
+         inner:"M14 0 L14 54 M4 14 Q14 8 24 14 M5 50 L23 50",grain:[14,10,14,50],grainTag:"LENGTHWISE",notches:[[14,0,"t"],[5,54,"b"],[23,54,"b"]],hemLine:true,param:"body"},
+        {id:"collarLeaf",label:"04 COLLAR STAND / LEAF",cut:"SHELL · CUT 2 · PAIR",w:30,h:12,
+         d:"M0 6 Q15 0 30 6 L28 12 Q15 6 2 12 Z",inner:"M2 9 Q15 3 28 9 M15 2 L15 8",grain:[4,7,26,7],grainTag:"CROSSWISE",param:"trim"},
+        {id:"buttonCuff",label:"05 BUTTON CUFF",cut:"SHELL · CUT 2 · PAIR",w:18,h:8,
+         d:"M0 0 L18 0 L18 8 L0 8 Z",inner:"M0 4 L18 4 M15 2 L15 6",grain:[3,4,15,4],grainTag:"CROSSWISE",param:"trim"},
+        {id:"placket",label:"06 CENTRE PLACKET",cut:"SHELL · CUT 1",w:6,h:56,
+         d:"M0 0 L6 0 L6 56 L0 56 Z",inner:"M3 6 L3 52 M3 12 L3 14 M3 26 L3 28 M3 40 L3 42",grain:[3,4,3,52],grainTag:"LENGTHWISE",param:"trim"}
+      ]},
+
+    "Knitwear":{name:"Fine-Gauge Knit Cardigan",code:"KN",type:"top",bust:46,waist:43,hip:46,len:60,fabric:1.40,materials:"12 GG Knit + Rib Trim",
+      note:"FULL-FASHIONED SHAPING · RIB BUTTON BAND · LINKED SEAMS · RIB HEM",
+      spec:[["Chest (half)","cm",function(c){return fmt(c.bust);},"±1.0"],["Hem (half)","cm",function(c){return fmt(c.waist);},"±1.0"],["Body length HPS","cm",function(c){return fmt(c.len);},"±1.0"],["Sleeve length","cm",function(c){return fmt(59+c.g*.5);},"±0.5"],["Gauge","GG",function(){return "12";},"—"],["Rib width","cm",function(){return "3.0";},"±0.2"]],
+      parts:[
+        {id:"cardFront",label:"01 FRONT BODY",cut:"KNIT · CUT 2 · PAIR",w:44,h:60,
+         d:"M12 0 L32 0 L44 14 Q41 24 39 26 L39 58 Q22 60 5 58 L5 26 Q3 24 0 14 Z",
+         inner:"M32 0 L18 30 L18 58 M5 26 L18 30 M18 30 L18 58 M35 24 L35 54",
+         grain:[27,26,27,54],grainTag:"LENGTHWISE",notches:[[0,14,"l"],[44,14,"r"],[18,30,"b"]],hemLine:true,param:"body"},
+        {id:"cardBack",label:"02 BACK BODY",cut:"KNIT · CUT 1 · SYM",w:44,h:60,
+         d:"M12 0 Q22 5 32 0 L44 14 Q41 24 39 26 L39 58 Q22 60 5 58 L5 26 Q3 24 0 14 Z",
+         inner:"M22 5 L22 58",grain:[22,26,22,54],grainTag:"LENGTHWISE",notches:[[0,14,"l"],[44,14,"r"]],hemLine:true,param:"body"},
+        {id:"knitSleeve",label:"03 FULL SLEEVE",cut:"KNIT · CUT 2 · PAIR",w:26,h:54,
+         d:"M13 0 Q26 4 26 14 L22 52 Q13 54 4 52 L0 14 Q0 4 13 0 Z",
+         inner:"M13 0 L13 52 M3 14 Q13 8 23 14",grain:[13,10,13,48],grainTag:"LENGTHWISE",notches:[[13,0,"t"],[4,52,"b"],[22,52,"b"]],hemLine:true,param:"body"},
+        {id:"knitRib",label:"04 RIB HEM / CUFF",cut:"2×2 RIB · CUT 3",w:44,h:8,
+         d:"M0 0 L44 0 L44 8 L0 8 Z",inner:"M0 4 L44 4",grain:[4,4,40,4],grainTag:"CROSSWISE",param:"trim"},
+        {id:"buttonBand",label:"05 RIB BUTTON BAND",cut:"RIB · CUT 2",w:6,h:56,
+         d:"M0 0 L6 0 L6 56 L0 56 Z",inner:"M3 8 L3 10 M3 20 L3 22 M3 32 L3 34 M3 44 L3 46",grain:[3,4,3,52],grainTag:"LENGTHWISE",param:"trim"},
+        {id:"patchPocket",label:"06 PATCH POCKET",cut:"KNIT · CUT 2",w:14,h:14,
+         d:"M0 0 L14 0 L14 14 L0 14 Z",inner:"M0 3 L14 3",grain:[7,5,7,12],grainTag:"LENGTHWISE",notches:[[0,3,"l"],[14,3,"r"]],param:"trim"}
+      ]},
+
+    "Skirt":{name:"A-Line Midi Skirt",code:"SK",type:"skirt",bust:0,waist:35,hip:47,len:78,fabric:1.25,materials:"Shell + Waistband + Concealed Zip",
+      note:"WAIST DARTS · A-LINE FLARE · CONCEALED CB ZIP · CLEAN FACING",
+      spec:[["Waist (half)","cm",function(c){return fmt(c.waist);},"±1.0"],["Hip (half)","cm",function(c){return fmt(c.hip);},"±1.0"],["Skirt length","cm",function(c){return fmt(c.len);},"±1.0"],["Hem sweep (half)","cm",function(c){return fmt(65+c.g*1.0+c.e*.5);},"±1.5"],["Waistband depth","cm",function(){return "4.0";},"±0.2"],["Zip length","cm",function(){return "22";},"±0.5"]],
+      parts:[
+        {id:"skirtFront",label:"01 FRONT PANEL",cut:"SHELL · CUT 2 · PAIR",w:48,h:78,
+         d:"M12 0 L36 0 L42 26 L48 76 Q24 78 0 76 L6 26 Z",
+         inner:"M18 0 L15 20 M24 0 L24 76 M30 0 L33 20 M6 26 L42 26",
+         grain:[24,34,24,72],grainTag:"LENGTHWISE",notches:[[6,26,"l"],[42,26,"r"],[24,76,"b"]],hemLine:true,param:"body"},
+        {id:"skirtBack",label:"02 BACK PANEL",cut:"SHELL · CUT 2 · PAIR",w:48,h:78,
+         d:"M12 0 L36 0 L42 26 L48 76 Q24 78 0 76 L6 26 Z",
+         inner:"M18 0 L15 20 M30 0 L33 20 M24 0 L24 22 M6 26 L42 26 M24 64 L24 76",
+         grain:[24,34,24,72],grainTag:"LENGTHWISE",notches:[[6,26,"l"],[42,26,"r"],[24,22,"b"]],hemLine:true,param:"body"},
+        {id:"skirtWaistband",label:"03 WAISTBAND",cut:"SHELL · CUT 1 · INTERFACED",w:36,h:7,
+         d:"M0 0 Q18 1 36 0 L36 7 Q18 8 0 7 Z",inner:"M0 4 Q18 5 36 4 M18 0 L18 7",grain:[4,4,32,4],grainTag:"CROSSWISE",notches:[[0,4,"l"],[36,4,"r"]],param:"trim"},
+        {id:"zipFacing",label:"04 ZIP / HEM FACING",cut:"SHELL · CUT 2",w:8,h:18,
+         d:"M0 0 L8 0 L8 18 L0 18 Z",inner:"M4 0 L4 18 M4 6 L6 6",grain:[4,3,4,15],grainTag:"LENGTHWISE",param:"trim"}
+      ]}
   };
   var chipLabels={"Dress":"Dress Block","Hoodie":"Hoodie Block","Denim":"Denim Block","Swimwear":"Swim Block","T-Shirt":"Jersey Tee","Activewear":"Active Block","Suit":"Suit Block","Blouse":"Blouse Block","Knitwear":"Knit Block","Skirt":"Skirt Block"};
   var sizes=[["4",-2],["6",-1],["8",0],["10",1],["12",2],["14",3],["16",4]];
@@ -1021,80 +1216,119 @@
     return '<button class="e3-chip'+(i===0?" active":"")+'" data-cat="'+k+'">'+chipLabels[k]+'</button>';
   }).join("");
   function sizeLabel(i){return rules[st.rule].prefix+sizes[i][0]+(i===st.size?" (Base)":"");}
-  function calc(){var b=blocks[st.cat],g=sizes[st.size][1],e=st.ease+fitAdj[st.fit];return {b:b,g:g,e:e,bust:b.bust?b.bust+g*.5+e*.5:0,waist:b.waist+g+e*.15,hip:b.hip?b.hip+g*.75+e*.2:0,len:b.len+g*.5};}
   function fmt(n){return (Math.round(n*10)/10).toFixed(1);}
+  function calc(){var b=blocks[st.cat],g=sizes[st.size][1],e=st.ease+fitAdj[st.fit];
+    return {b:b,g:g,e:e,
+      bust:b.bust?b.bust+g*1+e*.5:0,
+      waist:b.waist+g*1+e*.15,
+      hip:b.hip?b.hip+g*1+e*.2:0,
+      len:b.len+g*.5};}
   function fabricEst(c){var hemAdd=st.hem==="Double-Turn"?.08:st.hem==="Bound"?.06:0;return (c.b.fabric+c.e*.03+c.g*.06)*fabFactor[st.fabric]+hemAdd;}
-  /* Canonical 100x100 master-block outlines — each category draws its own construction */
-  var SH={
-    slipFront:{d:"M28 6 Q36 16 50 30 Q64 16 72 6 L76 22 Q82 46 84 60 Q92 82 94 96 Q50 100 6 96 Q8 82 16 60 Q18 46 24 22 Z",x:"M50 30 L50 92 M24 22 Q36 26 42 34 M76 22 Q64 26 58 34"},
-    slipBack:{d:"M28 6 Q50 20 72 6 L76 22 Q82 46 84 60 Q92 82 94 96 Q50 100 6 96 Q8 82 16 60 Q18 46 24 22 Z",x:"M50 20 L50 92"},
-    strap:{d:"M22 10 L78 10 L72 92 L28 92 Z",x:"M50 18 L50 86"},
-    liningShort:{d:"M26 8 Q50 24 74 8 L78 28 Q82 50 80 74 Q50 80 20 74 Q18 50 22 28 Z",x:"M50 24 L50 74"},
-    facing:{d:"M18 14 Q50 46 82 14 L88 28 Q50 60 12 28 Z",x:"M50 30 L50 48"},
-    bodiceFront:{d:"M24 8 L38 4 Q50 18 62 4 L76 8 Q70 22 72 34 Q74 42 78 46 L76 94 Q50 98 24 94 L22 46 Q26 42 28 34 Q30 22 24 8 Z",x:"M50 18 L50 92 M34 60 L38 44 L42 60 M66 60 L62 44 L58 60"},
-    bodiceBack:{d:"M24 8 L38 4 Q50 12 62 4 L76 8 Q70 22 72 34 Q74 42 78 46 L76 94 Q50 96 24 94 L22 46 Q26 42 28 34 Q30 22 24 8 Z",x:"M50 12 L50 92"},
-    blouseFront:{d:"M24 8 L38 4 Q50 18 62 4 L76 8 Q70 22 72 34 Q74 42 78 46 L76 94 Q50 98 24 94 L22 46 Q26 42 28 34 Q30 22 24 8 Z",x:"M50 18 L50 94 M46 30 L46 92 M54 30 L54 92 M36 58 L39 46 L42 58 M64 58 L61 46 L58 58"},
-    blouseBack:{d:"M24 8 L38 4 Q50 12 62 4 L76 8 Q70 22 72 34 Q74 42 78 46 L76 94 Q50 96 24 94 L22 46 Q26 42 28 34 Q30 22 24 8 Z",x:"M50 12 L50 92 M42 30 L42 86 M58 30 L58 86"},
-    blazerFront:{d:"M22 8 L36 4 Q50 12 64 4 L78 8 Q72 22 74 36 Q76 44 80 48 L78 96 L44 96 L44 52 L22 40 Z",x:"M36 4 L44 52 L54 32 L50 12 Z M22 62 L40 62 M50 52 L50 94"},
-    blazerBack:{d:"M24 8 L38 4 Q50 10 62 4 L76 8 Q70 22 72 36 Q74 44 78 48 L76 96 Q50 98 24 96 L22 48 Q26 44 28 36 Q30 22 24 8 Z",x:"M50 10 L50 96 M50 76 L44 96 M50 76 L56 96"},
-    sleeve:{d:"M50 6 C30 8 16 22 14 40 L8 94 Q50 100 92 94 L86 40 C84 22 70 8 50 6 Z",x:"M50 14 L50 92 M20 42 Q50 26 80 42"},
-    hood:{d:"M12 90 C10 44 24 8 50 6 C76 8 90 44 88 90 Q50 98 12 90 Z",x:"M50 8 L50 94 M22 78 Q50 86 78 78"},
-    rib:{d:"M8 20 L92 20 L92 80 L8 80 Z",x:"M8 34 L92 34 M8 66 L92 66"},
-    cuff:{d:"M14 20 L86 20 L86 80 L14 80 Z",x:"M14 34 L86 34 M34 48 L66 48 M34 62 L66 62"},
-    pocket:{d:"M14 14 L86 14 L86 84 Q50 94 14 84 Z",x:"M14 28 L86 28"},
-    waistband:{d:"M10 22 L90 22 L90 62 L10 62 Z",x:"M10 36 L90 36 M26 22 L26 62 M74 22 L74 62"},
-    placket:{d:"M36 8 L64 8 L64 92 L36 92 Z",x:"M36 22 L64 22 M50 32 L50 88"},
-    collar:{d:"M12 42 C22 12 78 12 88 42 L76 76 Q50 62 24 76 Z",x:"M50 18 L50 66"},
-    jeanFront:{d:"M16 6 L84 6 L88 34 Q78 44 64 48 L58 96 L30 96 L24 48 Q12 44 12 34 Z",x:"M50 6 L50 34 Q50 40 44 40 M16 6 Q30 26 40 24 M26 72 L46 72"},
-    jeanBack:{d:"M16 6 L84 6 L88 34 Q78 44 64 48 L58 96 L30 96 L24 48 Q12 44 12 34 Z",x:"M16 22 L84 22 M26 34 L46 34 M54 34 L74 34 M26 72 L46 72"},
-    skirtPanel:{d:"M22 6 L78 6 L84 34 L94 94 Q50 100 6 94 L16 34 Z",x:"M50 8 L50 94 M22 30 L78 30"},
-    skirtBack:{d:"M22 6 L78 6 L84 34 L94 94 Q50 100 6 94 L16 34 Z",x:"M50 8 L50 94 M50 78 L46 96 M50 78 L54 96"},
-    legging:{d:"M20 6 L80 6 L84 34 Q70 46 62 52 L54 96 L30 96 L22 52 Q14 46 16 34 Z",x:"M50 8 L50 48 M20 34 L80 34"},
-    leggingBack:{d:"M20 6 L80 6 L84 34 Q70 46 62 52 L54 96 L30 96 L22 52 Q14 46 16 34 Z",x:"M50 8 L50 48 M50 48 L42 90 M50 48 L58 90"},
-    swimFront:{d:"M38 6 Q50 16 62 6 L84 38 Q78 52 68 56 Q50 48 32 56 Q22 52 16 38 Z",x:"M50 16 L50 48 M30 36 Q40 42 44 34 M70 36 Q60 42 56 34"},
-    swimBack:{d:"M34 6 Q50 22 66 6 L84 38 Q78 54 68 58 Q50 50 32 58 Q22 54 16 38 Z",x:"M50 22 L50 50"},
-    gusset:{d:"M30 10 L70 10 L62 90 Q50 96 38 90 Z",x:"M50 12 L50 92"}
-  };
+  function fmtT(n){return Number(n.toFixed(2));}
+  function pt(x,y){return fmtT(x)+" "+fmtT(y);}
+  function grainArrow(g,tag,cls){
+    var x1=g[0],y1=g[1],x2=g[2],y2=g[3],dx=x2-x1,dy=y2-y1,L=Math.sqrt(dx*dx+dy*dy)||1,ux=dx/L,uy=dy/L,px=-uy,py=ux;
+    var hx=x2-ux*4,hy=y2-uy*4;
+    var s='<line x1="'+fmtT(x1)+'" y1="'+fmtT(y1)+'" x2="'+fmtT(x2)+'" y2="'+fmtT(y2)+'" stroke="'+cls+'" stroke-width="1.1" vector-effect="non-scaling-stroke"/>';
+    s+='<polygon points="'+pt(x2,y2)+' '+pt(hx+px*2.1,hy+py*2.1)+' '+pt(hx-px*2.1,hy-py*2.1)+'" fill="'+cls+'"/>';
+    s+='<line x1="'+fmtT(x1-px*2.6)+'" y1="'+fmtT(y1-py*2.6)+'" x2="'+fmtT(x1+px*2.6)+'" y2="'+fmtT(y1+py*2.6)+'" stroke="'+cls+'" stroke-width="1" vector-effect="non-scaling-stroke"/>';
+    if(tag){var mx=(x1+x2)/2,my=(y1+y2)/2,ang=Math.atan2(dy,dx)*180/Math.PI;
+      s+='<text x="'+fmtT(mx)+'" y="'+fmtT(my-2)+'" fill="'+cls+'" font-family="Inter,sans-serif" font-size="4.2" letter-spacing=".5" text-anchor="middle" transform="rotate('+fmtT(ang)+' '+fmtT(mx)+' '+fmtT(my)+')">'+tag+'</text>';}
+    return s;
+  }
+  function notchMark(n,cls){
+    var x=n[0],y=n[1],dir=n[2],p="";
+    if(dir==="l")p="M"+pt(x,y)+" l-3 -1.6 l0 3.2 Z";
+    else if(dir==="r")p="M"+pt(x,y)+" l3 -1.6 l0 3.2 Z";
+    else if(dir==="t")p="M"+pt(x,y)+" l-1.6 -3 l3.2 0 Z";
+    else p="M"+pt(x,y)+" l-1.6 3 l3.2 0 Z";
+    return '<path d="'+p+'" fill="'+cls+'"/>';
+  }
+  function hemMark(p,cls){
+    var y=p.h-5.5,x1=Math.max(2,p.w*.08),x2=Math.min(p.w-2,p.w*.92);
+    var dash=st.hem==="Double-Turn"?'<line x1="'+fmtT(x1)+'" y1="'+fmtT(y-5)+'" x2="'+fmtT(x2)+'" y2="'+fmtT(y-5)+'" stroke="'+cls+'" stroke-width=".7" stroke-dasharray="2 1.5" vector-effect="non-scaling-stroke"/>':"";
+    if(st.hem==="Baby Hem")return '<line x1="'+fmtT(x1)+'" y1="'+fmtT(p.h-2.5)+'" x2="'+fmtT(x2)+'" y2="'+fmtT(p.h-2.5)+'" stroke="'+cls+'" stroke-width=".8" vector-effect="non-scaling-stroke"/><line x1="'+fmtT(x1)+'" y1="'+fmtT(p.h-1)+'" x2="'+fmtT(x2)+'" y2="'+fmtT(p.h-1)+'" stroke="'+cls+'" stroke-width=".5" vector-effect="non-scaling-stroke"/>';
+    if(st.hem==="Bound")return '<rect x="'+fmtT(x1)+'" y="'+fmtT(p.h-3)+'" width="'+fmtT(x2-x1)+'" height="3" fill="rgba(166,99,63,.12)" stroke="'+cls+'" stroke-width=".6" vector-effect="non-scaling-stroke"/>';
+    return '<line x1="'+fmtT(x1)+'" y1="'+fmtT(y)+'" x2="'+fmtT(x2)+'" y2="'+fmtT(y)+'" stroke="'+cls+'" stroke-width=".75" stroke-dasharray="3 2" vector-effect="non-scaling-stroke"/>'+dash;
+  }
   function renderLayout(){
     var c=calc(),b=c.b,sa=st.sa,parts=b.parts,code="DC-"+b.code+"-26-"+st.rule+sizes[st.size][0]+"-"+st.fit.slice(0,1).toUpperCase(),sac=saCode[sa];
     $("e3-blk").textContent=b.name;$("e3-sizelbl").textContent=rules[st.rule].prefix+sizes[st.size][0];$("e3-easelbl").textContent="+"+st.ease+" cm";
     $("e3-salbl").textContent=sac+" · "+sa.toFixed(1)+" cm";$("e3-code").textContent=code;
-    $("e3-headmeta").textContent="HALF MEASUREMENTS · CM · TOLERANCE ±1.0 · "+rules[st.rule].label+" · "+st.fit.toUpperCase()+" FIT";
+    $("e3-headmeta").textContent="CM · TOLERANCE ±1.0 · "+rules[st.rule].label+" · "+st.fit.toUpperCase()+" FIT · "+st.fabric.toUpperCase();
     $("e3-fabric").textContent=fabricEst(c).toFixed(2)+" m";$("e3-pieces").textContent=parts.length+" drafted · "+b.materials;
-    var clay="#A6633F",ink="#241C17",taupe="#B7A792";
+    var clay="#A6633F",ink="#241C17",taupe="#B7A792",soft="#D8CFC3";
     var tx='fill="'+clay+'" font-family="Inter,sans-serif" font-size="8.5" letter-spacing="1.1"';
-    var sub='fill="#918779" font-family="Inter,sans-serif" font-size="7.5" letter-spacing=".8"';
-    var cols=parts.length<=4?4:(parts.length<=6?3:4),rows=Math.ceil(parts.length/cols);
-    var ax=30,ay=46,aw=640,ah=266,cw=aw/cols,ch=ah/rows;
+    var sub='fill="#918779" font-family="Inter,sans-serif" font-size="7" letter-spacing=".65"';
+    var mono='fill="'+ink+'" font-family="ui-monospace,Consolas,monospace" font-size="6.6" letter-spacing=".5"';
+    var cols=parts.length<=4?2:3,rows=Math.ceil(parts.length/cols);
+    var ax=24,ay=58,aw=652,ah=272,cw=aw/cols,ch=ah/rows;
     var svg='<g class="e3-draw">';
-    svg+='<text '+tx+' x="30" y="22">HALF BUST '+(c.bust?fmt(c.bust):"—")+' CM</text>';
-    svg+='<text '+tx+' x="210" y="22">HALF WAIST '+fmt(c.waist)+' CM</text>';
-    svg+='<text '+tx+' x="390" y="22">HALF HIP '+(c.hip?fmt(c.hip):"—")+' CM</text>';
-    svg+='<text '+tx+' x="560" y="22">LENGTH '+fmt(c.len)+' CM</text>';
-    svg+='<line stroke="'+taupe+'" stroke-width=".6" x1="30" y1="30" x2="670" y2="30"/>';
+    /* drafting grid */
+    svg+='<g stroke="'+soft+'" stroke-width=".35" opacity=".55">';
+    for(var gx=24;gx<=676;gx+=24)svg+='<line x1="'+gx+'" y1="52" x2="'+gx+'" y2="334"/>';
+    for(var gy=54;gy<=334;gy+=24)svg+='<line x1="24" y1="'+gy+'" x2="676" y2="'+gy+'"/>';
+    svg+='</g>';
+    /* header title block */
+    svg+='<text '+tx+' x="24" y="20">D&amp;c MASTER-BLOCK · '+b.name.toUpperCase()+'</text>';
+    svg+='<text '+sub+' x="24" y="33">'+b.note+'</text>';
+    svg+='<text '+mono+' x="676" y="20" text-anchor="end">'+code+' · '+sac+'</text>';
+    svg+='<text '+mono+' x="676" y="33" text-anchor="end">PREVIEW SCALE · NOT TO CUT</text>';
+    svg+='<line stroke="'+taupe+'" stroke-width=".7" x1="24" y1="42" x2="676" y2="42"/>';
+    var hdr=b.spec.slice(0,4).map(function(s){return s[0].toUpperCase()+" "+(s[2](c))+(s[1]==="cm"?" CM":"");});
+    hdr.forEach(function(t,i){svg+='<text '+tx+' x="'+(24+i*165)+'" y="53">'+t+'</text>';});
+    svg+='<line stroke="'+taupe+'" stroke-width=".5" x1="24" y1="57" x2="676" y2="57"/>';
+    /* parametric silhouette scaling */
+    var sx=Math.max(.88,Math.min(1.24,1+(c.e-4)*.012+c.g*.008));
+    var sy=Math.max(.92,Math.min(1.12,1+(c.len-b.len)*.004));
+    var saScale=1+sa*.055;
     parts.forEach(function(p,i){
-      var sh=SH[p[0]],r=Math.floor(i/cols),k=i%cols;
-      var sc=Math.min((cw-34)/100,(ch-42)/100);
-      var x=ax+k*cw+(cw-100*sc)/2,y=ay+r*ch+6;
-      svg+='<g transform="translate('+x.toFixed(1)+','+y.toFixed(1)+') scale('+sc.toFixed(4)+')">';
-      svg+='<g transform="translate(50 50) scale(1.08) translate(-50 -50)"><path d="'+sh.d+'" fill="none" stroke="'+taupe+'" stroke-width=".8" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/></g>';
-      svg+='<path d="'+sh.d+'" fill="rgba(166,99,63,.045)" stroke="'+ink+'" stroke-width="1.15" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>';
-      svg+='<path d="'+sh.x+'" fill="none" stroke="'+clay+'" stroke-width=".8" vector-effect="non-scaling-stroke"/>';
-      svg+='<line '+('stroke="'+clay+'" stroke-width=".9" vector-effect="non-scaling-stroke"')+' x1="50" y1="16" x2="50" y2="84"/>';
-      svg+='<polygon points="47,84 53,84 50,90" fill="'+clay+'"/>';
-      svg+='<path d="M4 50 l4 -3 l0 6 Z M96 50 l-4 -3 l0 6 Z" fill="'+clay+'"/>';
+      var r=Math.floor(i/cols),k=i%cols;
+      var cellX=ax+k*cw,cellY=ay+r*ch;
+      var capH=30,drawW=cw-26,drawH=ch-capH-12;
+      var s=Math.min(drawW/p.w,drawH/p.h);
+      var wpx=p.w*s,hpx=p.h*s;
+      var ox=cellX+(cw-wpx)/2,oy=cellY+6+(drawH-hpx)/2;
+      var pxS=(p.param==="body"?sx:1),pyS=(p.param==="body"?sy:1);
+      svg+='<g transform="translate('+fmtT(ox)+','+fmtT(oy)+') scale('+fmtT(s)+')">';
+      svg+='<g transform="translate('+fmtT(p.w/2)+' '+fmtT(p.h/2)+') scale('+fmtT(pxS*saScale)+' '+fmtT(pyS*saScale)+') translate('+fmtT(-p.w/2)+' '+fmtT(-p.h/2)+')">';
+      svg+='<path d="'+p.d+'" fill="none" stroke="'+taupe+'" stroke-width=".85" stroke-dasharray="2.6 2.2" vector-effect="non-scaling-stroke"/>';
       svg+='</g>';
-      var ly=y+100*sc+15;
-      svg+='<text '+tx+' x="'+(ax+k*cw+12).toFixed(1)+'" y="'+ly.toFixed(1)+'">'+p[1]+'</text>';
-      svg+='<text '+sub+' x="'+(ax+k*cw+12).toFixed(1)+'" y="'+(ly+11).toFixed(1)+'">'+p[2]+' · '+sac+'</text>';
+      svg+='<g transform="translate('+fmtT(p.w/2)+' '+fmtT(p.h/2)+') scale('+fmtT(pxS)+' '+fmtT(pyS)+') translate('+fmtT(-p.w/2)+' '+fmtT(-p.h/2)+')">';
+      svg+='<path d="'+p.d+'" fill="rgba(166,99,63,.045)" stroke="'+ink+'" stroke-width="1.25" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>';
+      if(p.inner)svg+='<path d="'+p.inner+'" fill="none" stroke="'+clay+'" stroke-width=".95" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>';
+      if(p.hemLine)svg+=hemMark(p,clay);
+      svg+=grainArrow(p.grain,p.grainTag,clay);
+      if(p.notches)p.notches.forEach(function(n){svg+=notchMark(n,clay);});
+      svg+='</g></g>';
+      var ly=cellY+6+drawH+13;
+      svg+='<text '+tx+' x="'+(cellX+12)+'" y="'+fmtT(ly)+'">'+p.label+'</text>';
+      svg+='<text '+sub+' x="'+(cellX+12)+'" y="'+fmtT(ly+10)+'">'+p.cut+' · '+sac+'</text>';
     });
-    svg+='<line stroke="'+taupe+'" stroke-width=".6" x1="30" y1="342" x2="670" y2="342"/>';
-    svg+='<text '+sub+' x="30" y="358">D&amp;c DRAWING ROOM · '+code+' · '+st.fit.toUpperCase()+' FIT · '+st.fabric.toUpperCase()+' · '+st.hem.toUpperCase()+' HEM · '+parts.length+' PATTERN PIECES · FIRST-DRAFT PREVIEW · NOT TO SCALE · MAKER VERIFICATION PENDING</text></g>';
+    svg+='<line stroke="'+taupe+'" stroke-width=".6" x1="24" y1="340" x2="676" y2="340"/>';
+    /* scale bar + legend */
+    svg+='<line stroke="'+ink+'" stroke-width="1" x1="24" y1="355" x2="104" y2="355"/>';
+    svg+='<line stroke="'+ink+'" stroke-width="1" x1="24" y1="351" x2="24" y2="359"/><line stroke="'+ink+'" stroke-width="1" x1="64" y1="352" x2="64" y2="358"/><line stroke="'+ink+'" stroke-width="1" x1="104" y1="351" x2="104" y2="359"/>';
+    svg+='<text '+sub+' x="24" y="370">0</text><text '+sub+' x="60" y="370">5</text><text '+sub+' x="96" y="370">10 CM</text>';
+    svg+='<line stroke="'+ink+'" stroke-width="1.25" x1="188" y1="355" x2="208" y2="355"/><text '+sub+' x="214" y="358">CUT LINE</text>';
+    svg+='<line stroke="'+taupe+'" stroke-width="1" stroke-dasharray="3 2" x1="286" y1="355" x2="306" y2="355"/><text '+sub+' x="312" y="358">SEAM ALLOWANCE '+sa.toFixed(1)+' CM</text>';
+    svg+='<line stroke="'+clay+'" stroke-width="1" x1="466" y1="355" x2="486" y2="355"/><polygon points="486,355 481,353 481,357" fill="'+clay+'"/><text '+sub+' x="492" y="358">GRAIN / CONSTRUCTION</text>';
+    svg+='<text '+sub+' x="676" y="370" text-anchor="end">FIRST-DRAFT PREVIEW · MAKER VERIFICATION PENDING · NOT TO SCALE</text>';
+    svg+='</g>';
     $("e3-svg").innerHTML=svg;
     var scan=$("e3-scan");scan.classList.remove("run");void scan.offsetWidth;scan.classList.add("run");
   }
   function renderSpec(){
-    var c=calc(),rows=[["Bust (half)","cm",c.bust?fmt(c.bust):"N/A","±1.0"],["Waist (half)","cm",fmt(c.waist),"±1.0"],["Hip (half)","cm",c.hip?fmt(c.hip):"N/A","±1.0"],["Front length from HPS","cm",fmt(c.len),"±1.0"],["Back length from HPS","cm",fmt(c.len-1),"±1.0"],["Shoulder (half)","cm",fmt(18+c.g*.25),"±1.0"],["Design ease","cm","+"+st.ease,"—"],["Fit profile","—",st.fit+" ("+(fitAdj[st.fit]>=0?"+":"")+fitAdj[st.fit]+" cm base)","—"],["Grade rule","—",rules[st.rule].label,"±0.5 / 0.75"],["Fabric group","—",st.fabric+" · "+(fabFactor[st.fabric]*100).toFixed(0)+"% yield","—"],["Hem / finish","—",st.hem,"±0.2"],["Seam allowance","cm",st.sa.toFixed(1)+" ("+saCode[st.sa]+")","±0.2"],["Fabric consumption","m",fabricEst(c).toFixed(2),"—"]];
+    var c=calc(),b=c.b;
+    var rows=[];
+    b.spec.forEach(function(s){rows.push([s[0],s[1],s[2](c),s[3]]);});
+    rows.push(["Design ease","cm","+"+st.ease,"—"]);
+    rows.push(["Fit profile","—",st.fit+" ("+(fitAdj[st.fit]>=0?"+":"")+fitAdj[st.fit]+" cm base)","—"]);
+    rows.push(["Grade rule","—",rules[st.rule].label,"1.0 cm / size"]);
+    rows.push(["Fabric group","—",st.fabric+" · "+(fabFactor[st.fabric]*100).toFixed(0)+"% yield","—"]);
+    rows.push(["Hem / finish","—",st.hem,"±0.2"]);
+    rows.push(["Seam allowance","cm",st.sa.toFixed(1)+" ("+saCode[st.sa]+")","±0.2"]);
+    rows.push(["Fabric consumption","m",fabricEst(c).toFixed(2),"—"]);
     var h="<thead><tr><th>Measurement point</th><th>Unit</th><th>Provided (half)</th><th>Tolerance</th></tr></thead><tbody>";
     rows.forEach(function(r){h+="<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td><b>"+r[2]+"</b></td><td>"+r[3]+"</td></tr>";});
     $("e3-spectable").innerHTML=h+"</tbody>";
@@ -1102,12 +1336,14 @@
   function renderGrade(){
     var b=blocks[st.cat],c=calc();
     var h="<thead><tr><th>Size run</th>"+sizes.map(function(s,i){return "<th"+(i===st.size?' class="base-col"':"")+">"+sizeLabel(i)+"</th>";}).join("")+"<th>Grade step</th></tr></thead><tbody>";
-    ["Bust (half)","Waist (half)","Hip (half)","Front length"].forEach(function(k,idx){
-      var base=[b.bust?b.bust:0,b.waist,b.hip?b.hip:0,b.len][idx],step=idx===3?0.5:idx===0?0.5:0.75;
-      var factor=idx===0?0.5:idx===3?0.5:0.75;
-      var vals=sizes.map(function(s){var v=base+s[1]*factor+(idx===0?c.e*.5:0);return base?fmt(v):"—";});
-      h+="<tr><td>"+k+" (cm)</td>"+vals.map(function(v,i){return i===st.size?"<td><b>"+v+"</b></td>":"<td>"+v+"</td>";}).join("")+"<td>"+(base?step+" cm":"—")+"</td></tr>";
+    b.spec.slice(0,4).forEach(function(sp,idx){
+      var baseVals=[b.bust,b.waist,b.hip,b.len][idx];
+      if(!baseVals&&sp[0].toLowerCase().indexOf("rise")<0&&sp[0].toLowerCase().indexOf("inseam")<0)return;
+      var gstep=sp[0].toLowerCase().indexOf("length")>=0||sp[0].toLowerCase().indexOf("seam")>=0||sp[0].toLowerCase().indexOf("rise")>=0?0.5:1.0;
+      var vals=sizes.map(function(s){return fmt(baseVals+s[1]*gstep+(idx===0?c.e*.5:0));});
+      h+="<tr><td>"+sp[0]+" (cm)</td>"+vals.map(function(v,i){return i===st.size?"<td><b>"+v+"</b></td>":"<td>"+v+"</td>";}).join("")+"<td>"+gstep.toFixed(1)+" cm</td></tr>";
     });
+    h+="<tr><td>Pattern pieces</td><td colspan='"+(sizes.length+1)+"'>"+b.parts.length+" drafted · "+b.materials+" · "+b.note+"</td></tr>";
     h+="<tr><td>Production files</td><td colspan='"+(sizes.length+1)+"'>Verified 1:1 DXF / PDF pack issued after pattern-maker review · "+st.fabric+" yield · "+st.hem+" hem · "+saCode[st.sa]+" seam report · BOM</td></tr></tbody>";
     $("e3-gradetable").innerHTML=h;
   }
@@ -1119,7 +1355,8 @@
     render();
   });});}
   $$("#e3-chips .e3-chip").forEach(function(b){b.addEventListener("click",function(){
-    $$("#e3-chips .e3-chip").forEach(function(x){x.classList.remove("active");});b.classList.add("active");st.cat=b.dataset.cat;render();
+    $$("#e3-chips .e3-chip").forEach(function(x){x.classList.remove("active");});b.classList.add("active");st.cat=b.dataset.cat;
+    render();
   });});
   $("e3-size").addEventListener("input",function(e){st.size=+e.target.value;render();});
   $("e3-ease").addEventListener("input",function(e){st.ease=+e.target.value;render();});
@@ -1137,7 +1374,6 @@
     $("e3-includepattern").checked=true;
   });
   render();
-
 
 
   /* ---------- A5 Circular Material Explorer ---------- */
