@@ -1253,7 +1253,7 @@
   }
   function packMarker(parts,S,areaW){
     var order=parts.map(function(p,i){return {p:p,i:i,h:p.h*S,w:p.w*S};}).sort(function(a,b){return b.h-a.h;});
-    order.forEach(function(it){it.slot=Math.max(it.w+10,it.p.label.length*3.8+8);});
+    order.forEach(function(it){it.slot=Math.max(it.w+10,it.p.label.length*4.4+10);});
     var shelves=[];
     for(var n=0;n<order.length;n++){
       var it=order[n],placed=false;
@@ -1274,9 +1274,9 @@
     var clay="#A6633F",ink="#241C17",taupe="#B7A792",soft="#D8CFC3";
     var tx='fill="'+clay+'" font-family="Inter,sans-serif" font-size="8.5" letter-spacing="1.1"';
     var sub='fill="#918779" font-family="Inter,sans-serif" font-size="6.6" letter-spacing=".55"';
-    var lbl='fill="'+clay+'" font-family="Inter,sans-serif" font-size="7" letter-spacing=".7"';
+    var lbl='fill="'+clay+'" font-family="Inter,sans-serif" font-size="6.6" letter-spacing=".55"';
     var mono='fill="'+ink+'" font-family="ui-monospace,Consolas,monospace" font-size="6.6" letter-spacing=".5"';
-    var ax=24,ay=62,aw=652,ah=272,capH=23;
+    var ax=24,ay=62,aw=652,ah=272,capH=26;
     var sx=Math.max(.88,Math.min(1.24,1+(c.e-4)*.012+c.g*.008));
     var sy=Math.max(.92,Math.min(1.12,1+(c.len-b.len)*.004));
     var saScale=1+sa*.055,S=1,best=null;
@@ -1302,7 +1302,7 @@
     svg+='<line stroke="'+taupe+'" stroke-width=".5" x1="24" y1="57" x2="676" y2="57"/>';
     var syOff=ay+(ah-best.totalH)/2;
     best.shelves.forEach(function(sh){
-      var px=ax;
+      var px=ax+(aw-sh.w)/2;
       sh.items.forEach(function(it){
         var p=it.p,pxS=(p.param==="body"?sx:1),pyS=(p.param==="body"?sy:1);
         var ox=px+(it.slot-it.w)/2,oy=syOff+sh.h-it.h;
@@ -1319,7 +1319,7 @@
         svg+='</g></g>';
         var ly=syOff+sh.h+10;
         svg+='<text '+lbl+' x="'+fmtT(px)+'" y="'+fmtT(ly)+'">'+p.label+'</text>';
-        svg+='<text '+sub+' x="'+fmtT(px)+'" y="'+fmtT(ly+9)+'">'+p.cut+' · '+sac+'</text>';
+        svg+='<text '+sub+' x="'+fmtT(px)+'" y="'+fmtT(ly+9)+'">'+(p.grainTag||'CUT')+' · '+sac+'</text>';
         px+=it.slot;
       });
       syOff+=sh.h+capH;
