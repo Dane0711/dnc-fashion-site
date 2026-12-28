@@ -424,10 +424,22 @@
   #dnc-editions .e3-status b{font-weight:600;color:var(--ink)}
   #dnc-editions .e3-status a{color:var(--clay)}
 #dnc-editions .e3-footnote{margin-top:16px;font-size:10px;line-height:1.7;color:var(--ink-3)}
-#dnc-editions .e3-footer{background:var(--ink);color:#A79E92;padding:38px 0;font-size:10px;letter-spacing:.08em}
-#dnc-editions .e3-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-#dnc-editions .e3-footer b{font-family:var(--font-d);font-size:26px;color:var(--ivory);font-weight:400}
+#dnc-editions .e3-footer{background:var(--ink);color:#A79E92;padding:52px 0 24px;font-size:11px;letter-spacing:.04em}
+#dnc-editions .e3-footer a{color:#C7BDB0;transition:color .2s}
 #dnc-editions .e3-footer a:hover{color:#E0AF8F}
+#dnc-editions .sf-grid{display:grid;grid-template-columns:1.55fr 1fr 1fr 1.25fr;gap:30px 28px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.11)}
+#dnc-editions .sf-brand b{font-family:var(--font-d);font-size:26px;color:var(--ivory);font-weight:400;letter-spacing:.02em;display:block}
+#dnc-editions .sf-brand p{margin:12px 0 18px;line-height:1.75;max-width:290px;color:#A79E92;font-size:11px}
+#dnc-editions .sf-social{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#dnc-editions .sf-social a{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,255,255,.2);padding:7px 11px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory)}
+#dnc-editions .sf-social a:hover{border-color:#E0AF8F;color:#E0AF8F}
+#dnc-editions .sf-social svg{width:12px;height:12px;fill:currentColor}
+#dnc-editions .sf-col h3{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#E0AF8F;margin:0 0 14px;font-weight:500}
+#dnc-editions .sf-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+#dnc-editions .sf-col li{line-height:1.5}
+#dnc-editions .sf-col .sf-note{font-size:10px;line-height:1.7;margin-top:12px;color:#8E857B}
+#dnc-editions .sf-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;padding-top:20px;font-size:9.5px;letter-spacing:.1em;color:#8E857B}
+#dnc-editions .sf-bottom .sf-legal{display:flex;gap:16px;flex-wrap:wrap}
 
 @media(max-width:1100px){
   #dnc-editions .e3-links{display:none}
@@ -446,8 +458,10 @@
   #dnc-editions .e3-lrow{grid-template-columns:90px 1fr;gap:14px}
   #dnc-editions .e3-lrow p,#dnc-editions .e3-lrow img{grid-column:1/-1}
   #dnc-editions .e3-covers{grid-template-columns:1fr}
+  #dnc-editions .sf-grid{grid-template-columns:1fr 1fr;gap:26px}
 }
 @media(max-width:640px){
+  #dnc-editions .sf-grid{grid-template-columns:1fr}
   #dnc-editions .e3-chain,#dnc-editions .e3-minigrid,#dnc-editions .e3-collage,#dnc-editions .e3-fgrid{grid-template-columns:repeat(2,1fr)}
   #dnc-editions .e3-story{grid-template-columns:1fr}
   #dnc-editions .e3-story img{height:150px}
@@ -669,7 +683,7 @@
             <button data-pane="spec"><b>02</b> Size Specification</button>
             <button data-pane="grade"><b>03</b> Grading &amp; BOM</button>
           </div>
-          <div class="e3-engine"><span class="e3-dot"></span>LIVE DRAFT ENGINE · 10 VERIFIED BASE BLOCKS</div>
+          <div class="e3-engine"><span class="e3-dot"></span>MASTER-BLOCK DRAFT PREVIEW · 10 CATEGORY BLOCKS</div>
           <div class="e3-field"><label>BASE BLOCK <b id="e3-blk">Bias-Cut Slip Dress</b></label><div class="e3-chips" id="e3-chips"></div></div>
           <div class="e3-field"><label for="e3-size">BASE SIZE <b id="e3-sizelbl">US 8</b></label><input class="e3-range" type="range" id="e3-size" min="0" max="6" value="2" aria-label="Base size"></div>
           <div class="e3-field"><label for="e3-ease">DESIGN EASE <b id="e3-easelbl">+4 cm</b></label><input class="e3-range" type="range" id="e3-ease" min="0" max="10" value="4" aria-label="Design ease"></div>
@@ -678,7 +692,7 @@
           <div class="e3-field"><label>GRADE RULE <b id="e3-rulelbl">US 4–16</b></label><div class="e3-seg three" id="e3-rule"><button class="active" data-rule="US">US 4–16</button><button data-rule="UK">UK 6–18</button><button data-rule="EU">EU 34–46</button></div></div>
           <div class="e3-field"><label>FABRIC GROUP <b id="e3-fablbl">Woven</b></label><div class="e3-seg" id="e3-fabgroup"><button class="active" data-fabric="Woven">Woven</button><button data-fabric="Knit">Knit</button><button data-fabric="Stretch">Stretch</button><button data-fabric="Denim">Denim</button></div></div>
           <div class="e3-field"><label>HEM / FINISH <b id="e3-hemlbl">Clean</b></label><div class="e3-seg" id="e3-hem"><button class="active" data-hem="Clean">Clean</button><button data-hem="Baby Hem">Baby Hem</button><button data-hem="Double-Turn">Double-Turn</button><button data-hem="Bound">Bound</button></div></div>
-          <div class="e3-sheetnote"><b>Inside every draft:</b> cut line + dashed seam allowance contour, grainlines, notches, darts, piece material &amp; symmetry tags, half-measurement spec (cm, ±1.0 cm tolerance), grading table and fabrication estimate.</div>
+          <div class="e3-sheetnote"><b>Inside every draft:</b> category-specific pattern outlines, dashed seam allowance contour, grainlines, notches, darts, piece material &amp; symmetry tags, half-measurement spec (cm, ±1.0 cm tolerance), grading table and fabrication estimate.</div>
         </div>
         <div class="e3-sheet-right">
           <div class="e3-sheethead"><span>D&amp;c DRAFTING SHEET · <b id="e3-code">DC-DR-26-S8</b></span><span id="e3-headmeta">HALF MEASUREMENTS · CM · TOLERANCE ±1.0 · GRADE 4–16</span></div>
@@ -688,9 +702,9 @@
           <div class="e3-sheetfoot">
             <div class="e3-kpis">
               <div><small>FABRIC EST.</small><b id="e3-fabric">1.85 m</b></div>
-              <div><small>SEAM BALANCE</small><b id="e3-seam" style="color:var(--clay)">VERIFIED ✓</b></div>
+              <div><small>SEAM BALANCE</small><b id="e3-seam" style="color:var(--clay)">MAKER REVIEW PENDING</b></div>
               <div><small>PIECES</small><b id="e3-pieces">5</b></div>
-              <div><small>EXPORT</small><b>1:1 SVG · DXF · PDF</b></div>
+              <div><small>EXPORT</small><b>FIRST-DRAFT PREVIEW</b></div>
             </div>
             <a href="#contact" class="btn" id="e3-claim"><span>Request My Free Draft →</span></a>
           </div>
@@ -860,8 +874,42 @@
     </div>
   </section>
 
-  <footer class="e3-footer"><div class="wrap"><b>D&amp;c FASHION · ATELIER</b><span>© 2026 D&amp;C INDUSTRIES COMPANY LIMITED · Guangzhou, China</span><span><a href="#manifesto">Philosophy</a>
-      <a href="/services/">Capabilities</a> · <a href="/collections/">Collections</a> · <a href="/about/">Inside the House</a> · <a href="#circular">Circular</a> · <a href="#drawing-room">AI Pattern</a> · <a href="/blog/">All Guides</a> · <a href="#faq">FAQ</a> · <a href="mailto:service@dnc-fashion.com">service@dnc-fashion.com</a></span></div></footer>
+  <footer class="e3-footer"><div class="wrap sf-grid">
+    <div class="sf-brand"><b>D&amp;c FASHION · ATELIER</b>
+      <p>B2B apparel development and production for independent labels and global retailers. One accountable partner from fabric and pattern to bulk and delivery.</p>
+      <div class="sf-social">
+        <a href="https://www.youtube.com/@dncfashion" target="_blank" rel="noopener" aria-label="D&c FASHION on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>YouTube</a>
+        <a href="https://www.pinterest.com/dncfashion/" target="_blank" rel="noopener" aria-label="D&c FASHION on Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 5.1 3.2 9.4 7.6 11.1-.1-.9-.2-2.3 0-3.3.2-.9 1.2-5.2 1.2-5.2s-.3-.6-.3-1.5c0-1.4.8-2.5 1.9-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.6-.3 1.1.5 2 1.7 2 2 0 3.5-2.1 3.5-5.2 0-2.7-2-4.6-4.8-4.6-3.3 0-5.2 2.5-5.2 5 0 1 .4 2.1.9 2.7.1.1.1.2.1.3l-.3 1.3c0 .2-.2.2-.4.1-1.5-.7-2.4-2.9-2.4-4.7 0-3.8 2.8-7.3 8-7.3 4.2 0 7.5 3 7.5 7 0 4.2-2.6 7.5-6.3 7.5-1.2 0-2.4-.6-2.8-1.4l-.8 3c-.3 1.1-1 2.4-1.5 3.3A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>Pinterest</a>
+        <a href="/blog/" aria-label="D&c FASHION Journal">Journal</a>
+      </div>
+    </div>
+    <div class="sf-col"><h3>Capabilities</h3><ul>
+      <li><a href="/services/">All capabilities</a></li>
+      <li><a href="/services/private-label-clothing-manufacturer/">Private label</a></li>
+      <li><a href="/services/low-moq-clothing-manufacturer/">MOQ 200</a></li>
+      <li><a href="/services/fashion-pattern-making-service/">Pattern &amp; sampling</a></li>
+      <li><a href="/services/sustainable-clothing-manufacturer/">Fabric sourcing</a></li>
+      <li><a href="/services/clothing-sample-maker/">Sample maker</a></li>
+    </ul></div>
+    <div class="sf-col"><h3>Explore</h3><ul>
+      <li><a href="/collections/">Collections</a></li>
+      <li><a href="#drawing-room">Free AI Pattern</a></li>
+      <li><a href="/about/">Inside the House</a></li>
+      <li><a href="#circular">Circular Materials</a></li>
+      <li><a href="/blog/">The Journal</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Start an inquiry</a></li>
+    </ul></div>
+    <div class="sf-col"><h3>Contact &amp; Studio</h3><ul>
+      <li><a href="mailto:service@dnc-fashion.com">service@dnc-fashion.com</a></li>
+      <li>Guangzhou Office · Panyu, China</li>
+      <li>Huizhou Production Base · Guangdong, China</li>
+    </ul><div class="sf-note">Production specialist replies within 24 hours (Mon–Sat, 09:00–19:00 GMT+8). No client logos or unreleased styles are shown without written permission.</div></div>
+  </div>
+  <div class="wrap sf-bottom">
+    <span>© 2026 D&amp;C INDUSTRIES COMPANY LIMITED · Guangzhou, China · B2B Apparel Atelier</span>
+    <span class="sf-legal"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="/cookies/">Cookie Policy</a><a href="#top">Back to top ↑</a></span>
+  </div></footer>
 </div>
 
 <script id="e3-js">
@@ -939,18 +987,28 @@
   var di=["atelier-01.jpg","atelier-02.jpg","showroom.jpg","atelier-03.jpg","workshop-wide.jpg","atelier-05.jpg","fabric-store.jpg","atelier-06.jpg"];
   $("e3-collage").innerHTML=di.map(function(f,i){return '<figure><img loading="lazy" src="https://dnc-fashion-gallery.app.workbuddy.host/assets/real/'+f+'?sharecode=RFATOM4FGR" alt="D&amp;c studio diary '+(i+1)+'"><figcaption>Guangzhou · Huizhou</figcaption></figure>';}).join("");
 
-  /* ---------- Professional AI Pattern Drafting Sheet ---------- */
+  /* ---------- Category-specific master-block drafting sheet ---------- */
   var blocks={
-    "Dress":{name:"Bias-Cut Slip Dress",code:"DR",bust:44,waist:35,hip:47,len:132,pieces:5,materials:"Shell + Lining",fabric:1.85},
-    "Hoodie":{name:"Relaxed Fleece Hoodie",code:"HD",bust:56,waist:53,hip:55,len:68,pieces:6,materials:"Shell + Rib",fabric:2.10},
-    "Denim":{name:"5-Pocket Straight Jean",code:"DN",bust:0,waist:38,hip:49,len:104,pieces:7,materials:"Denim + Pocketing",fabric:1.95},
-    "Swimwear":{name:"Halter One-Piece",code:"SW",bust:43,waist:34,hip:46,len:70,pieces:4,materials:"Shell + Power Mesh",fabric:1.15},
-    "T-Shirt":{name:"Classic Jersey Tee",code:"TS",bust:51,waist:49,hip:51,len:66,pieces:4,materials:"Single Jersey",fabric:1.35},
-    "Activewear":{name:"Form-Fitting Legging Set",code:"AC",bust:42,waist:33,hip:45,len:92,pieces:4,materials:"Recycled Nylon",fabric:1.45},
-    "Suit":{name:"Tailored Blazer Block",code:"SU",bust:50,waist:42,hip:51,len:72,pieces:8,materials:"Shell + Canvas + Lining",fabric:2.35},
-    "Blouse":{name:"Pleated Woven Blouse",code:"BL",bust:48,waist:44,hip:50,len:62,pieces:5,materials:"Shell + Placket + Buttons",fabric:1.55},
-    "Knitwear":{name:"Fine-Gauge Knit Cardigan",code:"KN",bust:46,waist:43,hip:46,len:60,pieces:5,materials:"Knit Body + Rib Trim",fabric:1.40},
-    "Skirt":{name:"A-Line Midi Skirt",code:"SK",bust:0,waist:35,hip:47,len:78,pieces:4,materials:"Shell + Waistband + Zip",fabric:1.25}
+    "Dress":{name:"Bias-Cut Slip Dress",code:"DR",bust:44,waist:35,hip:47,len:132,materials:"Shell + Lining",fabric:1.85,
+      parts:[["slipFront","01 FRONT BODICE","SHELL · CUT 1 · BIAS"],["slipBack","02 BACK BODICE","SHELL · CUT 1 · BIAS"],["strap","03 SHOULDER STRAP","SHELL · CUT 4 · TRUE BIAS"],["liningShort","04 BIAS LINING","LINING · CUT 1"],["facing","05 NECK FACING","SHELL · CUT 1"]]},
+    "Hoodie":{name:"Relaxed Fleece Hoodie",code:"HD",bust:56,waist:53,hip:55,len:68,materials:"Shell + Rib + Hood",fabric:2.10,
+      parts:[["bodiceFront","01 FRONT BODY","SHELL · CUT 1 · SYM"],["bodiceBack","02 BACK BODY","SHELL · CUT 1 · SYM"],["hood","03 HOOD SHELL","SHELL · CUT 2"],["sleeve","04 SET-IN SLEEVE","SHELL · CUT 2 · PAIR"],["rib","05 HEM / CUFF RIB","RIB · CUT 3"],["pocket","06 KANGAROO POCKET","SHELL · CUT 1"]]},
+    "Denim":{name:"5-Pocket Straight Jean",code:"DN",bust:0,waist:38,hip:49,len:104,materials:"Denim + Pocketing",fabric:1.95,
+      parts:[["jeanFront","01 FRONT LEG PANEL","DENIM · CUT 2 · PAIR"],["jeanBack","02 BACK LEG PANEL","DENIM · CUT 2 · PAIR"],["waistband","03 CONTOUR WAISTBAND","DENIM · CUT 1"],["pocket","04 BACK PATCH POCKET","DENIM · CUT 2 · PAIR"],["facing","05 FLY / POUCH BAG","POCKETING · CUT 2"],["rib","06 BELT LOOP STRIP","DENIM · CUT 5"]]},
+    "Swimwear":{name:"Halter One-Piece",code:"SW",bust:43,waist:34,hip:46,len:70,materials:"Shell + Power Mesh",fabric:1.15,
+      parts:[["swimFront","01 FRONT BODY","SHELL · CUT 1 · SYM"],["swimBack","02 BACK BODY","SHELL · CUT 1 · SYM"],["liningShort","03 POWER MESH LINING","MESH · CUT 1 · SYM"],["gusset","04 CROTCH GUSSET","LINING · CUT 1"],["strap","05 NECK / BACK TIE","SHELL · CUT 2 · TRUE BIAS"]]},
+    "T-Shirt":{name:"Classic Jersey Tee",code:"TS",bust:51,waist:49,hip:51,len:66,materials:"Single Jersey",fabric:1.35,
+      parts:[["bodiceFront","01 FRONT BODY","JERSEY · CUT 1 · SYM"],["bodiceBack","02 BACK BODY","JERSEY · CUT 1 · SYM"],["sleeve","03 SHORT SLEEVE","JERSEY · CUT 2 · PAIR"],["rib","04 NECK RIBBING","RIB · CUT 1"],["facing","05 SHOULDER TAPE","SELF FABRIC · CUT 2"]]},
+    "Activewear":{name:"Form-Fitting Legging Set",code:"AC",bust:42,waist:33,hip:45,len:92,materials:"Recycled Nylon",fabric:1.45,
+      parts:[["legging","01 FRONT LEG PANEL","STRETCH · CUT 2 · PAIR"],["leggingBack","02 BACK LEG PANEL","STRETCH · CUT 2 · PAIR"],["waistband","03 HIGH WAISTBAND","STRETCH · CUT 1"],["gusset","04 DIAMOND GUSSET","LINING · CUT 1"],["facing","05 FLATLOCK SEAM TAPE","SELF FABRIC · CUT 2"]]},
+    "Suit":{name:"Tailored Blazer Block",code:"SU",bust:50,waist:42,hip:51,len:72,materials:"Shell + Canvas + Lining",fabric:2.35,
+      parts:[["blazerFront","01 FRONT WITH LAPEL","SHELL · CUT 2 · PAIR"],["blazerBack","02 BACK WITH VENT","SHELL · CUT 1 · SYM"],["sleeve","03 TWO-PIECE SLEEVE","SHELL · CUT 2 · PAIR"],["collar","04 UPPER COLLAR","SHELL · CUT 1"],["liningShort","05 BODY LINING","LINING · CUT 3"],["pocket","06 WELT / FLAP","SHELL · CUT 4"]]},
+    "Blouse":{name:"Pleated Woven Blouse",code:"BL",bust:48,waist:44,hip:50,len:62,materials:"Shell + Placket + Buttons",fabric:1.55,
+      parts:[["blouseFront","01 FRONT WITH PLACKET","SHELL · CUT 2 · PAIR"],["blouseBack","02 BACK WITH PLEATS","SHELL · CUT 1 · SYM"],["sleeve","03 LONG SLEEVE","SHELL · CUT 2 · PAIR"],["collar","04 COLLAR STAND / LEAF","SHELL · CUT 4"],["cuff","05 BUTTON CUFF","SHELL · CUT 2 · PAIR"],["placket","06 CENTRE PLACKET","SHELL · CUT 1"]]},
+    "Knitwear":{name:"Fine-Gauge Knit Cardigan",code:"KN",bust:46,waist:43,hip:46,len:60,materials:"Knit Body + Rib Trim",fabric:1.40,
+      parts:[["blouseFront","01 FRONT BODY","KNIT · CUT 2 · PAIR"],["bodiceBack","02 BACK BODY","KNIT · CUT 1 · SYM"],["sleeve","03 FULL SLEEVE","KNIT · CUT 2 · PAIR"],["rib","04 RIB HEM / CUFF","RIB · CUT 3"],["placket","05 BUTTON BAND","RIB · CUT 2"],["pocket","06 PATCH POCKET","KNIT · CUT 2"]]},
+    "Skirt":{name:"A-Line Midi Skirt",code:"SK",bust:0,waist:35,hip:47,len:78,materials:"Shell + Waistband + Zip",fabric:1.25,
+      parts:[["skirtPanel","01 FRONT PANEL","SHELL · CUT 2 · PAIR"],["skirtBack","02 BACK PANEL","SHELL · CUT 2 · PAIR"],["waistband","03 WAISTBAND","SHELL · CUT 1"],["facing","04 ZIP / HEM FACING","SHELL · CUT 2"]]}
   };
   var chipLabels={"Dress":"Dress Block","Hoodie":"Hoodie Block","Denim":"Denim Block","Swimwear":"Swim Block","T-Shirt":"Jersey Tee","Activewear":"Active Block","Suit":"Suit Block","Blouse":"Blouse Block","Knitwear":"Knit Block","Skirt":"Skirt Block"};
   var sizes=[["4",-2],["6",-1],["8",0],["10",1],["12",2],["14",3],["16",4]];
@@ -966,33 +1024,72 @@
   function calc(){var b=blocks[st.cat],g=sizes[st.size][1],e=st.ease+fitAdj[st.fit];return {b:b,g:g,e:e,bust:b.bust?b.bust+g*.5+e*.5:0,waist:b.waist+g+e*.15,hip:b.hip?b.hip+g*.75+e*.2:0,len:b.len+g*.5};}
   function fmt(n){return (Math.round(n*10)/10).toFixed(1);}
   function fabricEst(c){var hemAdd=st.hem==="Double-Turn"?.08:st.hem==="Bound"?.06:0;return (c.b.fabric+c.e*.03+c.g*.06)*fabFactor[st.fabric]+hemAdd;}
+  /* Canonical 100x100 master-block outlines — each category draws its own construction */
+  var SH={
+    slipFront:{d:"M28 6 Q36 16 50 30 Q64 16 72 6 L76 22 Q82 46 84 60 Q92 82 94 96 Q50 100 6 96 Q8 82 16 60 Q18 46 24 22 Z",x:"M50 30 L50 92 M24 22 Q36 26 42 34 M76 22 Q64 26 58 34"},
+    slipBack:{d:"M28 6 Q50 20 72 6 L76 22 Q82 46 84 60 Q92 82 94 96 Q50 100 6 96 Q8 82 16 60 Q18 46 24 22 Z",x:"M50 20 L50 92"},
+    strap:{d:"M22 10 L78 10 L72 92 L28 92 Z",x:"M50 18 L50 86"},
+    liningShort:{d:"M26 8 Q50 24 74 8 L78 28 Q82 50 80 74 Q50 80 20 74 Q18 50 22 28 Z",x:"M50 24 L50 74"},
+    facing:{d:"M18 14 Q50 46 82 14 L88 28 Q50 60 12 28 Z",x:"M50 30 L50 48"},
+    bodiceFront:{d:"M24 8 L38 4 Q50 18 62 4 L76 8 Q70 22 72 34 Q74 42 78 46 L76 94 Q50 98 24 94 L22 46 Q26 42 28 34 Q30 22 24 8 Z",x:"M50 18 L50 92 M34 60 L38 44 L42 60 M66 60 L62 44 L58 60"},
+    bodiceBack:{d:"M24 8 L38 4 Q50 12 62 4 L76 8 Q70 22 72 34 Q74 42 78 46 L76 94 Q50 96 24 94 L22 46 Q26 42 28 34 Q30 22 24 8 Z",x:"M50 12 L50 92"},
+    blouseFront:{d:"M24 8 L38 4 Q50 18 62 4 L76 8 Q70 22 72 34 Q74 42 78 46 L76 94 Q50 98 24 94 L22 46 Q26 42 28 34 Q30 22 24 8 Z",x:"M50 18 L50 94 M46 30 L46 92 M54 30 L54 92 M36 58 L39 46 L42 58 M64 58 L61 46 L58 58"},
+    blouseBack:{d:"M24 8 L38 4 Q50 12 62 4 L76 8 Q70 22 72 34 Q74 42 78 46 L76 94 Q50 96 24 94 L22 46 Q26 42 28 34 Q30 22 24 8 Z",x:"M50 12 L50 92 M42 30 L42 86 M58 30 L58 86"},
+    blazerFront:{d:"M22 8 L36 4 Q50 12 64 4 L78 8 Q72 22 74 36 Q76 44 80 48 L78 96 L44 96 L44 52 L22 40 Z",x:"M36 4 L44 52 L54 32 L50 12 Z M22 62 L40 62 M50 52 L50 94"},
+    blazerBack:{d:"M24 8 L38 4 Q50 10 62 4 L76 8 Q70 22 72 36 Q74 44 78 48 L76 96 Q50 98 24 96 L22 48 Q26 44 28 36 Q30 22 24 8 Z",x:"M50 10 L50 96 M50 76 L44 96 M50 76 L56 96"},
+    sleeve:{d:"M50 6 C30 8 16 22 14 40 L8 94 Q50 100 92 94 L86 40 C84 22 70 8 50 6 Z",x:"M50 14 L50 92 M20 42 Q50 26 80 42"},
+    hood:{d:"M12 90 C10 44 24 8 50 6 C76 8 90 44 88 90 Q50 98 12 90 Z",x:"M50 8 L50 94 M22 78 Q50 86 78 78"},
+    rib:{d:"M8 20 L92 20 L92 80 L8 80 Z",x:"M8 34 L92 34 M8 66 L92 66"},
+    cuff:{d:"M14 20 L86 20 L86 80 L14 80 Z",x:"M14 34 L86 34 M34 48 L66 48 M34 62 L66 62"},
+    pocket:{d:"M14 14 L86 14 L86 84 Q50 94 14 84 Z",x:"M14 28 L86 28"},
+    waistband:{d:"M10 22 L90 22 L90 62 L10 62 Z",x:"M10 36 L90 36 M26 22 L26 62 M74 22 L74 62"},
+    placket:{d:"M36 8 L64 8 L64 92 L36 92 Z",x:"M36 22 L64 22 M50 32 L50 88"},
+    collar:{d:"M12 42 C22 12 78 12 88 42 L76 76 Q50 62 24 76 Z",x:"M50 18 L50 66"},
+    jeanFront:{d:"M16 6 L84 6 L88 34 Q78 44 64 48 L58 96 L30 96 L24 48 Q12 44 12 34 Z",x:"M50 6 L50 34 Q50 40 44 40 M16 6 Q30 26 40 24 M26 72 L46 72"},
+    jeanBack:{d:"M16 6 L84 6 L88 34 Q78 44 64 48 L58 96 L30 96 L24 48 Q12 44 12 34 Z",x:"M16 22 L84 22 M26 34 L46 34 M54 34 L74 34 M26 72 L46 72"},
+    skirtPanel:{d:"M22 6 L78 6 L84 34 L94 94 Q50 100 6 94 L16 34 Z",x:"M50 8 L50 94 M22 30 L78 30"},
+    skirtBack:{d:"M22 6 L78 6 L84 34 L94 94 Q50 100 6 94 L16 34 Z",x:"M50 8 L50 94 M50 78 L46 96 M50 78 L54 96"},
+    legging:{d:"M20 6 L80 6 L84 34 Q70 46 62 52 L54 96 L30 96 L22 52 Q14 46 16 34 Z",x:"M50 8 L50 48 M20 34 L80 34"},
+    leggingBack:{d:"M20 6 L80 6 L84 34 Q70 46 62 52 L54 96 L30 96 L22 52 Q14 46 16 34 Z",x:"M50 8 L50 48 M50 48 L42 90 M50 48 L58 90"},
+    swimFront:{d:"M38 6 Q50 16 62 6 L84 38 Q78 52 68 56 Q50 48 32 56 Q22 52 16 38 Z",x:"M50 16 L50 48 M30 36 Q40 42 44 34 M70 36 Q60 42 56 34"},
+    swimBack:{d:"M34 6 Q50 22 66 6 L84 38 Q78 54 68 58 Q50 50 32 58 Q22 54 16 38 Z",x:"M50 22 L50 50"},
+    gusset:{d:"M30 10 L70 10 L62 90 Q50 96 38 90 Z",x:"M50 12 L50 92"}
+  };
   function renderLayout(){
-    var c=calc(),b=c.b,sa=st.sa,code="DC-"+b.code+"-26-"+st.rule+sizes[st.size][0]+"-"+st.fit.slice(0,1).toUpperCase(),sac=saCode[sa];
-    var w=Math.min(160,118+(c.bust||c.waist)*.35+c.e*2.2),h=Math.min(185,88+c.len*.45);
+    var c=calc(),b=c.b,sa=st.sa,parts=b.parts,code="DC-"+b.code+"-26-"+st.rule+sizes[st.size][0]+"-"+st.fit.slice(0,1).toUpperCase(),sac=saCode[sa];
     $("e3-blk").textContent=b.name;$("e3-sizelbl").textContent=rules[st.rule].prefix+sizes[st.size][0];$("e3-easelbl").textContent="+"+st.ease+" cm";
     $("e3-salbl").textContent=sac+" · "+sa.toFixed(1)+" cm";$("e3-code").textContent=code;
     $("e3-headmeta").textContent="HALF MEASUREMENTS · CM · TOLERANCE ±1.0 · "+rules[st.rule].label+" · "+st.fit.toUpperCase()+" FIT";
-    $("e3-fabric").textContent=fabricEst(c).toFixed(2)+" m";$("e3-pieces").textContent=(b.pieces+(st.hem==="Bound"?1:0))+" · "+b.materials;
+    $("e3-fabric").textContent=fabricEst(c).toFixed(2)+" m";$("e3-pieces").textContent=parts.length+" drafted · "+b.materials;
     var clay="#A6633F",ink="#241C17",taupe="#B7A792";
-    var cut='class="dl" fill="rgba(166,99,63,.04)" stroke="'+ink+'" stroke-width="1.2" stroke-linejoin="round"';
-    var saPath='class="dl" fill="none" stroke="'+taupe+'" stroke-width=".75" stroke-dasharray="3 3"';
-    var gl='stroke="'+clay+'" stroke-width=".75"';
-    var tx='fill="'+clay+'" font-family="Inter,sans-serif" font-size="8.5" letter-spacing="1.2"';
-    var ps=[{x:42,y:66,l:"01 FRONT PANEL",m:"SHELL · SYM · "+sac},{x:252,y:66,l:"02 BACK PANEL",m:"SHELL · SYM · "+sac},{x:462,y:66,l:"03 LINING / FACING",m:"LINING · SYM · SA-48"}];
+    var tx='fill="'+clay+'" font-family="Inter,sans-serif" font-size="8.5" letter-spacing="1.1"';
+    var sub='fill="#918779" font-family="Inter,sans-serif" font-size="7.5" letter-spacing=".8"';
+    var cols=parts.length<=4?4:(parts.length<=6?3:4),rows=Math.ceil(parts.length/cols);
+    var ax=30,ay=46,aw=640,ah=266,cw=aw/cols,ch=ah/rows;
     var svg='<g class="e3-draw">';
-    ps.forEach(function(p,i){
-      var pw=w,ph=h-(i===2?22:0);
-      svg+='<path '+saPath+' d="M'+(p.x-sa*7)+' '+(p.y-8)+' Q'+(p.x+pw/2)+' '+(p.y-24)+' '+(p.x+pw+sa*7)+' '+(p.y-8)+' L'+(p.x+pw+sa*5)+' '+(p.y+ph*.55)+' Q'+(p.x+pw/2)+' '+(p.y+ph+18)+' '+(p.x-sa*5)+' '+(p.y+ph*.55)+' Z"/>';
-      svg+='<path '+cut+' d="M'+p.x+' '+p.y+' Q'+(p.x+pw/2)+' '+(p.y-14)+' '+(p.x+pw)+' '+p.y+' L'+(p.x+pw-7)+' '+(p.y+ph*.55)+' Q'+(p.x+pw/2)+' '+(p.y+ph*.72)+' '+(p.x+7)+' '+(p.y+ph*.55)+' Z"/>';
-      svg+='<line '+gl+' x1="'+(p.x+pw/2)+'" y1="'+(p.y+16)+'" x2="'+(p.x+pw/2)+'" y2="'+(p.y+ph*.5)+'"/><polygon points="'+(p.x+pw/2-3)+','+(p.y+ph*.5)+' '+(p.x+pw/2+3)+','+(p.y+ph*.5)+' '+(p.x+pw/2)+','+(p.y+ph*.5+6)+'" fill="'+clay+'"/>';
-      svg+='<path '+gl+' fill="none" d="M'+(p.x+pw-7)+' '+(p.y+ph*.28)+' l-7 -3 l7 -3 M'+(p.x+7)+' '+(p.y+ph*.28)+' l7 -3 l-7 -3"/>';
-      if(i<2)svg+='<path '+gl+' fill="none" d="M'+(p.x+pw*.34)+' '+(p.y+ph*.55)+' L'+(p.x+pw*.39)+' '+(p.y+ph*.32)+' L'+(p.x+pw*.44)+' '+(p.y+ph*.55)+'"/>';
-      svg+='<text '+tx+' x="'+p.x+'" y="'+(p.y+ph*.72+26)+'">'+p.l+'</text>';
-      svg+='<text fill="#918779" font-family="Inter,sans-serif" font-size="8" letter-spacing="1" x="'+p.x+'" y="'+(p.y+ph*.72+40)+'">'+p.m+'</text>';
+    svg+='<text '+tx+' x="30" y="22">HALF BUST '+(c.bust?fmt(c.bust):"—")+' CM</text>';
+    svg+='<text '+tx+' x="210" y="22">HALF WAIST '+fmt(c.waist)+' CM</text>';
+    svg+='<text '+tx+' x="390" y="22">HALF HIP '+(c.hip?fmt(c.hip):"—")+' CM</text>';
+    svg+='<text '+tx+' x="560" y="22">LENGTH '+fmt(c.len)+' CM</text>';
+    svg+='<line stroke="'+taupe+'" stroke-width=".6" x1="30" y1="30" x2="670" y2="30"/>';
+    parts.forEach(function(p,i){
+      var sh=SH[p[0]],r=Math.floor(i/cols),k=i%cols;
+      var sc=Math.min((cw-34)/100,(ch-42)/100);
+      var x=ax+k*cw+(cw-100*sc)/2,y=ay+r*ch+6;
+      svg+='<g transform="translate('+x.toFixed(1)+','+y.toFixed(1)+') scale('+sc.toFixed(4)+')">';
+      svg+='<g transform="translate(50 50) scale(1.08) translate(-50 -50)"><path d="'+sh.d+'" fill="none" stroke="'+taupe+'" stroke-width=".8" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/></g>';
+      svg+='<path d="'+sh.d+'" fill="rgba(166,99,63,.045)" stroke="'+ink+'" stroke-width="1.15" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>';
+      svg+='<path d="'+sh.x+'" fill="none" stroke="'+clay+'" stroke-width=".8" vector-effect="non-scaling-stroke"/>';
+      svg+='<line '+('stroke="'+clay+'" stroke-width=".9" vector-effect="non-scaling-stroke"')+' x1="50" y1="16" x2="50" y2="84"/>';
+      svg+='<polygon points="47,84 53,84 50,90" fill="'+clay+'"/>';
+      svg+='<path d="M4 50 l4 -3 l0 6 Z M96 50 l-4 -3 l0 6 Z" fill="'+clay+'"/>';
+      svg+='</g>';
+      var ly=y+100*sc+15;
+      svg+='<text '+tx+' x="'+(ax+k*cw+12).toFixed(1)+'" y="'+ly.toFixed(1)+'">'+p[1]+'</text>';
+      svg+='<text '+sub+' x="'+(ax+k*cw+12).toFixed(1)+'" y="'+(ly+11).toFixed(1)+'">'+p[2]+' · '+sac+'</text>';
     });
-    svg+='<line '+gl+' stroke-dasharray="3 3" x1="42" y1="42" x2="'+(42+w)+'" y2="42"/><text '+tx+' x="54" y="35">HALF BUST '+(c.bust?fmt(c.bust):"—")+' CM</text>';
-    svg+='<line '+gl+' stroke-dasharray="3 3" x1="252" y1="42" x2="'+(252+w)+'" y2="42"/><text '+tx+' x="264" y="35">HALF WAIST '+fmt(c.waist)+' CM</text>';
-    svg+='<text fill="#918779" font-family="Inter,sans-serif" font-size="8" letter-spacing="1.4" x="42" y="356">D&amp;c DRAWING ROOM · '+code+' · FIT '+st.fit.toUpperCase()+' · '+st.fabric.toUpperCase()+' · HEM '+st.hem.toUpperCase()+' · CUT 1:1 · PATTERN MAKER VERIFICATION PENDING</text></g>';
+    svg+='<line stroke="'+taupe+'" stroke-width=".6" x1="30" y1="342" x2="670" y2="342"/>';
+    svg+='<text '+sub+' x="30" y="358">D&amp;c DRAWING ROOM · '+code+' · '+st.fit.toUpperCase()+' FIT · '+st.fabric.toUpperCase()+' · '+st.hem.toUpperCase()+' HEM · '+parts.length+' PATTERN PIECES · FIRST-DRAFT PREVIEW · NOT TO SCALE · MAKER VERIFICATION PENDING</text></g>';
     $("e3-svg").innerHTML=svg;
     var scan=$("e3-scan");scan.classList.remove("run");void scan.offsetWidth;scan.classList.add("run");
   }
@@ -1011,7 +1108,7 @@
       var vals=sizes.map(function(s){var v=base+s[1]*factor+(idx===0?c.e*.5:0);return base?fmt(v):"—";});
       h+="<tr><td>"+k+" (cm)</td>"+vals.map(function(v,i){return i===st.size?"<td><b>"+v+"</b></td>":"<td>"+v+"</td>";}).join("")+"<td>"+(base?step+" cm":"—")+"</td></tr>";
     });
-    h+="<tr><td>Production files</td><td colspan='"+(sizes.length+1)+"'>1:1 DXF (CUT / SEAM / NOTCHES / GRAIN / TEXT) · SVG · PDF · "+st.fabric+" yield · "+st.hem+" hem · "+saCode[st.sa]+" seam report · BOM</td></tr></tbody>";
+    h+="<tr><td>Production files</td><td colspan='"+(sizes.length+1)+"'>Verified 1:1 DXF / PDF pack issued after pattern-maker review · "+st.fabric+" yield · "+st.hem+" hem · "+saCode[st.sa]+" seam report · BOM</td></tr></tbody>";
     $("e3-gradetable").innerHTML=h;
   }
   function render(){renderLayout();renderSpec();renderGrade();}
