@@ -1313,7 +1313,7 @@
         svg+='<path d="'+p.d+'" fill="rgba(166,99,63,.045)" stroke="'+ink+'" stroke-width="1.25" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>';
         if(p.inner)svg+='<path d="'+p.inner+'" fill="none" stroke="'+clay+'" stroke-width=".95" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>';
         if(p.hemLine)svg+=hemMark(p,clay);
-        svg+=grainArrow(p.grain,p.w>=12?p.grainTag:"",clay);
+        svg+=grainArrow(p.grain,(p.w>=12&&p.h>=18)?p.grainTag:"",clay);
         if(p.notches)p.notches.forEach(function(n){svg+=notchMark(n,clay);});
         svg+='</g></g>';
         var ly=syOff+sh.h+10;
