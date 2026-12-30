@@ -424,6 +424,10 @@
 #dnc-editions .e3-status.show{display:block}
   #dnc-editions .e3-status b{font-weight:600;color:var(--ink)}
   #dnc-editions .e3-status a{color:var(--clay)}
+#dnc-editions .e3-qchips{display:flex;flex-wrap:wrap;gap:5px}
+#dnc-editions .e3-qchips button{border:1px solid var(--line);background:transparent;padding:5px 10px;font-family:var(--font-s);font-size:9.5px;letter-spacing:.08em;color:var(--ink-2);cursor:pointer;transition:.2s}
+#dnc-editions .e3-qchips button:hover{border-color:var(--clay);color:var(--ink)}
+#dnc-editions .e3-qchips button.on{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
 #dnc-editions .e3-footnote{margin-top:16px;font-size:10px;line-height:1.7;color:var(--ink-3)}
 #dnc-editions .e3-footer{background:var(--ink);color:#A79E92;padding:52px 0 24px;font-size:11px;letter-spacing:.04em}
 #dnc-editions .e3-footer a{color:#C7BDB0;transition:color .2s}
@@ -854,14 +858,14 @@
         </div>
         <form class="e3-form rv" id="e3-form" novalidate>
           <div class="e3-roles" id="e3-roles"><button type="button" class="e3-role active" data-role="Brand / Retailer">Brand / Retailer</button><button type="button" class="e3-role" data-role="Designer / Studio">Designer / Studio</button><button type="button" class="e3-role" data-role="Sourcing / Agent">Sourcing / Agent</button></div>
-          <p class="e3-formhint">Only your name and email are required — everything else is optional and simply helps us reply faster.</p>
+          <p class="e3-formhint">Name, business email and category are required — quantity, target price and notes are optional and simply make our first reply a quote instead of a question.</p>
           <div class="e3-fgrid">
             <div class="e3-fld"><label for="e3-name">FULL NAME *</label><input id="e3-name" name="name" required placeholder="Your name"></div>
             <div class="e3-fld"><label for="e3-email">BUSINESS EMAIL *</label><input id="e3-email" name="email" type="email" required placeholder="name@company.com"></div>
             <div class="e3-fld"><label for="e3-company">COMPANY / BRAND</label><input id="e3-company" name="company" placeholder="Optional — brand or company"></div>
             <div class="e3-fld"><label for="e3-roleinput">I AM A</label><input id="e3-roleinput" name="role" value="Brand / Retailer" readonly></div>
-            <div class="e3-fld"><label for="e3-catinput">CATEGORY</label><select id="e3-catinput" name="category"><option>Dress</option><option>Hoodie</option><option>Denim</option><option>Swimwear</option><option>T-Shirt</option><option>Activewear</option><option>Suit</option><option>Blouse</option><option>Knitwear</option><option>Skirt</option><option>Jewelry</option><option>Multi-category</option></select></div>
-            <div class="e3-fld"><label for="e3-qty">EST. QUANTITY (PCS/STYLE)</label><input id="e3-qty" name="quantity" type="number" min="200" placeholder="e.g. 500"></div>
+            <div class="e3-fld"><label for="e3-catinput">CATEGORY *</label><select id="e3-catinput" name="category" required><option value="" selected disabled>Select a category</option><option>Dress</option><option>Hoodie</option><option>Denim</option><option>Swimwear</option><option>T-Shirt</option><option>Activewear</option><option>Suit</option><option>Blouse</option><option>Knitwear</option><option>Skirt</option><option>Jewelry</option><option>Multi-category</option></select></div>
+            <div class="e3-fld"><label for="e3-qty">EST. QUANTITY (PCS/STYLE)</label><input id="e3-qty" name="quantity" type="text" inputmode="numeric" maxlength="24" placeholder="e.g. 500"><div class="e3-qchips" id="e3-qchips" role="group" aria-label="Quick quantity"><button type="button" data-q="200–500">200–500</button><button type="button" data-q="500–1,500">500–1,500</button><button type="button" data-q="1,500+">1,500+</button></div></div>
             <div class="e3-fld"><label for="e3-pricelbl" id="e3-pricelbl">TARGET FOB PRICE (USD)</label><input id="e3-price" name="target_price" placeholder="e.g. 12.50"></div>
             <div class="e3-fld"><label for="e3-extralbl" id="e3-extralbl">SEASON / DELIVERY WINDOW</label><input id="e3-extra" name="extra" placeholder="e.g. SS27, May delivery"></div>
             <div class="e3-fld full"><label for="e3-msg">PROJECT DETAILS / TECH PACK NOTES</label><textarea id="e3-msg" name="message" placeholder="Fabric, construction, trims, target launch date..."></textarea></div>
@@ -1606,7 +1610,14 @@
     $$("#e3-roles .e3-role").forEach(function(x){x.classList.remove("active");});b.classList.add("active");
     var r=b.dataset.role,c=roleCfg[r];$("e3-roleinput").value=r;$("e3-pricelbl").textContent=c[0];$("e3-extralbl").textContent=c[1];$("e3-extra").placeholder=c[2];
   });});
-  var form=$("e3-form"),status=$("e3-status");
+  var form=$("e3-form"),status=$("e3-status"),submitBtn=form.querySelector(".e3-submit"),submitLbl=submitBtn.querySelector("span");
+  var IDLE_LABEL="Send Inquiry →";
+  function resetSubmit(){form.dataset.confirm="";submitLbl.textContent=IDLE_LABEL;}
+  $$("#e3-qchips button").forEach(function(b){b.addEventListener("click",function(){
+    $$("#e3-qchips button").forEach(function(x){x.classList.remove("on");});b.classList.add("on");
+    $("e3-qty").value=b.dataset.q;
+  });});
+  $("e3-qty").addEventListener("input",function(){$$("#e3-qchips button").forEach(function(x){x.classList.remove("on");});});
   form.addEventListener("submit",function(e){
     e.preventDefault();
     var name=$("e3-name").value.trim(),email=$("e3-email").value.trim(),company=$("e3-company").value.trim();
@@ -1621,6 +1632,15 @@
       status.innerHTML="<b>Internal / test address — not sent.</b> Please use a client email to file a real inquiry; studio inboxes stay free of test submissions.";status.classList.add("show");return;
     }
     var data={};Array.prototype.slice.call(form.elements).forEach(function(el){if(el.name&&el.type!=="button")data[el.name]=el.type==="checkbox"?el.checked:el.value;});
+    if(!String(data.category||"").trim()){
+      status.textContent="Please choose a category above (or tap a base block in the Pattern Room) so your brief reaches the right pattern maker.";status.classList.add("show");$("e3-catinput").focus();return;
+    }
+    /* Soft qualifier: a name-and-email-only inquiry gets one gentle prompt for quantity / target price / brief; the second click always sends. */
+    var thin=!String(data.quantity||"").trim()&&!String(data.target_price||"").trim()&&!String(data.message||"").trim();
+    if(thin&&form.dataset.confirm!=="1"){
+      form.dataset.confirm="1";submitLbl.textContent="Send as is →";
+      status.innerHTML="<b>One more line makes our reply a quote, not a question.</b> Add a rough quantity or a one-line brief above — or press “Send as is →” to send now.";status.classList.add("show");return;
+    }
     data.ai_pattern_draft=blocks[st.cat].name+" / SIZE "+sizes[st.size][0]+" / +"+st.ease+"cm ease / SA "+st.sa+"cm";
     data.source_page="dnc-fashion.com · Atelier Gallery";
     data.submitted_at=new Date().toISOString();
@@ -1636,7 +1656,7 @@
       var payload=Object.assign({},filled,{_subject:subject,_replyto:email,_cc:ccList,_template:"table",_captcha:"false",_autoresponse:"Thank you for contacting D&c FASHION. Your inquiry has reached our production team and we will reply within 24 hours (Mon-Sat, 09:00-19:00 GMT+8). If it is urgent, email service@dnc-fashion.com and quote the subject line of this message."});
       fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)})
         .then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();})
-        .then(function(res){if(res&&res.success==="false")throw new Error("delivery rejected");if(window.gtag)gtag("event","generate_lead",{method:"inquiry_form"});var esc=function(t){return String(t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};var ref="DNC-"+Date.now().toString(36).toUpperCase().slice(-6);status.innerHTML="<b>Thank you, "+esc(name)+" — your inquiry has reached our production team (ref "+ref+").</b><br>1 &middot; A specialist replies within 24 hours (Mon&ndash;Sat, 09:00&ndash;19:00 GMT+8) with fabric direction, costing and your free AI first-draft pattern.<br>2 &middot; Urgent? Email <a href=\"mailto:service@dnc-fashion.com\" style=\"border-bottom:1px solid var(--clay)\">service@dnc-fashion.com</a> and quote ref "+ref+".";form.reset();fallback.style.display="none";})
+        .then(function(res){if(res&&res.success==="false")throw new Error("delivery rejected");if(window.gtag)gtag("event","generate_lead",{method:"inquiry_form"});var esc=function(t){return String(t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});};var ref="DNC-"+Date.now().toString(36).toUpperCase().slice(-6);status.innerHTML="<b>Thank you, "+esc(name)+" — your inquiry has reached our production team (ref "+ref+").</b><br>1 &middot; A specialist replies within 24 hours (Mon&ndash;Sat, 09:00&ndash;19:00 GMT+8) with fabric direction, costing and your free AI first-draft pattern.<br>2 &middot; Want a faster number? Reply to our confirmation email with quantity (pcs/style), target FOB and delivery window.<br>3 &middot; Urgent? Email <a href=\"mailto:service@dnc-fashion.com\" style=\"border-bottom:1px solid var(--clay)\">service@dnc-fashion.com</a> and quote ref "+ref+".";form.reset();resetSubmit();fallback.style.display="none";})
         .catch(function(){status.textContent="Automatic delivery did not complete. Please send your inquiry directly to our team:";fallback.style.display="inline-block";});
     }else{
       window.location.href=mailto;

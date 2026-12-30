@@ -449,6 +449,10 @@ p{margin:0}
         <div><label for="ci-company">Brand / company</label><input id="ci-company" name="company" type="text" placeholder="Optional"></div>
         <div><label for="ci-cat">Category</label><select id="ci-cat" name="category"><option value="Dress">Dress</option><option value="Denim">Denim</option><option value="Activewear">Activewear</option><option value="Hoodie">Hoodie</option><option value="Suit" selected>Suit</option><option value="Swimwear">Swimwear</option><option value="T-Shirt">T-Shirt</option><option value="Jewelry">Jewelry</option></select></div>
       </div>
+      <div class="row">
+        <div><label for="ci-qty">Quantity (pcs/style)</label><input id="ci-qty" name="quantity" type="text" inputmode="numeric" maxlength="24" placeholder="e.g. 500"></div>
+        <div><label for="ci-price">Target FOB (USD)</label><input id="ci-price" name="target_price" placeholder="Optional — a range helps"></div>
+      </div>
       <label for="ci-msg">What are you developing? *</label>
       <textarea id="ci-msg" name="message" required placeholder="Silhouette, fabric, target quantity, target delivery window…"></textarea>
       <button type="submit">Send inquiry ↗</button>
@@ -498,7 +502,7 @@ p{margin:0}
   </div>
 </footer>
 <script>
-(function(){{var p=document.getElementById('prog');if(!p)return;function u(){{var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;p.style.width=(m>0?Math.min(100,h.scrollTop/m*100):0)+'%';}}window.addEventListener('scroll',u,{{passive:true}});u();}})();
+(function(){var p=document.getElementById('prog');if(!p)return;function u(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;p.style.width=(m>0?Math.min(100,h.scrollTop/m*100):0)+'%';}window.addEventListener('scroll',u,{passive:true});u();})();
 </script>
 <script>
 (function(){
@@ -519,14 +523,14 @@ p{margin:0}
     st.textContent='Sending your inquiry…';
     var payload={_subject:fd.get('_subject'),_replyto:fd.get('email'),_cc:CC.join(','),_template:'table',_captcha:'false',
       _autoresponse:'Thank you for contacting D&c FASHION. Your inquiry has reached our production team and we will reply within 24 hours (Mon-Sat, 09:00-19:00 GMT+8).',
-      name:fd.get('name'),email:fd.get('email'),company:fd.get('company'),category:fd.get('category'),message:fd.get('message')};
+      name:fd.get('name'),email:fd.get('email'),company:fd.get('company'),category:fd.get('category'),quantity:fd.get('quantity'),target_price:fd.get('target_price'),message:fd.get('message')};
     fetch('https://formsubmit.co/ajax/dane@dnc-fashion.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
     .then(function(r){return r.json()})
     .then(function(res){
       if(res&&res.success==='false')throw new Error('delivery rejected');
       if(window.gtag)gtag('event','generate_lead',{method:'collection_inquiry',category:fd.get('category')});
       var ref='DNC-'+Date.now().toString(36).toUpperCase().slice(-6);
-      st.innerHTML='<b>Thank you — your inquiry has reached our production team (ref '+ref+').</b><br>A specialist replies within 24 hours (Mon–Sat, 09:00–19:00 GMT+8) with fabric direction, costing and sampling timeline.';
+      st.innerHTML='<b>Thank you — your inquiry has reached our production team (ref '+ref+').</b><br>A specialist replies within 24 hours (Mon–Sat, 09:00–19:00 GMT+8) with fabric direction, costing and sampling timeline.<br>Reply to our confirmation email with quantity, target FOB and delivery window for a faster quote.';
       fb.style.display='none';f.reset();
     })
     .catch(function(){st.innerHTML='Automatic delivery did not complete. Please email <a href="mailto:'+TO+'">'+TO+'</a> with your '+fd.get('category')+' brief.';fb.style.display='block';});
