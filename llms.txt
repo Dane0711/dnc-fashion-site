@@ -17,6 +17,7 @@
 - [Home: D&c FASHION — B2B Apparel Atelier](https://www.dnc-fashion.com/): Services, production ledger, circular materials, FAQ and inquiry form.
 - [Free AI Pattern Drafting Sheet](https://www.dnc-fashion.com/#drawing-room): Interactive first-draft pattern generator with 10 base blocks.
 - [Inside the House](https://www.dnc-fashion.com/about/): Who we are, the two sites, the people and how the house works.
+- [Compliance, Testing & Documentation](https://www.dnc-fashion.com/compliance/): Social compliance audits, third-party testing, inline QC, AQL inspection and current documents on request.
 - [Capabilities & Services](https://www.dnc-fashion.com/services/): Fifteen commercial capabilities, each with scope, lead times, specifications and FAQ.
 - [Collections — Eight House Blocks](https://www.dnc-fashion.com/collections/): Category pages with fabric specifications, construction, QC and production timelines.
 - [The Journal — 68 guides](https://www.dnc-fashion.com/blog/): Answer-first guides for apparel buyers.
