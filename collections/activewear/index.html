@@ -507,8 +507,17 @@ p{margin:0}
   var TO='service@dnc-fashion.com';
   var CC=['service@dnc-fashion.com','dane@dnc-fashion.com','cindy@dnc-fashion.com','sally.y@dnc-fashion.com','kelly.li@dnc-fashion.com'];
   f.addEventListener('submit',function(e){
-    e.preventDefault();st.textContent='Sending your inquiry…';
-    var fd=new FormData(f),payload={_subject:fd.get('_subject'),_replyto:fd.get('email'),_cc:CC.join(','),_template:'table',_captcha:'false',
+    e.preventDefault();
+    /* Noise gate: only the live domain may post. Preview hosts, ?qa=1 and internal test addresses never reach the studio inbox. */
+    var fd=new FormData(f),email=String(fd.get('email')||'').trim();
+    if(window.DNC_QA===true||/[?&]qa=1/.test(location.search)||!/^(www\.)?dnc-fashion\.com$/i.test(location.hostname)){
+      st.innerHTML='<b>Test preview — not sent.</b> Automatic delivery is off on preview hosts and with ?qa=1.';fb.style.display='none';return;
+    }
+    if(/@(dnc-fashion\.com|isaxl\.com|emonarod\.com)$/i.test(email)){
+      st.innerHTML='<b>Internal / test address — not sent.</b> Please use a client email to file a real inquiry.';fb.style.display='none';return;
+    }
+    st.textContent='Sending your inquiry…';
+    var payload={_subject:fd.get('_subject'),_replyto:fd.get('email'),_cc:CC.join(','),_template:'table',_captcha:'false',
       _autoresponse:'Thank you for contacting D&c FASHION. Your inquiry has reached our production team and we will reply within 24 hours (Mon-Sat, 09:00-19:00 GMT+8).',
       name:fd.get('name'),email:fd.get('email'),company:fd.get('company'),category:fd.get('category'),message:fd.get('message')};
     fetch('https://formsubmit.co/ajax/dane@dnc-fashion.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})

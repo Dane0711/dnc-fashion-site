@@ -1613,6 +1613,13 @@
     if(!name||!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
       status.textContent="Please add your name and business email so we can reply.";status.classList.add("show");return;
     }
+    /* Noise gate: only the live domain may post. Preview hosts, ?qa=1 and internal test addresses never reach the studio inbox. */
+    if(window.DNC_QA===true||/[?&]qa=1/.test(location.search)||!/^(www\.)?dnc-fashion\.com$/i.test(location.hostname)){
+      status.innerHTML="<b>Test preview — not sent.</b> Automatic delivery is off on preview hosts and with ?qa=1, so the studio inbox stays clean.";status.classList.add("show");return;
+    }
+    if(/@(dnc-fashion\.com|isaxl\.com|emonarod\.com)$/i.test(email)){
+      status.innerHTML="<b>Internal / test address — not sent.</b> Please use a client email to file a real inquiry; studio inboxes stay free of test submissions.";status.classList.add("show");return;
+    }
     var data={};Array.prototype.slice.call(form.elements).forEach(function(el){if(el.name&&el.type!=="button")data[el.name]=el.type==="checkbox"?el.checked:el.value;});
     data.ai_pattern_draft=blocks[st.cat].name+" / SIZE "+sizes[st.size][0]+" / +"+st.ease+"cm ease / SA "+st.sa+"cm";
     data.source_page="dnc-fashion.com · Atelier Gallery";
