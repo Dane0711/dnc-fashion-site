@@ -778,7 +778,357 @@ A: Your approved block, grading, fabric spec, trim card and golden sample stay o
 
 ---
 
-## 16. 7, 14, 21: How a Fashion Collection Actually Gets Made
+## 16. Custom T-Shirt Manufacturer in China: MOQ, GSM and Lead Times
+
+URL: https://www.dnc-fashion.com/blog/custom-t-shirt-manufacturer-china/
+Date: 2026-12-30 · Category: Category Guides · 4 min read
+
+**Answer:** A custom T-shirt manufacturer in China develops your tee from a reference or tech pack at MOQ 200 pieces per style, with a 7-day proto sample, a 14-day PP sample and 21-day bulk production. Four decisions set the price and fit before sampling: fabric weight (GSM), cotton type, neckline construction and print or embroidery method.
+
+**Key takeaways:**
+- MOQ 200 pieces per style; colourways of one style share one pattern and one neckline setup.
+- 180–200 gsm suits classic tees; 240–280 gsm gives the heavyweight oversized handfeel.
+- Neck rib ratio, neck tape and twin-needle hems decide whether a tee keeps its shape.
+- Print and embroidery are tested for wash durability on the PP sample, not guessed.
+- Proto in 7 days, PP in 14, bulk in 21 — and repeats in 14 once the tee is approved.
+
+### What a 200-piece T-shirt order includes
+
+A cut-and-sew T-shirt order covers fabric sourcing, pattern and grading across US 4–16, a proto sample, a PP (approval) sample, bulk cutting and sewing, AQL final inspection, your labels, prints and packing. It is the same process a large program runs — only the quantity is sized for a first drop or a reorder.
+
+| Tee type | What to confirm early |
+| --- | --- |
+| Classic crew tee | 180–200 gsm jersey, neck rib ratio, twin-needle hems |
+| Heavyweight oversized | 240–280 gsm, dropped shoulder, body width and shrink results |
+| Organic or BCI cotton | Scope certificate and transaction certificate before bulk |
+| Polo collar or ringer | Collar rib, placket and contrast trim |
+| Printed or embroidered | Artwork size, placement, method and wash durability |
+
+### GSM decides handfeel — and price
+
+Fabric weight is the first number a T-shirt buyer should fix. Light single jersey around 150–180 gsm reads as a retail basic and takes prints easily. Mid-weight 180–220 gsm is the everyday tee. From 240 gsm upward the garment feels substantial, holds a boxy shape and reads as premium — which is why heavyweight oversized tees became a category of their own. Heavier yarn means more cotton per metre, so the cost moves with it.
+
+Ask for a shrink test alongside the lab dip. A 280 gsm tee that loses length in the first wash is more expensive than the one that keeps it.
+
+### Necklines that survive a wash
+
+- 1×1 rib with the right recovery, not a loose 2×2 rib that flops
+- Neck tape across the back shoulder seam to stop stretching
+- Twin-needle or coverstitch hems that lie flat
+- Sleeve length and sleeve opening tested on the proto for fit
+
+### Print and embroidery methods
+
+Screen print is economical for one to four colours at 200 pieces and gives solid coverage. Water-based and plastisol-free inks feel softer on heavy jersey. Digital print suits small runs with many colours or photographic artwork. Puff print adds relief, and embroidery gives a raised, premium finish for chest logos and sleeves. Whichever you choose, the method and artwork size are fixed before sampling so the PP can be washed and checked.
+
+### The 7 / 14 / 21-day T-shirt clock
+
+Once fabric, artwork and measurements are confirmed, the proto arrives in 7 days, the PP in final fabric in 14 days, and bulk ships in 21 days. After approval, repeat orders run in 14 days because the block, rib and print setup are already on file.
+
+> Send a reference tee, your target GSM, artwork and quantity — you will get fabric direction, a costed breakdown and a free AI first-draft pattern within 24 hours.
+
+**FAQ:**
+Q: What is the MOQ for custom T-shirts?
+A: 200 pieces per style. Colourways of the same style share the same pattern and neckline setup, so a two-colour order does not double development.
+
+Q: How much does it cost to make a custom T-shirt?
+A: The price is driven by GSM, cotton type, construction details, print colours and quantity. Send a reference or tech pack and you get a costed breakdown split into fabric, make, trims and testing — not a single round number.
+
+Q: Can you use organic or recycled cotton?
+A: Yes. We source GOTS-certified organic cotton and recycled cotton blends from vetted mills, and share the scope and transaction certificates before bulk.
+
+Q: Do you handle printing and embroidery?
+A: Yes — screen, digital, puff, water-based print and embroidery are placed to your artwork and checked for wash durability on the PP sample.
+
+Q: How fast can a T-shirt order ship?
+A: Proto in 7 days, PP in 14, bulk in 21. Reorders on an approved tee finish in 14 days.
+
+---
+
+## 17. Custom Skirt Manufacturer: A-Line, Pleated and Bias at MOQ 200
+
+URL: https://www.dnc-fashion.com/blog/custom-skirt-manufacturer-guide/
+Date: 2026-12-30 · Category: Category Guides · 4 min read
+
+**Answer:** A custom skirt manufacturer develops the block, sources the cloth, makes a 7-day proto and a 14-day PP sample, then produces bulk in 21 days at MOQ 200 pieces per style. Skirt quality is decided early: fabric weight and drape must match the silhouette, and waistband, zip and hem finish must be locked on the PP sample.
+
+**Key takeaways:**
+- Match fabric drape to silhouette: crisp for pleats, fluid for bias, structured for A-line.
+- Waistband engineering — fused, interfaced or elasticated — is the most common failure point.
+- Heat-set pleats and bias cuts need confirmation of recovery after washing.
+- MOQ 200 per style, sizes US 4–16, proto 7 days, PP 14 days, bulk 21 days.
+
+### Start with the waistband, not the skirt
+
+The waistband carries the whole garment. A fused band that bubbles after washing, an elastic that twists, or a zip that pulls the waist seam offline will fail a skirt long before its silhouette does. Before sampling, decide the band construction: interfaced woven band with zip fly, faced band, elasticated waist, or a contoured band that sits lower in front. Each one changes the block and the pattern, so it belongs in the tech pack, not in a comment after the proto.
+
+### Fabric by silhouette
+
+| Silhouette | Fabric direction | What to confirm early |
+| --- | --- | --- |
+| A-line midi | Cotton twill, tencel, wool blend or structured viscose | Hem sweep, waistband width, zip or elastic finish |
+| Pleated | Crisp woven with enough body to hold a heat-set pleat | Pleat width, pressing method, recovery after washing |
+| Bias-cut | Fluid satin, viscose or crepe with good drape | Relaxation before cutting, hem stability, stretch |
+| Denim | 10–14 oz denim | Weight, wash, seam finish and hardware |
+| Knit | Rib or ponte with recovery | Waistband recovery, seat fit, hem roll or bind |
+
+### What holds a pleat
+
+Pleats are a fibre decision as much as a making decision. Polyester-rich wovens take a permanent heat-set pleat; cotton and linen hold a softer pleat that relaxes with wear and washing. We confirm pleat width, stitch or anchor at the waist, and then wash the PP sample to see how much the pleat opens before approving bulk. If the design needs a sharp, permanent knife pleat, the fabric brief has to say so from day one.
+
+### Bias and denim need different handling
+
+Bias-cut skirts must be cut after the fabric has relaxed, and hemmed only after the stretch has settled — otherwise the hem drops unevenly a week later. Denim skirts need denim weight, wash and seam finish agreed together, because the wash affects shrinkage, shading and wear at the seams.
+
+### The skirt calendar
+
+Block and fabric confirmation, then a 7-day proto with measurement sheet, a 14-day PP in final cloth with final waistband and finishing, and 21 days of bulk cutting, sewing, pleat setting and AQL inspection. An approved block makes repeats a 14-day job.
+
+> Send a reference skirt or sketch with your target quantity — you will get fabric direction, a costed breakdown and a free AI first-draft pattern within 24 hours.
+
+**FAQ:**
+Q: What is the MOQ for custom skirts?
+A: 200 pieces per style. Sizes are graded across US 4–16 and colourways of the same style share one pattern.
+
+Q: Can you make pleated skirts that keep their pleats?
+A: Yes. We specify heat-set pleats on suitable cloth and check pleat retention and waistband anchoring on the PP sample.
+
+Q: Which skirt styles can you manufacture?
+A: A-line midi, pleated, bias-cut, tiered, wrap, pencil, denim and knit skirts.
+
+Q: Do you make denim skirts?
+A: Yes — denim weight, wash, seam finish and hardware are agreed at PP, with the same AQL inspection as our jeans programs.
+
+Q: How long does a skirt order take?
+A: Proto in 7 days, PP in 14, bulk in 21, with repeats in 14 days once the block is approved.
+
+---
+
+## 18. Custom Blouse Manufacturer: Construction, Fabric and MOQ 200
+
+URL: https://www.dnc-fashion.com/blog/custom-blouse-manufacturer-guide/
+Date: 2026-12-30 · Category: Category Guides · 3 min read
+
+**Answer:** A custom blouse manufacturer turns your reference or tech pack into a woven blouse at MOQ 200 pieces per style: fabric sourcing with lab dips, pattern and grading across US 4–16, a 7-day proto, a 14-day PP sample and 21-day bulk production. Collar roll, placket alignment, cuff fit and stitch quality are the four points that decide whether a blouse reads as retail quality.
+
+**Key takeaways:**
+- Collar and cuff interlining must be matched to the face fabric to stay crisp.
+- Placket alignment and button spacing are confirmed on the proto, not discovered at bulk.
+- Silk-feel and viscose need seam finishes suited to slippery cloth.
+- MOQ 200 per style, proto 7 days, PP 14 days, bulk 21 days.
+
+### The four points buyers actually judge
+
+- Collar roll: the collar should sit flat at the back and point cleanly at the tips
+- Placket: straight, centred, buttons evenly spaced, no puckering around buttonholes
+- Cuffs: position and opening matched to sleeve length, with correct gathering at the cuff
+- Topstitching: even, tight and parallel to the collar, placket and hem
+
+### Fabric and construction pairing
+
+| Blouse type | Fabric direction | What to confirm early |
+| --- | --- | --- |
+| Pleated woven | Crepe, georgette, polyester-rich or blended woven | Pleat size, pressing method, recovery after washing |
+| Classic shirt | Poplin, cotton lawn or broadcloth | Collar roll, placket width, cuff type, stitch count |
+| Silk-feel / viscose | Viscose, cupro, TENCEL or silk-feel polyester | Seam finish for slippery cloth, yoke lining, shade |
+| Linen | Linen or linen blends | Shrinkage, natural slub and the lived-in wrinkle |
+
+### Interlining is the hidden cost of a soft-looking blouse
+
+A crisp collar is not a fabric property: it is a decision about interlining. We match collar and cuff interlining to the face cloth so the blouse keeps its shape after washing without looking paper-stiff. This is checked on the PP sample, which is where we also confirm collar roll, stand height and topstitch length.
+
+### Delicate fabrics need the right finishing
+
+Viscose, TENCEL and silk-feel fabrics are slippery and can leave puckers or pulls if treated like cotton. Narrower seam allowances, finer needles, appropriate thread and careful pressing matter more than any single feature. For transparent or light silks, we agree whether yokes, cuffs or a camisole lining need to be added.
+
+### From reference to bulk in 42 days
+
+Proto in 7 days with measurement sheet, PP in final cloth and trims in 14 days, bulk cutting, sewing, pressing and AQL inspection in 21 days. Reorders on the approved block finish in 14 days.
+
+> Send a reference blouse, your fabric preference and target quantity — you will get fabric direction, a costed breakdown and a free AI first-draft pattern within 24 hours.
+
+**FAQ:**
+Q: What is the MOQ for custom blouses?
+A: 200 pieces per style. Multiple colourways of the same style share one pattern, so colour can be split inside one MOQ.
+
+Q: Which blouse styles can you manufacture?
+A: Pleated blouses, shirts, overshirts, wrap and tie-front blouses, yoke and puff-sleeve styles, peplum and oversized tunic blouses.
+
+Q: Can you source viscose or silk-feel fabric?
+A: Yes. We source viscose, TENCEL, cupro and silk-feel polyester from vetted mills, with lab dips and pre-production tests before bulk.
+
+Q: How do you keep blouse collars crisp?
+A: Interlining is matched to the face fabric, and collar roll, stand height and topstitch length are locked on the PP sample.
+
+Q: How long does a blouse order take?
+A: Proto in 7 days, PP in 14 days, bulk in 21 days; repeat orders in 14 days.
+
+---
+
+## 19. Custom Blazer Manufacturer: Construction, Fit and MOQ 200
+
+URL: https://www.dnc-fashion.com/blog/custom-blazer-manufacturer-guide/
+Date: 2026-12-30 · Category: Category Guides · 3 min read
+
+**Answer:** A custom blazer manufacturer builds your jacket at MOQ 200 pieces per style from a verified block: fused, semi-canvas or half-canvas front, chosen cloth and trims, a 7-day proto, a 14-day PP sample and 21-day bulk production with AQL inspection. Shoulder slope, sleeve pitch, lapel roll and back balance are the four fit points that decide whether a blazer hangs correctly.
+
+**Key takeaways:**
+- Front construction — fused, semi-canvas or half-canvas — sets both handfeel and price.
+- Shoulder pad, sleeve head and roll line must be specified, not left to the sewers.
+- Jacket, waistcoat and trousers should be cut from one dye lot to match.
+- MOQ 200 per style, sizes US 4–16, proto 7 days, PP 14 days, bulk 21 days.
+
+### The block comes before the design
+
+Every blazer is a variation on a small number of blocks: structured single-breasted, relaxed or oversized, double-breasted, cropped, or robe. Picking the closest block first keeps grading consistent from US 4 to US 16 and saves weeks of fit corrections. From there, the design decisions are lapel shape, pocket type, vent, shoulder and closure.
+
+### Front construction: what is inside the jacket
+
+| Construction | What it gives | Typical fit for |
+| --- | --- | --- |
+| Fused | Lightness, shape retention through fusible interlining | Unstructured, relaxed, fashion blazers |
+| Semi-canvas | Fusible in the body with canvas chest piece and roll line | Mid-price tailoring with defined chest |
+| Half-canvas | Floating chest canvas, softer handfeel, moulds to the wearer | Premium tailoring and suiting |
+
+### Shoulder, sleeve and balance
+
+Shoulder slope, pad thickness, sleeve head and sleeve pitch determine whether the jacket looks collapsed or sharp. Back balance — the vertical fit between shoulder blades and waist — is checked together with the waist suppression on the proto. If the jacket pulls across the upper back or swings forward at the front, it is a balance issue, not a sizing issue, and it is fixed in the pattern.
+
+### Make the set match
+
+If you order a jacket with matching trousers or a waistcoat, we cut the whole set from the same dye lot and confirm shade and matching trims on the PP. Your suit then arrives as one suit, not three garments that almost match.
+
+### Blazer timeline
+
+Proto in 7 days with fit notes on shoulder, chest, sleeve length and back balance; PP in final cloth in 14 days with lapel roll, pocket alignment and stitching approved; bulk cutting, fusing, sewing and pressing in 21 days, followed by AQL inspection and packing.
+
+> Send a reference jacket, target price and quantity — you will get cloth direction, a costed breakdown and a free AI first-draft pattern within 24 hours.
+
+**FAQ:**
+Q: What is the MOQ for custom blazers?
+A: 200 pieces per style. A jacket, waistcoat and trouser cut from the same cloth are quoted as one style program.
+
+Q: Do you make half-canvas jackets?
+A: Yes. We offer fused, semi-canvas and half-canvas front construction depending on your target price and handfeel.
+
+Q: Can the jacket and trousers match exactly?
+A: Yes. We cut the set from the same dye lot and confirm the match on the PP sample.
+
+Q: Which jacket styles can you manufacture?
+A: Single- and double-breasted blazers, suit jackets, waistcoats and matching trousers, in structured, relaxed, cropped and robe silhouettes.
+
+Q: How long does a blazer order take?
+A: Proto in 7 days, PP in 14 days, bulk in 21 days; repeat orders in 14 days.
+
+---
+
+## 20. Private Label vs White Label vs Cut and Sew: A Buyer's Guide
+
+URL: https://www.dnc-fashion.com/blog/private-label-vs-white-label-vs-cut-and-sew/
+Date: 2026-12-30 · Category: Costing & MOQ · 3 min read
+
+**Answer:** White label means buying a stock garment and branding it. Private label means a stock design made under your label and specs. Cut and sew means the product is developed from its own pattern and fabric for you. Cut and sew offers full control over fit, fabric and margin; white label is fastest and cheapest but the product is not unique.
+
+**Key takeaways:**
+- White label: existing garment, your label — fastest, least control.
+- Private label: your label and specifications on a standard design — more control.
+- Cut and sew: your pattern, fabric and construction — full control, MOQ 200.
+- D&c FASHION works cut and sew: pattern, fabric, trims, sampling, bulk and QC under one roof.
+
+### What each term means
+
+| Model | Who develops the design | Who makes the pattern | Where the MOQ sits |
+| --- | --- | --- | --- |
+| White label | The manufacturer's stock design | Existing block on file | Lowest — buy from stock |
+| Private label | Standard design, your label and specs | Existing block or modified block | Low to mid |
+| Cut and sew | Your design from the start | Pattern made and verified for you | 200 pcs per style with D&c |
+
+### White label: quick, but not yours
+
+White label is a good route to test a market fast: pick a garment from a manufacturer's range, add your label and sell. The catch is that the design, the block and often the fabric are not exclusive. A competitor can order the same garment with a different label tomorrow, and you cannot change the fit without starting over.
+
+### Private label: your label on a standard design
+
+Private label adds your specs — label, trims, packaging, sometimes fabric colour or a modified block — to an existing or standard design. It improves control and identity at a lower development cost than full cut and sew. Many brands start here and move up as their volume grows.
+
+### Cut and sew: full ownership of the product
+
+Cut and sew starts from your design or reference. The pattern is developed or verified from a base block, fabric and trims are sourced to your brief, and every fit decision belongs to you. At D&c that means MOQ 200 per style, a 7-day proto, a 14-day PP sample, 21-day bulk production and AQL inspection. It is more work than white label, and the reward is a product nobody else sells.
+
+### Which should you choose?
+
+If you are validating demand, need speed and have limited budget, white label can work as a bridge — as long as you accept it is not defensible. The moment fit, fabric, margin or brand identity matter, move to cut and sew. If you are between the two, a modified private label block can be a practical middle step.
+
+> The real question is not which label to use, but how much of your product you want to own.
+
+**FAQ:**
+Q: What is the difference between private label and white label?
+A: White label is an existing stock garment you put your brand on. Private label is a standard or modified design made with your own labels, trims, packaging and specifications.
+
+Q: Is private label the same as cut and sew?
+A: No. In cut and sew the design and pattern are developed for you from scratch or from a house block and cannot be bought by another brand.
+
+Q: Which model does D&c FASHION offer?
+A: Cut and sew production at MOQ 200 pieces per style, including pattern work, fabric and trims sourcing, sampling, bulk production, AQL inspection and packing.
+
+Q: Can I start with private label and later move to cut and sew?
+A: Yes. Many brands test a category with a standard design, then invest in their own block once demand is proven.
+
+---
+
+## 21. Clothing Manufacturer Payment Terms: Deposits and Balance
+
+URL: https://www.dnc-fashion.com/blog/clothing-manufacturer-payment-terms/
+Date: 2026-12-30 · Category: Costing & MOQ · 3 min read
+
+**Answer:** Clothing manufacturers typically take a deposit at order confirmation to cover fabric and trims, then the balance before shipment or against the delivery documents. The percentage, what the deposit releases and what the balance releases should all be written in the purchase order. Before paying, confirm the quote basis (FOB or other), what is included, production deadlines and the inspection report.
+
+**Key takeaways:**
+- A deposit usually reserves fabric and production slot; the balance is tied to shipment or documents.
+- Write down the payment percentages, the trigger for each payment and the quote basis (FOB/CIF/DDP).
+- Agree what happens on cancellation, late delivery or failed inspection before you pay.
+- Never pay 100% upfront on a first order with a new supplier.
+
+### How payments are normally structured
+
+On custom garment production a factory has to commit fabric and trims before any garment is sewn. Most programs are therefore split: a deposit on order confirmation, sometimes an additional payment at PP approval or before bulk cutting, and the balance before shipment or against the shipping documents. The structure follows the cash the factory has to lay out: fabric first, then labour.
+
+### What the deposit actually pays for
+
+- Fabric: booking or placing a mill order against your confirmed cloth
+- Trims and packaging: labels, buttons, zips, hangtags, polybags and cartons
+- Production slot: holding capacity on our lines in the agreed window
+
+### Terms that protect both sides
+
+A clear purchase order is worth more than a cheap price. It should state the quote basis (FOB, CIF or DDP), what is included in the price, the confirmed quantities per style and colour, the payment schedule, the delivery window, who bears freight and duties, and what inspection standard applies (for example AQL 2.5 final random inspection). It should also say what happens if a payment, material or shipment is delayed.
+
+### On your first order
+
+It is normal to be cautious with a new factory. Check the company name and business licence against the invoice, make payments to a bank account in the company name, and ask to see production records or a video walk-through. Do not pay 100% upfront, and do not pay someone outside the contracting company.
+
+### How D&c handles it
+
+After you approve a quote we issue a proforma invoice with the payment schedule, specifications and delivery terms in writing. For first orders, production starts once the deposit is received and confirmed. Every stage has a document: proto and PP measurement sheets, the approved PP reference, the AQL final inspection report and the packing list.
+
+> If a term is not written down, it does not exist. Ask for every promise in the PI or purchase order.
+
+**FAQ:**
+Q: What deposit does a clothing manufacturer usually ask for?
+A: Deposits are usually a share of the order value and vary by factory, fabric and order size. The schedule is set out in the proforma invoice so both sides agree it before payment.
+
+Q: Should I pay 100% upfront?
+A: No. For a first order, a deposit-plus-balance structure tied to clear milestones is safer than paying in full before production begins.
+
+Q: What should be written in the payment terms?
+A: Payment percentages, the milestone that triggers each payment, the quote basis (FOB, CIF or DDP), what the price includes, the delivery window and the inspection standard.
+
+Q: Can I pay by bank transfer?
+A: International T/T in the company name is the standard route. Always match the bank details to the invoice and the contracting company, and never transfer to a personal account.
+
+---
+
+## 22. 7, 14, 21: How a Fashion Collection Actually Gets Made
 
 URL: https://www.dnc-fashion.com/blog/7-14-21-fashion-production-timeline/
 Date: 2026-12-18 · Category: Production & Lead Times · 4 min read
@@ -835,7 +1185,7 @@ A: Some preparation runs in parallel — trims, labels and packaging can be orde
 
 ---
 
-## 17. 14-Day Repeat Orders: How Approved Blocks Make Reorders Predictable
+## 23. 14-Day Repeat Orders: How Approved Blocks Make Reorders Predictable
 
 URL: https://www.dnc-fashion.com/blog/14-day-repeat-orders/
 Date: 2026-12-15 · Category: Production & Lead Times · 3 min read
@@ -881,7 +1231,7 @@ A: We propose a matched alternative and send a lab dip and swatch for your appro
 
 ---
 
-## 18. What Happens in the 7 Days Before Your Proto Sample Arrives
+## 24. What Happens in the 7 Days Before Your Proto Sample Arrives
 
 URL: https://www.dnc-fashion.com/blog/sampling-timeline-7-days/
 Date: 2026-12-11 · Category: Production & Lead Times · 3 min read
@@ -924,7 +1274,7 @@ A: Yes, if the fabric is in stock or arrives within the first two days. Otherwis
 
 ---
 
-## 19. Proto, PP (Approval) and TOP Samples: What Each One Approves
+## 25. Proto, PP (Approval) and TOP Samples: What Each One Approves
 
 URL: https://www.dnc-fashion.com/blog/proto-vs-vo-vs-pp-sample/
 Date: 2026-12-08 · Category: Production & Lead Times · 3 min read
@@ -968,7 +1318,7 @@ A: Yes. Written approval with any minor comments is sufficient. We confirm the c
 
 ---
 
-## 20. The 21-Day Bulk Production Critical Path, Step by Step
+## 26. The 21-Day Bulk Production Critical Path, Step by Step
 
 URL: https://www.dnc-fashion.com/blog/21-day-bulk-production-critical-path/
 Date: 2026-12-04 · Category: Production & Lead Times · 3 min read
@@ -1011,7 +1361,7 @@ A: No. Cutting before approval puts the whole order at risk. If timing is critic
 
 ---
 
-## 21. Building a Season Calendar Around Sampling and Bulk Windows
+## 27. Building a Season Calendar Around Sampling and Bulk Windows
 
 URL: https://www.dnc-fashion.com/blog/seasonal-calendar-sampling-bulk/
 Date: 2026-11-30 · Category: Production & Lead Times · 3 min read
@@ -1061,7 +1411,7 @@ A: Air freight shortens transit, not production. It is useful for late fabric or
 
 ---
 
-## 22. Rush Orders vs Repeat Orders: When Fast Turnaround Is Realistic
+## 28. Rush Orders vs Repeat Orders: When Fast Turnaround Is Realistic
 
 URL: https://www.dnc-fashion.com/blog/rush-orders-vs-repeat-orders/
 Date: 2026-11-26 · Category: Production & Lead Times · 3 min read
@@ -1105,7 +1455,7 @@ A: Where a rush request needs overtime, air freight or special fabric handling, 
 
 ---
 
-## 23. From Base Block to Bulk: Why Pattern Verification Matters
+## 29. From Base Block to Bulk: Why Pattern Verification Matters
 
 URL: https://www.dnc-fashion.com/blog/from-base-block-to-bulk/
 Date: 2026-11-22 · Category: Pattern & Fit · 3 min read
@@ -1148,7 +1498,7 @@ A: Wearing ease is the minimum room needed to move and breathe; design ease is t
 
 ---
 
-## 24. What Is a Base Block? The Master Pattern Behind Every Style
+## 30. What Is a Base Block? The Master Pattern Behind Every Style
 
 URL: https://www.dnc-fashion.com/blog/what-is-a-base-block/
 Date: 2026-11-18 · Category: Pattern & Fit · 3 min read
@@ -1191,7 +1541,7 @@ A: Your style patterns, tech packs and approved samples are your development. We
 
 ---
 
-## 25. The Free AI Pattern Draft: What It Is, What It Is Not, and How to Use It
+## 31. The Free AI Pattern Draft: What It Is, What It Is Not, and How to Use It
 
 URL: https://www.dnc-fashion.com/blog/free-ai-pattern-draft-explained/
 Date: 2026-11-14 · Category: Pattern & Fit · 3 min read
@@ -1234,7 +1584,7 @@ A: The draft is a starting point for development, not a graded production patter
 
 ---
 
-## 26. How to Read a Pattern Spec: Half-Measurements, Ease and Seam Allowance
+## 32. How to Read a Pattern Spec: Half-Measurements, Ease and Seam Allowance
 
 URL: https://www.dnc-fashion.com/blog/how-to-read-a-pattern-spec/
 Date: 2026-11-10 · Category: Pattern & Fit · 3 min read
@@ -1281,7 +1631,7 @@ A: For woven garments, ±0.5 to ±1.0 cm on most points is practical; knits can 
 
 ---
 
-## 27. Fit Adjustments 101: Bust, Waist, Hip and Shoulder Changes Before Sampling
+## 33. Fit Adjustments 101: Bust, Waist, Hip and Shoulder Changes Before Sampling
 
 URL: https://www.dnc-fashion.com/blog/fit-adjustments-before-sampling/
 Date: 2026-11-06 · Category: Pattern & Fit · 3 min read
@@ -1324,7 +1674,7 @@ A: Yes — the proto exists to test fit. Fit comments are applied before the PP 
 
 ---
 
-## 28. Seam Allowance Explained: How 0.6, 1.0, 1.5 and 2.0 cm Change Fit and Cost
+## 34. Seam Allowance Explained: How 0.6, 1.0, 1.5 and 2.0 cm Change Fit and Cost
 
 URL: https://www.dnc-fashion.com/blog/seam-allowance-guide/
 Date: 2026-11-02 · Category: Pattern & Fit · 3 min read
@@ -1370,7 +1720,7 @@ A: Yes. The free AI pattern sheet offers four seam allowance settings from 0.6 c
 
 ---
 
-## 29. Grading from US 4 to US 16 Without Losing the Fit
+## 35. Grading from US 4 to US 16 Without Losing the Fit
 
 URL: https://www.dnc-fashion.com/blog/grading-us-4-to-us-16/
 Date: 2026-10-29 · Category: Pattern & Fit · 3 min read
@@ -1413,7 +1763,7 @@ A: Yes, with adapted rules. Extended ranges need different proportions, not just
 
 ---
 
-## 30. AI Pattern Drafting vs Traditional Pattern Making: Where Each One Fits
+## 36. AI Pattern Drafting vs Traditional Pattern Making: Where Each One Fits
 
 URL: https://www.dnc-fashion.com/blog/ai-vs-traditional-pattern-making/
 Date: 2026-10-25 · Category: Pattern & Fit · 3 min read
@@ -1457,7 +1807,7 @@ A: It changes what they spend time on — less repetitive drafting, more verific
 
 ---
 
-## 31. A 12-Point Pattern Verification Checklist Before You Cut Fabric
+## 37. A 12-Point Pattern Verification Checklist Before You Cut Fabric
 
 URL: https://www.dnc-fashion.com/blog/pattern-verification-checklist/
 Date: 2026-10-21 · Category: Pattern & Fit · 3 min read
@@ -1510,7 +1860,7 @@ A: Mismatched seam lengths — typically an armhole, collar or waistband that do
 
 ---
 
-## 32. Sourcing Fabric for Global Brands: GOTS, RPET, BCI and Beyond
+## 38. Sourcing Fabric for Global Brands: GOTS, RPET, BCI and Beyond
 
 URL: https://www.dnc-fashion.com/blog/sourcing-fabric-for-global-brands/
 Date: 2026-10-17 · Category: Materials & Certifications · 3 min read
@@ -1560,7 +1910,7 @@ A: Certification documents are issued by accredited certification bodies through
 
 ---
 
-## 33. GOTS vs GRS vs RCS vs BCI: Which Certification Applies to Your Fabric?
+## 39. GOTS vs GRS vs RCS vs BCI: Which Certification Applies to Your Fabric?
 
 URL: https://www.dnc-fashion.com/blog/gots-vs-grs-vs-rcs-vs-bci/
 Date: 2026-10-13 · Category: Materials & Certifications · 3 min read
@@ -1604,7 +1954,7 @@ A: A blended product may contain certified organic and certified recycled fibres
 
 ---
 
-## 34. rPET Fabric: The Specs to Confirm Before You Commit to Bulk
+## 40. rPET Fabric: The Specs to Confirm Before You Commit to Bulk
 
 URL: https://www.dnc-fashion.com/blog/rpet-fabric-specification-guide/
 Date: 2026-10-09 · Category: Materials & Certifications · 3 min read
@@ -1650,7 +2000,7 @@ A: Often it carries a modest premium and sometimes longer lead times due to cert
 
 ---
 
-## 35. Lyocell, TENCEL and REFIBRA: What These Material Names Mean for Quality and Claims
+## 41. Lyocell, TENCEL and REFIBRA: What These Material Names Mean for Quality and Claims
 
 URL: https://www.dnc-fashion.com/blog/lyocell-tencel-refibra-guide/
 Date: 2026-10-01 · Category: Materials & Certifications · 3 min read
@@ -1693,7 +2043,7 @@ A: REFIBRA lyocell contains recycled cotton content, but claims must follow the 
 
 ---
 
-## 36. How to Read a Fabric Composition Sheet and Test Report
+## 42. How to Read a Fabric Composition Sheet and Test Report
 
 URL: https://www.dnc-fashion.com/blog/how-to-read-composition-and-test-reports/
 Date: 2026-09-27 · Category: Materials & Certifications · 3 min read
@@ -1743,7 +2093,7 @@ A: Grams per square metre — the standard measure of fabric weight. It determin
 
 ---
 
-## 37. Lab Dips, Shrinkage and Colour Fastness: The Pre-Production Tests That Matter
+## 43. Lab Dips, Shrinkage and Colour Fastness: The Pre-Production Tests That Matter
 
 URL: https://www.dnc-fashion.com/blog/lab-dips-shrinkage-colour-fastness/
 Date: 2026-09-23 · Category: Materials & Certifications · 3 min read
@@ -1786,7 +2136,7 @@ A: Yes. If the fabric is expected to shrink after finishing or a home wash, the 
 
 ---
 
-## 38. Ozone Wash and Laser Finishing: Low-Water Denim Without Losing Character
+## 44. Ozone Wash and Laser Finishing: Low-Water Denim Without Losing Character
 
 URL: https://www.dnc-fashion.com/blog/ozone-wash-laser-low-water-denim/
 Date: 2026-09-19 · Category: Materials & Certifications · 3 min read
@@ -1829,7 +2179,7 @@ A: It replaces much of the repetitive fading and whiskering, but some hand-finis
 
 ---
 
-## 39. Deadstock and Surplus Mill Rolls: Turning Leftover Fabric Into a Sellable Capsule
+## 45. Deadstock and Surplus Mill Rolls: Turning Leftover Fabric Into a Sellable Capsule
 
 URL: https://www.dnc-fashion.com/blog/deadstock-fabric-reactivation-capsule/
 Date: 2026-09-15 · Category: Materials & Certifications · 3 min read
@@ -1874,7 +2224,7 @@ A: It depends on the lot. Many capsules start at MOQ 200 per style where the yar
 
 ---
 
-## 40. Satin Bias-Cut Slip Dress Development: Pattern, Fabric and Sample Notes
+## 46. Satin Bias-Cut Slip Dress Development: Pattern, Fabric and Sample Notes
 
 URL: https://www.dnc-fashion.com/blog/bias-cut-satin-dress-development/
 Date: 2026-09-11 · Category: Category Guides · 3 min read
@@ -1923,7 +2273,7 @@ A: Yes. Recycled polyester satin is available and works well for this block. Con
 
 ---
 
-## 41. Building a 5-Pocket Straight Jean: Fit, Denim Weight and Wash Decisions
+## 47. Building a 5-Pocket Straight Jean: Fit, Denim Weight and Wash Decisions
 
 URL: https://www.dnc-fashion.com/blog/five-pocket-straight-jean-development/
 Date: 2026-09-07 · Category: Category Guides · 3 min read
@@ -1967,7 +2317,7 @@ A: A proto sample is completed in 7 days once the denim is available, with the P
 
 ---
 
-## 42. Fleece Hoodie Development: GSM, Rib and Block Decisions
+## 48. Fleece Hoodie Development: GSM, Rib and Block Decisions
 
 URL: https://www.dnc-fashion.com/blog/fleece-hoodie-development-guide/
 Date: 2026-09-03 · Category: Category Guides · 3 min read
@@ -2011,7 +2361,7 @@ A: We aim to match from the same mill and dye lot. Where body and rib are made s
 
 ---
 
-## 43. Activewear Development: Recycled Nylon, Stretch and Flatlock Construction
+## 49. Activewear Development: Recycled Nylon, Stretch and Flatlock Construction
 
 URL: https://www.dnc-fashion.com/blog/activewear-development-recycled-nylon/
 Date: 2026-08-30 · Category: Category Guides · 3 min read
@@ -2055,7 +2405,7 @@ A: MOQ is 200 pieces per style and colour, with custom sizing and fabric options
 
 ---
 
-## 44. Swimwear Development: Lining, Elastic Recovery and Chlorine Resistance
+## 50. Swimwear Development: Lining, Elastic Recovery and Chlorine Resistance
 
 URL: https://www.dnc-fashion.com/blog/swimwear-development-guide/
 Date: 2026-08-26 · Category: Category Guides · 3 min read
@@ -2102,7 +2452,7 @@ A: Yes. The free AI drafting sheet includes a Halter One-Piece block in the swim
 
 ---
 
-## 45. Tailored Blazer Development: Canvas, Twill and the Fit Points That Matter
+## 51. Tailored Blazer Development: Canvas, Twill and the Fit Points That Matter
 
 URL: https://www.dnc-fashion.com/blog/tailored-blazer-development-guide/
 Date: 2026-08-22 · Category: Category Guides · 3 min read
@@ -2146,7 +2496,7 @@ A: We produce tailored jackets with the canvas and interlining specified in your
 
 ---
 
-## 46. Jersey T-Shirt Development: BCI Cotton, GSM and Neckline Stability
+## 52. Jersey T-Shirt Development: BCI Cotton, GSM and Neckline Stability
 
 URL: https://www.dnc-fashion.com/blog/jersey-t-shirt-development-guide/
 Date: 2026-08-18 · Category: Category Guides · 3 min read
@@ -2189,7 +2539,7 @@ A: Yes. Woven or printed neck labels, care labels, hangtags, screen prints, embr
 
 ---
 
-## 47. Pleated Woven Blouse Development: Yokes, Plackets and Button Choice
+## 53. Pleated Woven Blouse Development: Yokes, Plackets and Button Choice
 
 URL: https://www.dnc-fashion.com/blog/pleated-blouse-development-guide/
 Date: 2026-08-14 · Category: Category Guides · 3 min read
@@ -2235,7 +2585,7 @@ A: Yes. The free AI drafting sheet includes a Pleated Woven Blouse block with ad
 
 ---
 
-## 48. Fine-Gauge Knit Cardigan Development: Gauge, Yarn and Linking
+## 54. Fine-Gauge Knit Cardigan Development: Gauge, Yarn and Linking
 
 URL: https://www.dnc-fashion.com/blog/fine-gauge-knit-cardigan-development/
 Date: 2026-08-10 · Category: Category Guides · 3 min read
@@ -2282,7 +2632,7 @@ A: Yes. The free AI drafting sheet includes a Fine-Gauge Knit Cardigan block, wi
 
 ---
 
-## 49. A-Line Midi Skirt Development: Waistband, Zip and Lining Details
+## 55. A-Line Midi Skirt Development: Waistband, Zip and Lining Details
 
 URL: https://www.dnc-fashion.com/blog/a-line-midi-skirt-development/
 Date: 2026-08-06 · Category: Category Guides · 3 min read
@@ -2328,7 +2678,7 @@ A: Yes. The free AI drafting sheet includes an A-Line Midi Skirt block with size
 
 ---
 
-## 50. What Sets Your FOB Price: A Transparent Cost Breakdown
+## 56. What Sets Your FOB Price: A Transparent Cost Breakdown
 
 URL: https://www.dnc-fashion.com/blog/what-sets-fob-price/
 Date: 2026-08-02 · Category: Costing & MOQ · 3 min read
@@ -2381,7 +2731,7 @@ A: Common reasons are fabric price changes, final trim selection, added washing 
 
 ---
 
-## 51. MOQ 200 Explained: What It Means for Fabric, Dyeing and Trims
+## 57. MOQ 200 Explained: What It Means for Fabric, Dyeing and Trims
 
 URL: https://www.dnc-fashion.com/blog/moq-200-explained/
 Date: 2026-07-29 · Category: Costing & MOQ · 3 min read
@@ -2425,7 +2775,7 @@ A: Category mixing is possible, but each style has its own minimum. A multi-styl
 
 ---
 
-## 52. How to Order Fabric for MOQ 200: Mill Minimums, Cuts and Marker Planning
+## 58. How to Order Fabric for MOQ 200: Mill Minimums, Cuts and Marker Planning
 
 URL: https://www.dnc-fashion.com/blog/ordering-fabric-for-moq-200/
 Date: 2026-07-25 · Category: Costing & MOQ · 3 min read
@@ -2475,7 +2825,7 @@ A: We can source the fabric for you through our mill network, or cut fabric you 
 
 ---
 
-## 53. Factory-Direct Sourcing: Where Cost and Lead Time Actually Change
+## 59. Factory-Direct Sourcing: Where Cost and Lead Time Actually Change
 
 URL: https://www.dnc-fashion.com/blog/factory-direct-sourcing-cost-lead-time/
 Date: 2026-07-17 · Category: Costing & MOQ · 3 min read
@@ -2518,7 +2868,7 @@ A: Factory visits and client audits can be arranged with notice. We can also pro
 
 ---
 
-## 54. One-Stop Production: Combining Fabric, Trims, Labels and Packaging
+## 60. One-Stop Production: Combining Fabric, Trims, Labels and Packaging
 
 URL: https://www.dnc-fashion.com/blog/one-stop-production-service/
 Date: 2026-07-13 · Category: Costing & MOQ · 3 min read
@@ -2563,7 +2913,7 @@ A: MOQ is 200 pieces per style. Limited drops can be planned within that minimum
 
 ---
 
-## 55. Private Label Labels, Hangtags and Packaging: A Specification Checklist
+## 61. Private Label Labels, Hangtags and Packaging: A Specification Checklist
 
 URL: https://www.dnc-fashion.com/blog/private-label-packaging-checklist/
 Date: 2026-07-09 · Category: Costing & MOQ · 3 min read
@@ -2612,7 +2962,7 @@ A: The brand is responsible for the final product claim, but we help by matching
 
 ---
 
-## 56. AQL Inspection Explained: What a Final Random Inspection Actually Checks
+## 62. AQL Inspection Explained: What a Final Random Inspection Actually Checks
 
 URL: https://www.dnc-fashion.com/blog/aql-inspection-explained/
 Date: 2026-07-05 · Category: Quality & Logistics · 3 min read
@@ -2662,7 +3012,7 @@ A: Yes. We support third-party inspections from recognised agencies, and we can 
 
 ---
 
-## 57. Inline QC vs Final QC: Where Bulk Problems Are Actually Caught
+## 63. Inline QC vs Final QC: Where Bulk Problems Are Actually Caught
 
 URL: https://www.dnc-fashion.com/blog/inline-qc-vs-final-qc/
 Date: 2026-07-01 · Category: Quality & Logistics · 3 min read
@@ -2705,7 +3055,7 @@ A: Inspection records and reports are part of the production documentation and c
 
 ---
 
-## 58. Shipping and Incoterms for Apparel: EXW, FOB, CIF and DDP in Plain English
+## 64. Shipping and Incoterms for Apparel: EXW, FOB, CIF and DDP in Plain English
 
 URL: https://www.dnc-fashion.com/blog/incoterms-shipping-apparel/
 Date: 2026-06-23 · Category: Quality & Logistics · 3 min read
@@ -2758,7 +3108,7 @@ A: Yes. We can quote DAP or DDP to your destination and coordinate with your for
 
 ---
 
-## 59. Care Labels and Composition Claims: Getting the Wording Right in Every Market
+## 65. Care Labels and Composition Claims: Getting the Wording Right in Every Market
 
 URL: https://www.dnc-fashion.com/blog/care-labels-composition-claims/
 Date: 2026-06-19 · Category: Quality & Logistics · 3 min read
@@ -2802,7 +3152,7 @@ A: Many markets require this. For example, care and composition information must
 
 ---
 
-## 60. Golden Samples, PP Standards and Bulk Consistency
+## 66. Golden Samples, PP Standards and Bulk Consistency
 
 URL: https://www.dnc-fashion.com/blog/golden-sample-consistency/
 Date: 2026-06-15 · Category: Quality & Logistics · 3 min read
@@ -2846,7 +3196,7 @@ A: We reconstruct the standard from the approved spec, measurement sheet, fabric
 
 ---
 
-## 61. 8 Sampling Mistakes That Cause Reorder Problems Later
+## 67. 8 Sampling Mistakes That Cause Reorder Problems Later
 
 URL: https://www.dnc-fashion.com/blog/common-sampling-mistakes/
 Date: 2026-06-11 · Category: Quality & Logistics · 3 min read
@@ -2904,7 +3254,7 @@ A: Only if you already have a verified pattern in final fabric. Otherwise the PP
 
 ---
 
-## 62. How to Brief a Factory: Tech Pack Essentials That Save Two Weeks
+## 68. How to Brief a Factory: Tech Pack Essentials That Save Two Weeks
 
 URL: https://www.dnc-fashion.com/blog/how-to-brief-a-factory-tech-pack/
 Date: 2026-06-07 · Category: Quality & Logistics · 3 min read
