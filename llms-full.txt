@@ -62,7 +62,195 @@ D&c FASHION is a B2B apparel development and production atelier. 12+ years. Guan
 
 ---
 
-## 1. Private Label Clothing Manufacturer in China at MOQ 200: What to Expect
+## 1. Recycled Polyamide for Swimwear & Activewear: Specs & Safety
+
+URL: https://www.dnc-fashion.com/blog/recycled-polyamide-swim-active/
+Date: 2026-12-30 · Category: Materials & Certifications · 4 min read
+
+**Answer:** For swimwear and activewear, recycled polyamide (regenerated nylon) must be specified by stretch, recovery, chlorine resistance, lining and GSM. Confirm the recycled content and certificate scope, request yarn and fabric test data, then approve a lab dip and a sewn sample before bulk — because fit in stretch fabric changes with every construction detail.
+
+**Key takeaways:**
+- Recycled polyamide is recycled nylon — it is not recycled polyester.
+- Specify stretch, recovery and chlorine resistance for the end use.
+- Safety is shown by testing the finished fabric, such as OEKO-TEX Standard 100 for skin contact.
+- Lining and elastic choice affect fit and feel as much as the shell.
+- Test in a sewn sample, not just a swatch.
+
+### Recycled polyamide vs recycled polyester
+
+Recycled polyamide (often called regenerated nylon) is typically made from post-industrial or post-consumer waste through a chemical regeneration route. It dyes well, feels smooth and handles stretch recovery nicely, which makes it a strong choice for swimwear and high-movement activewear. Recycled polyester is usually cheaper and works well for compression and jersey, but the handfeel and chlorine behaviour differ.
+
+### The swimwear specification
+
+- Fabric weight and stretch: four-way stretch with tested recovery
+- Chlorine resistance: a performance target, not an assumption
+- Lining: matching stretch, opacity and handfeel
+- Elastic and rubber: width, modulus and resistance to heat and chlorine
+- Colour fastness to chlorinated water, perspiration and light
+
+### Why the sewn sample matters
+
+Stretch fabrics change fit with seam type, elastic tension and lining. A flatlock seam, a bound edge or an overlocked seam behave differently on the body. A swatch tells you how the fabric feels; a sewn sample tells you how the garment moves. That is why we approve the PP sample in final fabric before bulk, and why a pattern verified on woven fabric cannot simply be reused for stretch.
+
+### Recycled content and claims
+
+As with all recycled materials, request the recycled percentage, certification scope and transaction documents, and confirm care-label wording with your certification body before bulk printing. Regenerated polyamide from certified feedstock is a documented material, and the paperwork should travel with the order.
+
+### Is recycled polyamide safe to wear?
+
+Yes — once the finished fabric is tested for its end use. Recycled polyamide is cleaned and re-polymerised before spinning, so the fibre is the same nylon chemistry as virgin polyamide. What matters for skin contact is what happens after spinning: dyes and auxiliaries, residual chemicals, pH and colour fastness. For garments worn against the skin, ask for an OEKO-TEX Standard 100 or equivalent test report on the finished fabric; for swim, add colour fastness to chlorinated water and perspiration. Safety is confirmed by a test report on the cloth, not by the word recycled on the label.
+
+> Swim and active are performance garments first. The recycled claim is credible when the performance and safety data are solid.
+
+**FAQ:**
+Q: Is recycled polyamide safe to wear?
+A: Yes, when the finished fabric is tested for its end use. Ask for a skin-contact test report such as OEKO-TEX Standard 100 or equivalent, plus colour fastness to chlorinated water and perspiration for swim. The fibre is the same polyamide chemistry as virgin nylon; finishing and dyes decide skin safety.
+
+Q: Is recycled polyamide the same as recycled nylon?
+A: Yes. Polyamide is nylon. Regenerated nylon, recycled nylon and recycled polyamide all describe polyamide fibre made from pre- or post-consumer waste, usually through a chemical recycling route.
+
+Q: Can recycled polyamide be used for swimwear?
+A: Yes. Regenerated polyamide is widely used for swim and activewear. Confirm chlorine resistance, recovery and colour fastness for your specific fabric and end use.
+
+Q: Is recycled nylon more expensive than recycled polyester?
+A: Usually yes, often noticeably. The price difference is a factor in selecting the category and target retail for the style.
+
+---
+
+## 2. FOB Costing & Cost Breakdown: How to Set a Target FOB Price
+
+URL: https://www.dnc-fashion.com/blog/target-fob-price-guide/
+Date: 2026-12-30 · Category: Costing & MOQ · 4 min read
+
+**Answer:** FOB costing builds a garment price from the bottom up: fabric consumption, cut-and-sew make, trims, testing and factory margin, delivered cleared for export on board at the named port. A target FOB price is the number your retail margin can support. Test the two against each other before development begins — and change fabric, construction or quantity if they do not meet.
+
+**Key takeaways:**
+- FOB costing adds fabric, make, trims, testing and factory margin — nothing hidden.
+- Work back from your retail price to a target FOB.
+- Test the target against the cost breakdown before sampling.
+- Small fabric changes move the price more than labour negotiation.
+- Ask for the line breakdown, not just one number.
+
+### Start from retail
+
+A simple back-of-envelope: retail price × wholesale share (often around 40–50% for wholesale brands) gives a wholesale target, then subtract the brand's gross margin to get an FOB target. Every brand sets margins differently, so use your own numbers — the point is to know the ceiling before you design.
+
+### FOB costing: the five lines in a cost breakdown
+
+An accurate cost breakdown from an overseas supplier shows its working. Whether the quote is one page or five, a credible FOB costing contains five lines:
+
+- Fabric: price per metre × consumption per garment, including marker waste and shrinkage allowance
+- Make (CM): cutting, sewing, finishing, pressing and inline quality checks
+- Trims and packaging: buttons, zips, labels, hangtags, polybags and cartons
+- Testing and compliance: lab tests or certificates your market requires
+- Factory margin and overhead — the part that keeps a production line available next season
+
+When a line is missing, the price is a guess on one side and a risk on the other. A supplier who can show the breakdown is also the one who can tell you which line to move to reach your target.
+
+### Test the target against cost
+
+- Fabric: price per metre × consumption — the most common gap
+- Make: complexity of seams, lining, finishing and washes
+- Trims: buttons, zips, labels, packaging — small items add up
+- Testing and certification: real cost if required by your market
+
+### Where to adjust when the numbers do not meet
+
+If the target is below cost, the honest options are limited and clear: choose a lighter or wider fabric, simplify construction, reduce special finishes, increase quantity to improve material terms, or accept a lower margin. Negotiating labour alone rarely closes a gap created by fabric choice.
+
+### Why transparency helps
+
+When a factory shows you the line breakdown, you can trade off options: save on trims, keep the fabric. That is a better conversation than a single number and a vague promise. It also protects the factory from cutting corners to hit an unrealistic target — which shows up later as poor quality.
+
+> A target price is a question, not an instruction. The useful answer is which line can move, not whether we can 'try'.
+
+**FAQ:**
+Q: What is FOB costing?
+A: FOB costing is building up the price of a garment from its cost lines — fabric, make, trims, testing and factory margin — so that it covers delivery, cleared for export, on board at the named port. It shows what each element contributes instead of a single round number.
+
+Q: How do I get an accurate cost breakdown from an overseas supplier before placing an order?
+A: Send a sketch or reference, the fabric direction and your quantity, and ask for the costing split into fabric consumption, make, trims and testing, with the price per metre shown. A supplier who can break the price down this way can also tell you which line to change to reach your target.
+
+Q: Can you tell me the price before I have a sample?
+A: Yes — with a sketch, fabric choice and quantity, we can give an initial FOB range. A firm price follows the confirmed fabric, trims and construction on the PP sample.
+
+Q: What is the minimum quantity for the best price?
+A: Price steps depend on fabric mill minimums and sewing efficiency. We show quantity-based options in the quote so you can choose the right balance.
+
+---
+
+## 3. Garment Measurement Spec: Guidelines & Tolerances for Samples
+
+URL: https://www.dnc-fashion.com/blog/how-to-review-a-sample-measurement-sheet/
+Date: 2026-12-30 · Category: Quality & Logistics · 5 min read
+
+**Answer:** A garment measurement spec (or measurement guideline) lists every graded point — chest, waist, hip, shoulder, sleeve and length — with the tolerance allowed on each. Review a sample by measuring flat against that spec, comparing each result to its tolerance, and writing one instruction-style comment per out-of-tolerance point. Check fit on a model, but judge measurement on the table.
+
+**Key takeaways:**
+- Measure flat on a table, with the garment smoothed but not stretched.
+- A measurement guideline needs a base-size spec, grading increments, tolerances and a how-to-measure note for every point.
+- Compare results to your spec and tolerance, not to another sample.
+- Write comments as instructions, not opinions, and keep fit, measurement and fabric separate.
+
+### Measure correctly first
+
+Lay the garment flat on a smooth table, fasten buttons and zips, and smooth it without pulling. Measure chest or bust across at a stated point, waist at the narrowest region or specified point, hip at the fullest region, and lengths along the centre line. Measure both sides where the spec requires it. Note the size and the measurement positions on your sheet so the factory reads the same points you do.
+
+### What a garment measurement guideline should include
+
+A measurement guideline — also called a measurement spec or spec sheet — is what tells both sides where to measure, what the target is and how much variation is acceptable. Whether you work in centimetres or inches, it should contain the same six things:
+
+- A full size spec for one base size, usually half measurements taken flat, point by point
+- Grading increments that carry the base size up and down the range (for example US 4–16)
+- A tolerance for each point — tighter on structured points, wider on stretch or bias areas
+- A plain description of how to measure each point: across at underarm seam to seam, at the natural waist, centre back to hem
+- The measuring method: garment relaxed and flat, buttons fastened, tape not pulled tight
+- Who measures and when — proto, PP, TOP and after wash — so every result is compared like with like
+
+### Compare to spec and tolerance
+
+| Point | How to measure flat | Typical tolerance |
+| --- | --- | --- |
+| Chest / bust | Across at underarm, seam to seam | ±0.5 to ±1.0 cm |
+| Waist | Across the narrowest part or stated point | ±0.5 to ±1.0 cm |
+| Hip | Across at the fullest part | ±0.5 to ±1.0 cm |
+| Shoulder | Seam to seam across the back | ±0.3 to ±0.5 cm |
+| Sleeve / length | Centre line or seam to hem | ±0.5 to ±1.0 cm |
+
+Tolerances are agreed on your spec sheet. Do not reject a sample for a point that is inside tolerance, and do not accept a point that is outside tolerance because the fit feels right — note it and let the pattern maker decide.
+
+### Separate the comments
+
+- Fit: where the garment sits, how it moves and what you want changed on the body
+- Measurement: exact point, measured value, spec value and tolerance
+- Fabric / trim: shade, handfeel, buttons, finishing — separate from fit
+- Approve or reject each area clearly: fit approved, colour not yet approved, etc.
+
+### The five-minute comment template
+
+"Waist 36.5 cm vs spec 35.0 ± 0.5 cm — reduce waist 1.5 cm. Fit otherwise approved. Colour: lab dip B accepted. Sleeve length fine." A comment like this can be actioned in one round. A photo with an arrow and "seems long" cannot.
+
+> One clear sentence per issue beats ten photographs without direction.
+
+**FAQ:**
+Q: What is a garment measurement guideline?
+A: A garment measurement guideline — also called a measurement spec or spec sheet — is the document that lists the measurement points of a style for each size, how to measure each point, and the tolerance allowed. It is the reference a factory measures proto, PP and bulk against, so both sides read the same numbers.
+
+Q: What tolerance should a measurement spec allow?
+A: It depends on the point and the fabric. Structured points such as shoulder and neck width are usually held to ±0.3–0.5 cm, while chest, waist, hip and length typically allow ±0.5–1.0 cm. Stretch and bias styles need a wider band written on the spec.
+
+Q: Should I measure a sample after washing?
+A: Yes, where shrinkage matters. Measure before washing to check spec, then wash according to care instructions and measure again to confirm the garment holds its length.
+
+Q: What if fit is good but measurements are off?
+A: Flag both. Fit and measurements can disagree, for example when fabric stretches. The pattern maker can decide whether to change the block or the spec, but only if both are recorded.
+
+Q: How many points should a measurement sheet have?
+A: Cover every point that defines fit and length for that garment: width and length measures plus the construction points that vary with size. A simple tee may need 10–12 points; a lined jacket easily needs 25 or more.
+
+---
+
+## 4. Private Label Clothing Manufacturer in China at MOQ 200: What to Expect
 
 URL: https://www.dnc-fashion.com/blog/private-label-clothing-manufacturer-china-moq-200/
 Date: 2026-12-30 · Category: Costing & MOQ · 4 min read
@@ -121,7 +309,7 @@ A: Share a controlled tech pack, keep your trim and print artwork documented, an
 
 ---
 
-## 2. Low MOQ Dress Manufacturer in China: 200 Pieces, 7/14/21 Days
+## 5. Low MOQ Dress Manufacturer in China: 200 Pieces, 7/14/21 Days
 
 URL: https://www.dnc-fashion.com/blog/low-moq-dress-manufacturer-china/
 Date: 2026-12-30 · Category: Category Guides · 3 min read
@@ -172,7 +360,7 @@ A: Yes. Lining, zip type, hook-and-eye and finishing details are specified in th
 
 ---
 
-## 3. Small-Batch Hoodie Manufacturer: Heavyweight Fleece at 200 Pieces
+## 6. Small-Batch Hoodie Manufacturer: Heavyweight Fleece at 200 Pieces
 
 URL: https://www.dnc-fashion.com/blog/small-batch-hoodie-manufacturer/
 Date: 2026-12-30 · Category: Category Guides · 3 min read
@@ -217,7 +405,7 @@ A: Often yes, if they use the same colour and GSM — combining programs can imp
 
 ---
 
-## 4. Denim Manufacturer for Small Orders: 200-Piece Jeans Programs
+## 7. Denim Manufacturer for Small Orders: 200-Piece Jeans Programs
 
 URL: https://www.dnc-fashion.com/blog/denim-manufacturer-small-orders/
 Date: 2026-12-30 · Category: Category Guides · 3 min read
@@ -258,7 +446,7 @@ A: From a verified base block using your size curve and measurement tolerances, 
 
 ---
 
-## 5. Recycled Nylon Activewear Manufacturer at MOQ 200
+## 8. Recycled Nylon Activewear Manufacturer at MOQ 200
 
 URL: https://www.dnc-fashion.com/blog/activewear-manufacturer-recycled-nylon-moq-200/
 Date: 2026-12-30 · Category: Category Guides · 3 min read
@@ -292,7 +480,7 @@ A: Flatlock, coverstitch, overlock and bonded options are selected according to 
 
 ---
 
-## 6. Private Label Swimwear Manufacturer for Emerging Brands
+## 9. Private Label Swimwear Manufacturer for Emerging Brands
 
 URL: https://www.dnc-fashion.com/blog/swimwear-manufacturer-private-label-small-batch/
 Date: 2026-12-30 · Category: Category Guides · 3 min read
@@ -332,7 +520,7 @@ A: 14 days on an approved block and locked fabric/trim specification.
 
 ---
 
-## 7. Clothing Manufacturer for Startups: 12 Questions to Ask Before You Order
+## 10. Clothing Manufacturer for Startups: 12 Questions to Ask Before You Order
 
 URL: https://www.dnc-fashion.com/blog/clothing-manufacturer-for-startups-checklist/
 Date: 2026-12-30 · Category: Production & Lead Times · 3 min read
@@ -379,7 +567,7 @@ A: Start with a clear sketch, measurement target, fabric idea and size curve. A 
 
 ---
 
-## 8. How to Start a Clothing Line with 200 Pieces per Style
+## 11. How to Start a Clothing Line with 200 Pieces per Style
 
 URL: https://www.dnc-fashion.com/blog/how-to-start-a-clothing-line-with-200-pieces/
 Date: 2026-12-30 · Category: Costing & MOQ · 3 min read
@@ -429,7 +617,7 @@ A: Not for the proto. Final woven labels, care labels and hangtags are specified
 
 ---
 
-## 9. China vs Vietnam for Small-Order Apparel Production: A Buyer's Comparison
+## 12. China vs Vietnam for Small-Order Apparel Production: A Buyer's Comparison
 
 URL: https://www.dnc-fashion.com/blog/china-vs-vietnam-clothing-manufacturer-small-orders/
 Date: 2026-12-30 · Category: Costing & MOQ · 3 min read
@@ -469,7 +657,7 @@ A: Stock or already-approved fabric can simplify sourcing, but the 200 pcs/style
 
 ---
 
-## 10. Sustainable Small-Batch Clothing Manufacturing: What Documents Actually Prove
+## 13. Sustainable Small-Batch Clothing Manufacturing: What Documents Actually Prove
 
 URL: https://www.dnc-fashion.com/blog/sustainable-clothing-manufacturer-small-batch/
 Date: 2026-12-30 · Category: Materials & Certifications · 3 min read
@@ -509,7 +697,7 @@ A: Both verify recycled content chain of custody; GRS also covers broader enviro
 
 ---
 
-## 11. Apparel FOB Cost Breakdown: The 5 Lines Every Quote Should Show
+## 14. Apparel FOB Cost Breakdown: The 5 Lines Every Quote Should Show
 
 URL: https://www.dnc-fashion.com/blog/apparel-production-cost-breakdown-template/
 Date: 2026-12-30 · Category: Costing & MOQ · 3 min read
@@ -549,7 +737,7 @@ A: Usually by simplifying trims, consolidating fabric across styles/colours, or 
 
 ---
 
-## 12. One-Stop Apparel Production: Pattern, Fabric, Trims, Sewing and QC Under One Roof
+## 15. One-Stop Apparel Production: Pattern, Fabric, Trims, Sewing and QC Under One Roof
 
 URL: https://www.dnc-fashion.com/blog/one-stop-apparel-manufacturer-from-pattern-to-bulk/
 Date: 2026-12-30 · Category: Production & Lead Times · 3 min read
@@ -590,7 +778,7 @@ A: Your approved block, grading, fabric spec, trim card and golden sample stay o
 
 ---
 
-## 13. 7, 14, 21: How a Fashion Collection Actually Gets Made
+## 16. 7, 14, 21: How a Fashion Collection Actually Gets Made
 
 URL: https://www.dnc-fashion.com/blog/7-14-21-fashion-production-timeline/
 Date: 2026-12-18 · Category: Production & Lead Times · 4 min read
@@ -647,7 +835,7 @@ A: Some preparation runs in parallel — trims, labels and packaging can be orde
 
 ---
 
-## 14. 14-Day Repeat Orders: How Approved Blocks Make Reorders Predictable
+## 17. 14-Day Repeat Orders: How Approved Blocks Make Reorders Predictable
 
 URL: https://www.dnc-fashion.com/blog/14-day-repeat-orders/
 Date: 2026-12-15 · Category: Production & Lead Times · 3 min read
@@ -693,7 +881,7 @@ A: We propose a matched alternative and send a lab dip and swatch for your appro
 
 ---
 
-## 15. What Happens in the 7 Days Before Your Proto Sample Arrives
+## 18. What Happens in the 7 Days Before Your Proto Sample Arrives
 
 URL: https://www.dnc-fashion.com/blog/sampling-timeline-7-days/
 Date: 2026-12-11 · Category: Production & Lead Times · 3 min read
@@ -736,7 +924,7 @@ A: Yes, if the fabric is in stock or arrives within the first two days. Otherwis
 
 ---
 
-## 16. Proto, PP (Approval) and TOP Samples: What Each One Approves
+## 19. Proto, PP (Approval) and TOP Samples: What Each One Approves
 
 URL: https://www.dnc-fashion.com/blog/proto-vs-vo-vs-pp-sample/
 Date: 2026-12-08 · Category: Production & Lead Times · 3 min read
@@ -780,7 +968,7 @@ A: Yes. Written approval with any minor comments is sufficient. We confirm the c
 
 ---
 
-## 17. The 21-Day Bulk Production Critical Path, Step by Step
+## 20. The 21-Day Bulk Production Critical Path, Step by Step
 
 URL: https://www.dnc-fashion.com/blog/21-day-bulk-production-critical-path/
 Date: 2026-12-04 · Category: Production & Lead Times · 3 min read
@@ -823,7 +1011,7 @@ A: No. Cutting before approval puts the whole order at risk. If timing is critic
 
 ---
 
-## 18. Building a Season Calendar Around Sampling and Bulk Windows
+## 21. Building a Season Calendar Around Sampling and Bulk Windows
 
 URL: https://www.dnc-fashion.com/blog/seasonal-calendar-sampling-bulk/
 Date: 2026-11-30 · Category: Production & Lead Times · 3 min read
@@ -873,7 +1061,7 @@ A: Air freight shortens transit, not production. It is useful for late fabric or
 
 ---
 
-## 19. Rush Orders vs Repeat Orders: When Fast Turnaround Is Realistic
+## 22. Rush Orders vs Repeat Orders: When Fast Turnaround Is Realistic
 
 URL: https://www.dnc-fashion.com/blog/rush-orders-vs-repeat-orders/
 Date: 2026-11-26 · Category: Production & Lead Times · 3 min read
@@ -917,7 +1105,7 @@ A: Where a rush request needs overtime, air freight or special fabric handling, 
 
 ---
 
-## 20. From Base Block to Bulk: Why Pattern Verification Matters
+## 23. From Base Block to Bulk: Why Pattern Verification Matters
 
 URL: https://www.dnc-fashion.com/blog/from-base-block-to-bulk/
 Date: 2026-11-22 · Category: Pattern & Fit · 3 min read
@@ -960,7 +1148,7 @@ A: Wearing ease is the minimum room needed to move and breathe; design ease is t
 
 ---
 
-## 21. What Is a Base Block? The Master Pattern Behind Every Style
+## 24. What Is a Base Block? The Master Pattern Behind Every Style
 
 URL: https://www.dnc-fashion.com/blog/what-is-a-base-block/
 Date: 2026-11-18 · Category: Pattern & Fit · 3 min read
@@ -1003,7 +1191,7 @@ A: Your style patterns, tech packs and approved samples are your development. We
 
 ---
 
-## 22. The Free AI Pattern Draft: What It Is, What It Is Not, and How to Use It
+## 25. The Free AI Pattern Draft: What It Is, What It Is Not, and How to Use It
 
 URL: https://www.dnc-fashion.com/blog/free-ai-pattern-draft-explained/
 Date: 2026-11-14 · Category: Pattern & Fit · 3 min read
@@ -1046,7 +1234,7 @@ A: The draft is a starting point for development, not a graded production patter
 
 ---
 
-## 23. How to Read a Pattern Spec: Half-Measurements, Ease and Seam Allowance
+## 26. How to Read a Pattern Spec: Half-Measurements, Ease and Seam Allowance
 
 URL: https://www.dnc-fashion.com/blog/how-to-read-a-pattern-spec/
 Date: 2026-11-10 · Category: Pattern & Fit · 3 min read
@@ -1093,7 +1281,7 @@ A: For woven garments, ±0.5 to ±1.0 cm on most points is practical; knits can 
 
 ---
 
-## 24. Fit Adjustments 101: Bust, Waist, Hip and Shoulder Changes Before Sampling
+## 27. Fit Adjustments 101: Bust, Waist, Hip and Shoulder Changes Before Sampling
 
 URL: https://www.dnc-fashion.com/blog/fit-adjustments-before-sampling/
 Date: 2026-11-06 · Category: Pattern & Fit · 3 min read
@@ -1136,7 +1324,7 @@ A: Yes — the proto exists to test fit. Fit comments are applied before the PP 
 
 ---
 
-## 25. Seam Allowance Explained: How 0.6, 1.0, 1.5 and 2.0 cm Change Fit and Cost
+## 28. Seam Allowance Explained: How 0.6, 1.0, 1.5 and 2.0 cm Change Fit and Cost
 
 URL: https://www.dnc-fashion.com/blog/seam-allowance-guide/
 Date: 2026-11-02 · Category: Pattern & Fit · 3 min read
@@ -1182,7 +1370,7 @@ A: Yes. The free AI pattern sheet offers four seam allowance settings from 0.6 c
 
 ---
 
-## 26. Grading from US 4 to US 16 Without Losing the Fit
+## 29. Grading from US 4 to US 16 Without Losing the Fit
 
 URL: https://www.dnc-fashion.com/blog/grading-us-4-to-us-16/
 Date: 2026-10-29 · Category: Pattern & Fit · 3 min read
@@ -1225,7 +1413,7 @@ A: Yes, with adapted rules. Extended ranges need different proportions, not just
 
 ---
 
-## 27. AI Pattern Drafting vs Traditional Pattern Making: Where Each One Fits
+## 30. AI Pattern Drafting vs Traditional Pattern Making: Where Each One Fits
 
 URL: https://www.dnc-fashion.com/blog/ai-vs-traditional-pattern-making/
 Date: 2026-10-25 · Category: Pattern & Fit · 3 min read
@@ -1269,7 +1457,7 @@ A: It changes what they spend time on — less repetitive drafting, more verific
 
 ---
 
-## 28. A 12-Point Pattern Verification Checklist Before You Cut Fabric
+## 31. A 12-Point Pattern Verification Checklist Before You Cut Fabric
 
 URL: https://www.dnc-fashion.com/blog/pattern-verification-checklist/
 Date: 2026-10-21 · Category: Pattern & Fit · 3 min read
@@ -1322,7 +1510,7 @@ A: Mismatched seam lengths — typically an armhole, collar or waistband that do
 
 ---
 
-## 29. Sourcing Fabric for Global Brands: GOTS, RPET, BCI and Beyond
+## 32. Sourcing Fabric for Global Brands: GOTS, RPET, BCI and Beyond
 
 URL: https://www.dnc-fashion.com/blog/sourcing-fabric-for-global-brands/
 Date: 2026-10-17 · Category: Materials & Certifications · 3 min read
@@ -1372,7 +1560,7 @@ A: Certification documents are issued by accredited certification bodies through
 
 ---
 
-## 30. GOTS vs GRS vs RCS vs BCI: Which Certification Applies to Your Fabric?
+## 33. GOTS vs GRS vs RCS vs BCI: Which Certification Applies to Your Fabric?
 
 URL: https://www.dnc-fashion.com/blog/gots-vs-grs-vs-rcs-vs-bci/
 Date: 2026-10-13 · Category: Materials & Certifications · 3 min read
@@ -1416,7 +1604,7 @@ A: A blended product may contain certified organic and certified recycled fibres
 
 ---
 
-## 31. rPET Fabric: The Specs to Confirm Before You Commit to Bulk
+## 34. rPET Fabric: The Specs to Confirm Before You Commit to Bulk
 
 URL: https://www.dnc-fashion.com/blog/rpet-fabric-specification-guide/
 Date: 2026-10-09 · Category: Materials & Certifications · 3 min read
@@ -1462,51 +1650,7 @@ A: Often it carries a modest premium and sometimes longer lead times due to cert
 
 ---
 
-## 32. Recycled Polyamide and Recycled Nylon for Swimwear and Activewear
-
-URL: https://www.dnc-fashion.com/blog/recycled-polyamide-swim-active/
-Date: 2026-10-05 · Category: Materials & Certifications · 3 min read
-
-**Answer:** For swimwear and activewear, recycled polyamide and recycled nylon must be specified by stretch, recovery, chlorine resistance, lining and GSM. Confirm the recycled content and certificate scope, request yarn and fabric test data, and always approve a lab dip plus a sewn sample before bulk — because fit in stretch fabric changes with every construction detail.
-
-**Key takeaways:**
-- Recycled nylon/polyamide is not the same as recycled polyester.
-- Specify stretch, recovery and chlorine resistance for the end use.
-- Lining and elastic choice affect fit and feel as much as the shell.
-- Test in a sewn sample, not just a swatch.
-
-### Recycled polyamide vs recycled polyester
-
-Recycled polyamide (often called regenerated nylon) is typically made from post-industrial or post-consumer waste through a chemical regeneration route. It dyes well, feels smooth and handles stretch recovery nicely, which makes it a strong choice for swimwear and high-movement activewear. Recycled polyester is usually cheaper and works well for compression and jersey, but the handfeel and chlorine behaviour differ.
-
-### The swimwear specification
-
-- Fabric weight and stretch: four-way stretch with tested recovery
-- Chlorine resistance: a performance target, not an assumption
-- Lining: matching stretch, opacity and handfeel
-- Elastic and rubber: width, modulus and resistance to heat and chlorine
-- Colour fastness to chlorinated water, perspiration and light
-
-### Why the sewn sample matters
-
-Stretch fabrics change fit with seam type, elastic tension and lining. A flatlock seam, a bound edge or an overlocked seam behave differently on the body. A swatch tells you how the fabric feels; a sewn sample tells you how the garment moves. That is why we approve the PP sample in final fabric before bulk, and why a pattern verified on woven fabric cannot simply be reused for stretch.
-
-### Recycled content and claims
-
-As with all recycled materials, request the recycled percentage, certification scope and transaction documents, and confirm care-label wording with your certification body before bulk printing. Regenerated polyamide from certified feedstock is a documented material, and the paperwork should travel with the order.
-
-> Swim and active are performance garments first. The recycled claim is credible when the performance data is solid.
-
-**FAQ:**
-Q: Can recycled polyamide be used for swimwear?
-A: Yes. Regenerated polyamide is widely used for swim and activewear. Confirm chlorine resistance, recovery and colour fastness for your specific fabric and end use.
-
-Q: Is recycled nylon more expensive than recycled polyester?
-A: Usually yes, often noticeably. The price difference is a factor in selecting the category and target retail for the style.
-
----
-
-## 33. Lyocell, TENCEL and REFIBRA: What These Material Names Mean for Quality and Claims
+## 35. Lyocell, TENCEL and REFIBRA: What These Material Names Mean for Quality and Claims
 
 URL: https://www.dnc-fashion.com/blog/lyocell-tencel-refibra-guide/
 Date: 2026-10-01 · Category: Materials & Certifications · 3 min read
@@ -1549,7 +1693,7 @@ A: REFIBRA lyocell contains recycled cotton content, but claims must follow the 
 
 ---
 
-## 34. How to Read a Fabric Composition Sheet and Test Report
+## 36. How to Read a Fabric Composition Sheet and Test Report
 
 URL: https://www.dnc-fashion.com/blog/how-to-read-composition-and-test-reports/
 Date: 2026-09-27 · Category: Materials & Certifications · 3 min read
@@ -1599,7 +1743,7 @@ A: Grams per square metre — the standard measure of fabric weight. It determin
 
 ---
 
-## 35. Lab Dips, Shrinkage and Colour Fastness: The Pre-Production Tests That Matter
+## 37. Lab Dips, Shrinkage and Colour Fastness: The Pre-Production Tests That Matter
 
 URL: https://www.dnc-fashion.com/blog/lab-dips-shrinkage-colour-fastness/
 Date: 2026-09-23 · Category: Materials & Certifications · 3 min read
@@ -1642,7 +1786,7 @@ A: Yes. If the fabric is expected to shrink after finishing or a home wash, the 
 
 ---
 
-## 36. Ozone Wash and Laser Finishing: Low-Water Denim Without Losing Character
+## 38. Ozone Wash and Laser Finishing: Low-Water Denim Without Losing Character
 
 URL: https://www.dnc-fashion.com/blog/ozone-wash-laser-low-water-denim/
 Date: 2026-09-19 · Category: Materials & Certifications · 3 min read
@@ -1685,7 +1829,7 @@ A: It replaces much of the repetitive fading and whiskering, but some hand-finis
 
 ---
 
-## 37. Deadstock and Surplus Mill Rolls: Turning Leftover Fabric Into a Sellable Capsule
+## 39. Deadstock and Surplus Mill Rolls: Turning Leftover Fabric Into a Sellable Capsule
 
 URL: https://www.dnc-fashion.com/blog/deadstock-fabric-reactivation-capsule/
 Date: 2026-09-15 · Category: Materials & Certifications · 3 min read
@@ -1730,7 +1874,7 @@ A: It depends on the lot. Many capsules start at MOQ 200 per style where the yar
 
 ---
 
-## 38. Satin Bias-Cut Slip Dress Development: Pattern, Fabric and Sample Notes
+## 40. Satin Bias-Cut Slip Dress Development: Pattern, Fabric and Sample Notes
 
 URL: https://www.dnc-fashion.com/blog/bias-cut-satin-dress-development/
 Date: 2026-09-11 · Category: Category Guides · 3 min read
@@ -1779,7 +1923,7 @@ A: Yes. Recycled polyester satin is available and works well for this block. Con
 
 ---
 
-## 39. Building a 5-Pocket Straight Jean: Fit, Denim Weight and Wash Decisions
+## 41. Building a 5-Pocket Straight Jean: Fit, Denim Weight and Wash Decisions
 
 URL: https://www.dnc-fashion.com/blog/five-pocket-straight-jean-development/
 Date: 2026-09-07 · Category: Category Guides · 3 min read
@@ -1823,7 +1967,7 @@ A: A proto sample is completed in 7 days once the denim is available, with the P
 
 ---
 
-## 40. Fleece Hoodie Development: GSM, Rib and Block Decisions
+## 42. Fleece Hoodie Development: GSM, Rib and Block Decisions
 
 URL: https://www.dnc-fashion.com/blog/fleece-hoodie-development-guide/
 Date: 2026-09-03 · Category: Category Guides · 3 min read
@@ -1867,7 +2011,7 @@ A: We aim to match from the same mill and dye lot. Where body and rib are made s
 
 ---
 
-## 41. Activewear Development: Recycled Nylon, Stretch and Flatlock Construction
+## 43. Activewear Development: Recycled Nylon, Stretch and Flatlock Construction
 
 URL: https://www.dnc-fashion.com/blog/activewear-development-recycled-nylon/
 Date: 2026-08-30 · Category: Category Guides · 3 min read
@@ -1911,7 +2055,7 @@ A: MOQ is 200 pieces per style and colour, with custom sizing and fabric options
 
 ---
 
-## 42. Swimwear Development: Lining, Elastic Recovery and Chlorine Resistance
+## 44. Swimwear Development: Lining, Elastic Recovery and Chlorine Resistance
 
 URL: https://www.dnc-fashion.com/blog/swimwear-development-guide/
 Date: 2026-08-26 · Category: Category Guides · 3 min read
@@ -1958,7 +2102,7 @@ A: Yes. The free AI drafting sheet includes a Halter One-Piece block in the swim
 
 ---
 
-## 43. Tailored Blazer Development: Canvas, Twill and the Fit Points That Matter
+## 45. Tailored Blazer Development: Canvas, Twill and the Fit Points That Matter
 
 URL: https://www.dnc-fashion.com/blog/tailored-blazer-development-guide/
 Date: 2026-08-22 · Category: Category Guides · 3 min read
@@ -2002,7 +2146,7 @@ A: We produce tailored jackets with the canvas and interlining specified in your
 
 ---
 
-## 44. Jersey T-Shirt Development: BCI Cotton, GSM and Neckline Stability
+## 46. Jersey T-Shirt Development: BCI Cotton, GSM and Neckline Stability
 
 URL: https://www.dnc-fashion.com/blog/jersey-t-shirt-development-guide/
 Date: 2026-08-18 · Category: Category Guides · 3 min read
@@ -2045,7 +2189,7 @@ A: Yes. Woven or printed neck labels, care labels, hangtags, screen prints, embr
 
 ---
 
-## 45. Pleated Woven Blouse Development: Yokes, Plackets and Button Choice
+## 47. Pleated Woven Blouse Development: Yokes, Plackets and Button Choice
 
 URL: https://www.dnc-fashion.com/blog/pleated-blouse-development-guide/
 Date: 2026-08-14 · Category: Category Guides · 3 min read
@@ -2091,7 +2235,7 @@ A: Yes. The free AI drafting sheet includes a Pleated Woven Blouse block with ad
 
 ---
 
-## 46. Fine-Gauge Knit Cardigan Development: Gauge, Yarn and Linking
+## 48. Fine-Gauge Knit Cardigan Development: Gauge, Yarn and Linking
 
 URL: https://www.dnc-fashion.com/blog/fine-gauge-knit-cardigan-development/
 Date: 2026-08-10 · Category: Category Guides · 3 min read
@@ -2138,7 +2282,7 @@ A: Yes. The free AI drafting sheet includes a Fine-Gauge Knit Cardigan block, wi
 
 ---
 
-## 47. A-Line Midi Skirt Development: Waistband, Zip and Lining Details
+## 49. A-Line Midi Skirt Development: Waistband, Zip and Lining Details
 
 URL: https://www.dnc-fashion.com/blog/a-line-midi-skirt-development/
 Date: 2026-08-06 · Category: Category Guides · 3 min read
@@ -2184,7 +2328,7 @@ A: Yes. The free AI drafting sheet includes an A-Line Midi Skirt block with size
 
 ---
 
-## 48. What Sets Your FOB Price: A Transparent Cost Breakdown
+## 50. What Sets Your FOB Price: A Transparent Cost Breakdown
 
 URL: https://www.dnc-fashion.com/blog/what-sets-fob-price/
 Date: 2026-08-02 · Category: Costing & MOQ · 3 min read
@@ -2237,7 +2381,7 @@ A: Common reasons are fabric price changes, final trim selection, added washing 
 
 ---
 
-## 49. MOQ 200 Explained: What It Means for Fabric, Dyeing and Trims
+## 51. MOQ 200 Explained: What It Means for Fabric, Dyeing and Trims
 
 URL: https://www.dnc-fashion.com/blog/moq-200-explained/
 Date: 2026-07-29 · Category: Costing & MOQ · 3 min read
@@ -2281,7 +2425,7 @@ A: Category mixing is possible, but each style has its own minimum. A multi-styl
 
 ---
 
-## 50. How to Order Fabric for MOQ 200: Mill Minimums, Cuts and Marker Planning
+## 52. How to Order Fabric for MOQ 200: Mill Minimums, Cuts and Marker Planning
 
 URL: https://www.dnc-fashion.com/blog/ordering-fabric-for-moq-200/
 Date: 2026-07-25 · Category: Costing & MOQ · 3 min read
@@ -2331,50 +2475,7 @@ A: We can source the fabric for you through our mill network, or cut fabric you 
 
 ---
 
-## 51. Target FOB Price vs Real Cost: A Buyer's Back-of-the-Envelope Guide
-
-URL: https://www.dnc-fashion.com/blog/target-fob-price-guide/
-Date: 2026-07-21 · Category: Costing & MOQ · 3 min read
-
-**Answer:** A target FOB price is the price your retail margin can support. Check it early against three drivers: fabric cost per garment, make complexity and trims. If the target is below the sum of realistic costs, change the fabric, simplify construction or lower the target margin — before development begins.
-
-**Key takeaways:**
-- Work back from your retail price to a target FOB.
-- Test target against fabric, make and trims before sampling.
-- Small fabric changes move the price more than labour negotiation.
-- Transparent breakdowns make the trade-off visible.
-
-### Start from retail
-
-A simple back-of-envelope: retail price × wholesale share (often around 40–50% for wholesale brands) gives a wholesale target, then subtract the brand's gross margin to get an FOB target. Every brand sets margins differently, so use your own numbers — the point is to know the ceiling before you design.
-
-### Test the target against cost
-
-- Fabric: price per metre × consumption — the most common gap
-- Make: complexity of seams, lining, finishing and washes
-- Trims: buttons, zips, labels, packaging — small items add up
-- Testing and certification: real cost if required by your market
-
-### Where to adjust when the numbers do not meet
-
-If the target is below cost, the honest options are limited and clear: choose a lighter or wider fabric, simplify construction, reduce special finishes, increase quantity to improve material terms, or accept a lower margin. Negotiating labour alone rarely closes a gap created by fabric choice.
-
-### Why transparency helps
-
-When a factory shows you the line breakdown, you can trade off options: save on trims, keep the fabric. That is a better conversation than a single number and a vague promise. It also protects the factory from cutting corners to hit an unrealistic target — which shows up later as poor quality.
-
-> A target price is a question, not an instruction. The useful answer is which line can move, not whether we can 'try'.
-
-**FAQ:**
-Q: Can you tell me the price before I have a sample?
-A: Yes — with a sketch, fabric choice and quantity, we can give an initial FOB range. A firm price follows the confirmed fabric, trims and construction on the PP sample.
-
-Q: What is the minimum quantity for the best price?
-A: Price steps depend on fabric mill minimums and sewing efficiency. We show quantity-based options in the quote so you can choose the right balance.
-
----
-
-## 52. Factory-Direct Sourcing: Where Cost and Lead Time Actually Change
+## 53. Factory-Direct Sourcing: Where Cost and Lead Time Actually Change
 
 URL: https://www.dnc-fashion.com/blog/factory-direct-sourcing-cost-lead-time/
 Date: 2026-07-17 · Category: Costing & MOQ · 3 min read
@@ -2417,7 +2518,7 @@ A: Factory visits and client audits can be arranged with notice. We can also pro
 
 ---
 
-## 53. One-Stop Production: Combining Fabric, Trims, Labels and Packaging
+## 54. One-Stop Production: Combining Fabric, Trims, Labels and Packaging
 
 URL: https://www.dnc-fashion.com/blog/one-stop-production-service/
 Date: 2026-07-13 · Category: Costing & MOQ · 3 min read
@@ -2462,7 +2563,7 @@ A: MOQ is 200 pieces per style. Limited drops can be planned within that minimum
 
 ---
 
-## 54. Private Label Labels, Hangtags and Packaging: A Specification Checklist
+## 55. Private Label Labels, Hangtags and Packaging: A Specification Checklist
 
 URL: https://www.dnc-fashion.com/blog/private-label-packaging-checklist/
 Date: 2026-07-09 · Category: Costing & MOQ · 3 min read
@@ -2511,7 +2612,7 @@ A: The brand is responsible for the final product claim, but we help by matching
 
 ---
 
-## 55. AQL Inspection Explained: What a Final Random Inspection Actually Checks
+## 56. AQL Inspection Explained: What a Final Random Inspection Actually Checks
 
 URL: https://www.dnc-fashion.com/blog/aql-inspection-explained/
 Date: 2026-07-05 · Category: Quality & Logistics · 3 min read
@@ -2561,7 +2662,7 @@ A: Yes. We support third-party inspections from recognised agencies, and we can 
 
 ---
 
-## 56. Inline QC vs Final QC: Where Bulk Problems Are Actually Caught
+## 57. Inline QC vs Final QC: Where Bulk Problems Are Actually Caught
 
 URL: https://www.dnc-fashion.com/blog/inline-qc-vs-final-qc/
 Date: 2026-07-01 · Category: Quality & Logistics · 3 min read
@@ -2601,57 +2702,6 @@ A: Inline QC checks agreed operations and spot-checks during production; final i
 
 Q: Can QC records be shared with us?
 A: Inspection records and reports are part of the production documentation and can be shared with clients and their inspection agencies.
-
----
-
-## 57. Measurement Sheets and Tolerances: How to Review a Sample Correctly
-
-URL: https://www.dnc-fashion.com/blog/how-to-review-a-sample-measurement-sheet/
-Date: 2026-06-27 · Category: Quality & Logistics · 3 min read
-
-**Answer:** Review a sample by measuring key points flat against your spec, comparing each result to the tolerance you set, and writing one clear comment per out-of-tolerance point. Check fit on a model, but judge measurement on the table. Separate fit, measurement and fabric comments so each can be actioned.
-
-**Key takeaways:**
-- Measure flat on a table, with the garment smoothed but not stretched.
-- Compare results to your spec and tolerance, not to another sample.
-- Write comments as instructions, not opinions.
-- Separate fit, measurement and fabric comments so each is actionable.
-
-### Measure correctly first
-
-Lay the garment flat on a smooth table, fasten buttons and zips, and smooth it without pulling. Measure chest or bust across at a stated point, waist at the narrowest region or specified point, hip at the fullest region, and lengths along the centre line. Measure both sides where the spec requires it. Note the size and the measurement positions on your sheet so the factory reads the same points you do.
-
-### Compare to spec and tolerance
-
-| Point | How to measure flat | Typical tolerance |
-| --- | --- | --- |
-| Chest / bust | Across at underarm, seam to seam | ±0.5 to ±1.0 cm |
-| Waist | Across the narrowest part or stated point | ±0.5 to ±1.0 cm |
-| Hip | Across at the fullest part | ±0.5 to ±1.0 cm |
-| Shoulder | Seam to seam across the back | ±0.3 to ±0.5 cm |
-| Sleeve / length | Centre line or seam to hem | ±0.5 to ±1.0 cm |
-
-Tolerances are agreed on your spec sheet. Do not reject a sample for a point that is inside tolerance, and do not accept a point that is outside tolerance because the fit feels right — note it and let the pattern maker decide.
-
-### Separate the comments
-
-- Fit: where the garment sits, how it moves and what you want changed on the body
-- Measurement: exact point, measured value, spec value and tolerance
-- Fabric / trim: shade, handfeel, buttons, finishing — separate from fit
-- Approve or reject each area clearly: fit approved, colour not yet approved, etc.
-
-### The five-minute comment template
-
-"Waist 36.5 cm vs spec 35.0 ± 0.5 cm — reduce waist 1.5 cm. Fit otherwise approved. Colour: lab dip B accepted. Sleeve length fine." A comment like this can be actioned in one round. A photo with an arrow and "seems long" cannot.
-
-> One clear sentence per issue beats ten photographs without direction.
-
-**FAQ:**
-Q: Should I measure a sample after washing?
-A: Yes, where shrinkage matters. Measure before washing to check spec, then wash according to care instructions and measure again to confirm the garment holds its length.
-
-Q: What if fit is good but measurements are off?
-A: Flag both. Fit and measurements can disagree, for example when fabric stretches. The pattern maker can decide whether to change the block or the spec, but only if both are recorded.
 
 ---
 
