@@ -20,7 +20,7 @@
 - [Compliance, Testing & Documentation](https://www.dnc-fashion.com/compliance/): Social compliance audits, third-party testing, inline QC, AQL inspection and current documents on request.
 - [Capabilities & Services](https://www.dnc-fashion.com/services/): Fifteen commercial capabilities, each with scope, lead times, specifications and FAQ.
 - [Collections — Eight House Blocks](https://www.dnc-fashion.com/collections/): Category pages with fabric specifications, construction, QC and production timelines.
-- [The Journal — 68 guides](https://www.dnc-fashion.com/blog/): Answer-first guides for apparel buyers.
+- [The Journal — 69 guides](https://www.dnc-fashion.com/blog/): Answer-first guides for apparel buyers.
 - [Circular Materials](https://www.dnc-fashion.com/#circular): Recycled material programs and chain of custody.
 - [Contact](https://www.dnc-fashion.com/#contact): Inquiry form; replies within 24 hours.
 
@@ -173,6 +173,7 @@ A: Yes. A verified base block, complete measurement sheet with tolerances, fabri
 
 ### Quality & Logistics
 
+- [Sea Freight vs Air Freight for Apparel from China: Transit, Cost and Planning](https://www.dnc-fashion.com/blog/sea-vs-air-freight-apparel-china/): Sea freight is cheaper per piece for bulk apparel but adds weeks of transit; air freight costs more and lands in days. At MOQ 200 pieces per style, the choice is decided by your in-store date and cash cycle: plan production to the handover date (proto 7 days, PP 14, bulk 21, repeats 14), then add the transit window of the mode you choose.
 - [Garment Measurement Spec: Guidelines & Tolerances for Samples](https://www.dnc-fashion.com/blog/how-to-review-a-sample-measurement-sheet/): A garment measurement spec (or measurement guideline) lists every graded point — chest, waist, hip, shoulder, sleeve and length — with the tolerance allowed on each. Review a sample by measuring flat against that spec, comparing each result to its tolerance, and writing one instruction-style comment per out-of-tolerance point. Check fit on a model, but judge measurement on the table.
 - [AQL Inspection Explained: What a Final Random Inspection Actually Checks](https://www.dnc-fashion.com/blog/aql-inspection-explained/): AQL (Acceptable Quality Limit) inspection checks a random sample from a finished lot against defined criteria: workmanship defects, measurements, colour, trims, labelling and packing. Based on the inspection level and AQL values agreed for the order, the inspector counts critical, major and minor defects and accepts or rejects the lot. It estimates lot quality — it does not inspect every piece.
 - [Inline QC vs Final QC: Where Bulk Problems Are Actually Caught](https://www.dnc-fashion.com/blog/inline-qc-vs-final-qc/): Inline QC happens during sewing, at agreed operations and on first-off pieces, so problems are caught while the line is still running. Final QC is a random inspection after finishing and packing, confirming the lot meets the standard before shipment. Inline is corrective and cheap; final is a safety net and expensive to fix. Good factories do both.
@@ -184,6 +185,6 @@ A: Yes. A verified base block, complete measurement sheet with tolerances, fabri
 
 ## Full text for retrieval
 
-- [llms-full.txt](https://www.dnc-fashion.com/llms-full.txt): Answers, key takeaways and FAQs from all 68 guides.
+- [llms-full.txt](https://www.dnc-fashion.com/llms-full.txt): Answers, key takeaways and FAQs from all 69 guides.
 - [sitemap.xml](https://www.dnc-fashion.com/sitemap.xml)
 - [feed.xml](https://www.dnc-fashion.com/feed.xml)
